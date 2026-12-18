@@ -31,7 +31,7 @@ I nomi inglesi sono quelli dell'app.
 
 **Limiti**
 - Funzionano **solo con l'app aperta in primo piano**. In secondo piano, o a schermo bloccato, iOS spegne il LED.
-- A luce spenta lo schermo si blocca come al solito, e da lì il gesto non accende più la luce. Dal codice, da provare su un dispositivo (luca86r/viewmorepro#83). Finché non è risolto, vietato promettere «lasciala sul tavolo, si accende quando la riprendi» senza condizioni.
+- A luce spenta, oggi, lo schermo si blocca come al solito e da lì il gesto non accende più la luce. Luca ha deciso di correggerlo nella 3.0 (luca86r/viewmorepro#83). I testi possono dire «la posi, si spegne; la riprendi, si riaccende», sempre con l'app aperta. **Prima di pubblicare si verifica che la correzione sia uscita**, e se ha un limite di tempo i testi si adeguano.
 - Con Raise, Tilt e Straighten il pulsante apre gli Automatismi, non accende e non spegne. Vietato «the button always works».
 - Durante il Morse le accensioni automatiche sono sospese.
 

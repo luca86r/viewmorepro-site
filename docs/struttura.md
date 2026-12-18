@@ -1,6 +1,6 @@
 # Struttura del sito
 
-Proposta del 18-12-2026, passo 1 del percorso (#3). Aggiornata lo stesso giorno dopo la revisione di marketing (#10). Da approvare.
+Proposta del 18-12-2026, passo 1 del percorso (#3). Aggiornata lo stesso giorno dopo la revisione di marketing (#10). Approvata da Luca (PR #11).
 
 ## L'idea
 
@@ -27,7 +27,7 @@ Niente blog: andrebbe alimentato, e uno fermo toglie fiducia.
 
 - **Nessuna cifra e nessuna pagina dedicata.** Distoglierebbe dal gesto e aggiungerebbe un passo prima del download. I prezzi li mostra già lo store, nella valuta giusta.
 - **La pubblicità non compare nelle pagine promozionali.** Se ne parla in Assistenza, a chi chiede come toglierla, e nella privacy.
-- **Un'etichetta discreta** accanto alle modalità a pagamento, uguale ovunque («Optional in-app purchase»). Da confermare da Luca (#10).
+- **Un'etichetta discreta** accanto alle modalità a pagamento, uguale ovunque («Optional in-app purchase»). La forma si sceglie con la grafica (#10).
 - Non si scrive mai «all features free» o «no ads», e nessuna modalità a pagamento si presenta come inclusa.
 
 ## Modelli di pagina
