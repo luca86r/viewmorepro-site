@@ -72,3 +72,13 @@
 .b .trio .run{height:auto;padding-bottom:0}
 .b .run .phone{height:300px;aspect-ratio:auto;border-bottom:0;border-radius:34px 34px 0 0}
 }
+/* Dopo la revisione: luce dallo schermo intera, Sport intero, figura sopra il suo testo su iPhone. */
+.b{--r:10px}
+.b .trio .pic{height:auto;min-height:440px;padding:32px 20px;align-items:center}
+.b .trio .pic .phone{--w:min(172px,34vw)}
+.b .trio .run{height:400px;padding-block:44px 0}.b .run>div{align-self:center}
+.b .after .more{white-space:nowrap}
+@media(max-width:820px){
+.b .trio .pic{min-height:0}.b .trio .run{height:auto;padding-top:28px}
+.b .each article{gap:18px;margin-top:64px}.b .each .pair{order:-1}.b .each h3{font-size:31px}
+}

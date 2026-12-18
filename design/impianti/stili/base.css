@@ -44,3 +44,6 @@ p,dd{text-wrap:pretty}
 @media(prefers-reduced-motion:reduce){*,*::before{transition:none!important}}
 @media(max-width:820px){.nav nav{display:none}.nav .get{margin-inline-start:auto}}
 .phone img{object-position:top}
+.brand{gap:10px}.brand img{border-radius:8px}
+.gesture .say>*{text-decoration:none;display:grid;place-items:center;min-height:44px;padding:0 22px;border:2px solid currentColor;border-radius:var(--r,999px);font-weight:600}
+@media(max-width:820px){.gesture .say{order:-1}}

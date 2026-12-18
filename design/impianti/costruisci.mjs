@@ -31,7 +31,8 @@ export const gesture = () => `<button class="gesture on" type="button" data-gest
 const SCRIPT = `for (const b of document.querySelectorAll('[data-gesture]')) {
   const root = b.closest('[data-light]') ?? b;
   const set = (on) => { b.classList.toggle('on', on); root.dataset.light = on ? 'on' : 'off'; b.setAttribute('aria-pressed', on); };
-  b.addEventListener('click', () => set(!b.classList.contains('on')));
+  let last = 0;   // almeno un secondo e due fra un passaggio e l'altro: neanche toccando in fretta la pagina lampeggia
+  b.addEventListener('click', (e) => { if (e.timeStamp - last > 1200) { last = e.timeStamp; set(!b.classList.contains('on')); } });
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { set(false); setTimeout(() => set(true), 1100); }
 }`;
 
@@ -40,7 +41,7 @@ const page = (id, t, body) => `<!doctype html>
 <title>${t.title}</title><meta name="description" content="${t.description}"><link rel="icon" href="data:,"><link rel="stylesheet" href="../stili/base.css"><link rel="stylesheet" href="../stili/${id}.css"></head>
 <body class="${id}">${body}<script>${SCRIPT}</script></body></html>`;
 
-const nav = (here) => `<header class="nav"><a class="brand" href="index.html">ViewMore Pro</a><nav aria-label="Main"><a href="automatic.html"${here === 'auto' ? ' aria-current="page"' : ''}>Automatic</a><a href="#">Morse</a><a href="#">Running</a><a href="#">Apple Watch</a></nav><a class="get" href="#">Download</a></header>`;
+const nav = (here) => `<header class="nav"><a class="brand" href="index.html"><img src="../catture/icona.png" alt="" width="34" height="34">ViewMore Pro</a><nav aria-label="Main"><a href="automatic.html"${here === 'auto' ? ' aria-current="page"' : ''}>Automatic</a><a href="#">Morse</a><a href="#">Running</a><a href="#">Apple Watch</a></nav><a class="get" href="#">Download</a></header>`;
 const foot = '<footer class="foot"><a href="#">Support</a><a href="#">Privacy</a></footer>';
 const button = (s) => `<a class="btn" href="#">${s.text}</a>`;
 const link = (s, href = '#') => `<a class="more" href="${href}">${s.text}</a>`;

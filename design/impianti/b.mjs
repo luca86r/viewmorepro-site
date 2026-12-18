@@ -1,6 +1,6 @@
 // B · Il foglietto. Un manuale chiaro, con i pittogrammi a tratto spesso dell'icona: sempre a coppie, spento e acceso.
 import { fig, pattern } from './figure.mjs';
-const paid = (i) => (i.paid ? '<span class="paid">In-app purchase</span>' : '');
+const paid = (i) => (i.paid ? '<span class="paid">Optional in-app purchase</span>' : '');
 const pairOf = (name) => `<div class="pair"><figure class="off">${fig(name, 'off')}<figcaption>Off</figcaption></figure><figure class="on">${fig(name, 'on')}<figcaption>On</figcaption></figure></div>`;
 
 export const home = (s, { shot, gesture, button, link }) => `<main>
