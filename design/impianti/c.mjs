@@ -10,7 +10,7 @@ export const home = (s, { shot, gesture, button, link }) => `<main>
 <section class="bright"><div class="steps" aria-hidden="true">${'<i></i>'.repeat(10)}</div><div class="wrap"><h2>${s.Brightness.h2.text}</h2><p>${s.Brightness.text.text}</p></div></section>
 <section class="kinds white"><div class="wrap"><h2>${s['Five kinds of light'].h2.text}</h2><ul>${s['Five kinds of light'].item.map((i) => `<li>${pattern(i.name)}<h3>${i.name}</h3><p>${i.rest}</p></li>`).join('')}</ul><div class="after"><p class="safety">${s['Five kinds of light'].safety.text}</p>${link(s['Five kinds of light'].link)}</div></div></section>
 <section class="screen"><div class="wrap"><div class="copy"><h2>${s['Screen Light'].h2.text}</h2><p>${s['Screen Light'].text.text}</p></div>${shot('screen-light-warm')}${shot('screen-light-red')}</div></section>
-<section class="run black"><div class="wrap"><h2>${s.Running.h2.text}</h2><div><p>${s.Running.text.text}</p>${paid(s.Running.text)}${link(s.Running.link)}</div></div></section>
+<section class="run black"><div class="wrap"><h2>${s.Running.h2.text}</h2>${shot('sport')}<div><p>${s.Running.text.text}</p>${paid(s.Running.text)}${link(s.Running.link)}</div></div></section>
 <section class="wrist amber"><div class="wrap"><div class="copy"><h2>${s['Apple Watch'].h2.text}</h2><p>${s['Apple Watch'].text.text}</p>${link(s['Apple Watch'].link)}</div>${shot('watch-torch-on', 'watch')}</div></section>
 <section class="close black"><div class="wrap"><h2>${s.Closing.h2.text}</h2><div><p class="lead">${s.Closing.text.text}</p>${button(s.Closing.button)}<p class="note">${s.Closing.note[0].text}</p><p class="note">${s.Closing.maker.text}</p></div></div></section></main>`;
 

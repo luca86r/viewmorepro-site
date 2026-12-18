@@ -27,7 +27,7 @@
 .c .gestures h3{font-size:clamp(24px,3vw,42px);font-weight:200;font-stretch:65%;transition:font-weight .35s,font-stretch .35s,color .35s}
 .c .gestures li:hover h3{font-weight:800;font-stretch:100%;color:var(--amber)}
 .c .fig{width:100%;height:140px}
-.c .p{fill:#0b0b0c;stroke:#fff;stroke-width:3}.c .l{fill:var(--amber)}.c .t{stroke:#fff;stroke-width:3}.c .k{fill:#333438}.c .c{fill:#77787e}.c .c.lit{fill:#fff}.c .a{fill:none;stroke:#fff;stroke-width:3}
+.c .p{fill:#0b0b0c;stroke:#fff;stroke-width:3}.c .l{fill:var(--amber)}.c .t{stroke:#fff;stroke-width:3}.c .k{fill:#333438}.c .c{fill:#77787e}.c .h{fill:none;stroke:#a6a7ad;stroke-width:2.5;stroke-dasharray:6 6}.c .c.lit{fill:#fff}.c .a{fill:none;stroke:#fff;stroke-width:3}
 .c .amber .p{fill:#0b0b0c;stroke:#0b0b0c}.c .amber .l{fill:#fff}.c .amber .t,.c .amber .a{stroke:#0b0b0c}.c .amber .k{fill:#0b0b0c}
 .c .after{display:flex;justify-content:space-between;gap:48px;margin-top:40px}.c .after p{max-width:42em}.c .more{font-weight:600}
 .c .bright{padding:0;color:#0b0b0c;background:var(--amber)}
@@ -40,10 +40,10 @@
 .c .kinds h3{font-size:24px;font-weight:800;margin:18px 0 6px}
 .c .kinds .safety{font-weight:600}
 .c .screen{background:linear-gradient(90deg,#ffdca0 50%,#c8140c 50%);color:#0b0b0c;padding:0}
-.c .screen .wrap{display:grid;grid-template-columns:1fr auto auto;gap:40px;align-items:center;padding:88px 0}
+.c .screen .wrap{display:grid;grid-template-columns:1fr auto auto;gap:40px;align-items:center;padding:88px 0}.c .screen .wrap>*{position:relative}
 .c .screen .phone{--w:min(240px,40vw)}.c .screen .copy{padding-inline-end:24px}.c .screen p{margin-top:20px;font-size:20px}
-.c .screen{background:linear-gradient(90deg,#ffdca0 72%,#c8140c 72%)}
-.c .run .wrap>div>*+*{margin-top:14px}.c .run .more{display:flex}
+.c .screen{--cut:calc(50% + min(600px,50vw - 24px) - 260px);background:linear-gradient(90deg,#ffdca0 var(--cut),#c8140c var(--cut))}
+.c .run .wrap>div>*+*{margin-top:14px}.c .run .more{display:flex}.c .run .wrap{grid-template-columns:1.3fr 230px 1fr;align-items:center;gap:56px}.c .run .phone{--w:230px}
 .c .wrist .wrap{display:grid;grid-template-columns:1.6fr 1fr;align-items:center;gap:64px}.c .wrist p{margin:20px 0;font-size:21px;max-width:32em}.c .wrist .watch{justify-self:center;--w:230px}
 .c .close .wrap>div>*+*{margin-top:18px}.c .close .more{margin-inline-start:24px}
 .c .each{padding-bottom:0}.c .each h2{margin-bottom:56px}
@@ -59,7 +59,7 @@
 .c .hero .gesture{grid-column:1;grid-row:3}
 .c .gestures li{grid-template-columns:1fr 110px;gap:8px 16px;padding:18px 0}.c .gestures .txt{grid-column:1}.c .gestures .fig{grid-column:2;grid-row:1/3;height:110px}
 .c .after{display:block}.c .kinds ul{grid-template-columns:1fr}.c .pattern{height:64px}
-.c .screen{background:linear-gradient(#ffdca0 60%,#c8140c 60%)}.c .screen .wrap{grid-template-columns:1fr 1fr;gap:20px}.c .screen .copy{grid-column:1/-1;padding:0}
+.c .screen{--cut:50%}.c .screen .copy{background:#ffdca0;margin-inline:-24px;padding:0 24px 32px!important}.c .run .phone{order:3}.c .screen .wrap{grid-template-columns:1fr 1fr;gap:20px}.c .screen .copy{grid-column:1/-1;padding:0}
 .c .each article{grid-template-columns:1fr 1fr}.c .half{min-height:210px}.c .half .fig{height:150px}.c .each .copy{grid-column:1/-1;padding:28px 24px 44px}
 .c .steps{height:90px}.c .close .more{display:flex;margin-inline-start:0}
 }

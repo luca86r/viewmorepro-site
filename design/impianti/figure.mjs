@@ -1,8 +1,9 @@
 // I gesti come figure: un telefono visto di profilo o di spalle, mai la sua interfaccia. Ogni impianto le colora con
 // le sue classi: p telefono, g fantasma, l luce, t terreno, k tasca, c fotocamera.
 const back = (extra = '', lit = false, at = '') => `<g ${at}><rect class="p" x="85" y="30" width="70" height="140" rx="15"/><circle class="c${lit ? ' lit' : ''}" cx="104" cy="50" r="7"/>${extra}</g>`;
-const halo = (x, y) => `<circle class="l" cx="${x}" cy="${y}" r="62"/>`;
-const side = (deg, lit) => `<g transform="rotate(${deg} 108 108)">${lit ? '<path class="l" d="M117 66 L250 4 L250 128 Z"/>' : ''}<rect class="p" x="100" y="42" width="17" height="130" rx="8"/></g>`;
+const halo = (x, y, r = 44) => `<circle class="l" cx="${x}" cy="${y}" r="${r}"/>`;
+const side = (deg, lit) => `<g transform="rotate(${deg} 108 108)">${lit ? '<path class="l" d="M116 58 L205 24 L205 104 Z"/>' : ''}<rect class="p" x="100" y="42" width="17" height="130" rx="8"/></g>`;
+const POCKET = '<path class="k" d="M62 84H178V164L120 194L62 164Z"/>';
 const FIG = {
   'Raise to Turn On': {
     off: '<path class="t" d="M20 168H220"/><rect class="p" x="55" y="148" width="130" height="17" rx="8"/>',
@@ -17,8 +18,8 @@ const FIG = {
     on: `${halo(104, 50)}${back('', true)}<path class="a" d="M62 70q-16 30 0 60M178 70q16 30 0 60"/>`,
   },
   'Cover to Turn Off': {
-    off: `${back('', false, 'transform="translate(0 22)"')}<path class="k" d="M58 62H182V168q0 22-22 22H80q-22 0-22-22Z"/>`,
-    on: `${halo(104, 40)}${back('', true, 'transform="translate(0 -14)"')}<path class="k" d="M58 112H182V168q0 22-22 22H80q-22 0-22-22Z"/>`,
+    off: `${POCKET}<rect class="h" x="96" y="98" width="48" height="84" rx="10"/>`,
+    on: `${halo(109, 41, 37)}${back('', true, 'transform="translate(38.4 4) scale(.68)"')}${POCKET}`,
   },
   'Straighten to Turn On': {
     off: back('', false, 'transform="rotate(90 120 100)"'),
