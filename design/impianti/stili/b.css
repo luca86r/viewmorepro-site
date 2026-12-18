@@ -68,3 +68,7 @@
 .b .after{display:block}.b .plate{grid-column:1;grid-row:auto}.b .trio .pic .phone{--w:min(150px,34vw)}.b .trio .pic{height:300px}.b .trio .run{padding:28px;grid-template-columns:1fr;height:560px}.b .each .fig{height:160px}
 .b .close .copy{padding-bottom:0}.b .close .phone{height:340px}.b .close .more{margin-inline-start:0;display:flex}
 }
+@media(max-width:820px){
+.b .trio .run{height:auto;padding-bottom:0}
+.b .run .phone{height:300px;aspect-ratio:auto;border-bottom:0;border-radius:34px 34px 0 0}
+}

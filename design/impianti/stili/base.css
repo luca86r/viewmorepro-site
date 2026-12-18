@@ -43,3 +43,4 @@ p,dd{text-wrap:pretty}
 .gesture.on .up,.gesture:not(.on) .down{opacity:0}
 @media(prefers-reduced-motion:reduce){*,*::before{transition:none!important}}
 @media(max-width:820px){.nav nav{display:none}.nav .get{margin-inline-start:auto}}
+.phone img{object-position:top}
