@@ -37,7 +37,10 @@ const SCRIPT = `for (const b of document.querySelectorAll('[data-gesture]')) {
   const set = (on) => { b.classList.toggle('on', on); root.dataset.light = on ? 'on' : 'off'; b.setAttribute('aria-pressed', on); };
   let last = -2000;   // almeno un secondo e due fra un passaggio e l'altro: neanche toccando in fretta la pagina lampeggia
   b.addEventListener('click', (e) => { if (e.timeStamp - last > 1200) { last = e.timeStamp; set(!b.classList.contains('on')); } });
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { set(false); setTimeout(() => { if (last < 0) { last = performance.now(); set(true); } }, 1100); }
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { 
+    set(false);   // parte solo quando si vede: su iPhone il telefono comincia sotto il testo
+    new IntersectionObserver(([e], o) => { if (!e.isIntersecting) return; o.disconnect(); setTimeout(() => { if (last < 0) { last = performance.now(); set(true); } }, 900); }, { threshold: .45 }).observe(root);
+  }
 }
 const field = document.getElementById('message');
 if (field) {

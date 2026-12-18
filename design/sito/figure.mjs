@@ -3,7 +3,8 @@
 const back = (extra = '', lit = false, at = '') => `<g ${at}><rect class="p" x="85" y="30" width="70" height="140" rx="15"/><circle class="c${lit ? ' lit' : ''}" cx="104" cy="50" r="7"/>${extra}</g>`;
 const halo = (x, y, r = 44) => `<circle class="l" cx="${x}" cy="${y}" r="${r}"/>`;
 const side = (deg, lit) => `<g transform="rotate(${deg} 108 108)">${lit ? '<path class="l" d="M116 58 L205 24 L205 104 Z"/>' : ''}<rect class="p" x="100" y="42" width="17" height="130" rx="8"/></g>`;
-const POCKET = '<path class="k" d="M62 84H178V164L120 194L62 164Z"/>';
+const POCKET = '<path class="k" d="M58 84H182V160Q182 192 150 192H90Q58 192 58 160Z"/><path class="s" d="M69 96V158Q69 181 92 181H148Q171 181 171 158V96"/>';
+const watch = '<path class="k" d="M186 138h28l-4 -20h-20zM186 176h28l-4 20h-20z"/><rect class="p" x="178" y="136" width="44" height="42" rx="12"/>';
 const FIG = {
   'Raise to Turn On': {
     off: '<path class="t" d="M20 168H220"/><rect class="p" x="55" y="148" width="130" height="17" rx="8"/>',
@@ -18,15 +19,24 @@ const FIG = {
     on: `${halo(104, 50)}${back('', true)}<path class="a" d="M62 70q-16 30 0 60M178 70q16 30 0 60"/>`,
   },
   'Cover to Turn Off': {
-    off: `${POCKET}<rect class="h" x="96" y="98" width="48" height="84" rx="10"/>`,
+    off: `${POCKET}<rect class="h" x="96" y="98" width="48" height="76" rx="10"/>`,
     on: `${halo(109, 41, 37)}${back('', true, 'transform="translate(38.4 4) scale(.68)"')}${POCKET}`,
   },
   'Straighten to Turn On': {
     off: back('', false, 'transform="rotate(90 120 100)"'),
     on: `${halo(104, 50)}${back('', true)}`,
   },
+  'Brighter Sideways': {
+    off: `${halo(104, 50, 26)}${back('', true)}`,
+    on: `${halo(170, 84, 62)}${back('', true, 'transform="rotate(90 120 100)"')}`,
+  },
+  // L'iPhone appoggiato su una mensola e l'orologio al polso.
+  Shelf: {
+    off: `<path class="t" d="M16 176H132"/><g transform="translate(-38 -14)">${side(-14, false)}</g>${watch}`,
+    on: `<path class="t" d="M16 176H132"/><g transform="translate(-38 -14)">${side(-14, true)}</g>${watch}`,
+  },
 };
-export const fig = (name, state) => `<svg class="fig ${state}" viewBox="0 0 240 200" aria-hidden="true">${FIG[name][state]}</svg>`;
+export const fig = (name, state, box = '0 0 240 200') => `<svg class="fig ${state}" viewBox="${box}" aria-hidden="true">${FIG[name][state]}</svg>`;
 
 // I cinque tipi di luce nel tempo: un secondo e mezzo circa di luce, disegnato e fermo. Niente lampeggia.
 const bars = (list, unit) => { let x = 0, out = ''; for (const [on, off] of list) { out += `<rect class="b" x="${x * unit}" y="8" width="${Math.max(on * unit, 2)}" height="24"/>`; x += on + off; } return out; };

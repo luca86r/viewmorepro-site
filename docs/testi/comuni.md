@@ -15,5 +15,7 @@
 [qr] Scan with your iPhone
 [off] Off
 [on] On
+[less] Dimmer
+[more] Brighter
 [down] Put it down
 [up] Pick it up
