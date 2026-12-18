@@ -18,7 +18,7 @@ export function pagine({ shot, gesture, store, link, common }) {
       + `<section class="gestures"><div class="wrap"><h2>${s.Automatic.h2.text}</h2><ul>${s.Automatic.item.map((i) => `<li>${pair(i.name)}<h3>${i.name}</h3><p>${i.rest}</p>${paid(i)}</li>`).join('')}<li class="limit"><p>${s.Automatic.text.text}</p>${link(s.Automatic.link, 'automatic-flashlight')}</li></ul></div></section>
 <section class="beside white"><div class="wrap">${pair('Brighter Sideways', common.less, common.more, 'level')}<div class="copy"><h2>${s.Brightness.h2.text}</h2><p>${s.Brightness.text.text}</p></div></div></section>
 <section class="kinds"><div class="wrap"><h2>${s['Five kinds of light'].h2.text}</h2><ul class="rows">${s['Five kinds of light'].item.map((i) => `<li><h3>${i.name}</h3>${pattern(i.name)}<p>${i.rest}</p></li>`).join('')}</ul><div class="after"><p class="safety">${s['Five kinds of light'].safety.text}</p>${link(s['Five kinds of light'].link, 'morse-code-flashlight')}</div></div></section>
-<section class="trio white"><div class="wrap"><article><div class="pic">${shot('screen-light-warm')}${shot('screen-light-red')}</div><h2>${s['Screen Light'].h2.text}</h2><p>${s['Screen Light'].text.text}</p></article><article><div class="pic">${shot('watch-torch-on', 'watch')}</div><h2>${s['Apple Watch'].h2.text}</h2><p>${s['Apple Watch'].text.text}</p>${link(s['Apple Watch'].link, 'apple-watch-flashlight')}</article><article class="run"><div><h2>${s.Running.h2.text}</h2><p>${s.Running.text.text}</p>${paid(s.Running.text)}${link(s.Running.link, 'running-light')}</div>${shot('sport')}</article></div></section>`
+<section class="trio white"><div class="wrap"><article><div class="pic">${shot('screen-light-warm')}${shot('screen-light-red')}</div><h2>${s['Screen Light'].h2.text}</h2><p>${s['Screen Light'].text.text}</p></article><article><div class="pic">${shot('watch-torch-70', 'watch')}</div><h2>${s['Apple Watch'].h2.text}</h2><p>${s['Apple Watch'].text.text}</p>${link(s['Apple Watch'].link, 'apple-watch-flashlight')}</article><article class="run"><div><h2>${s.Running.h2.text}</h2><p>${s.Running.text.text}</p>${paid(s.Running.text)}${link(s.Running.link, 'running-light')}</div>${shot('sport')}</article></div></section>`
       + close(s.Closing, 'home', '', shot('automations-power')),
 
     'automatic-flashlight': (s) => hero(s.Hero, gesture(), 'automatic')
@@ -26,18 +26,18 @@ export function pagine({ shot, gesture, store, link, common }) {
 <section class="beside white"><div class="wrap">${shot('automations-brightness')}<div class="copy"><h2>${s.Brightness.h2.text}</h2><dl>${s.Brightness.item.map((i) => `<div><dt>${i.name}</dt><dd>${i.rest} ${paid(i)}</dd></div>`).join('')}</dl><p>${s.Brightness.text.text}</p></div></div></section>`
       + faq(s['Good to know']) + close(s.Closing, 'automatic', 'running-light', shot('torch-raise-on')),
 
-    'morse-code-flashlight': (s) => hero(s.Hero, shot('morse'), 'morse') + band(s.Follow, detail('morse'))
+    'morse-code-flashlight': (s) => hero(s.Hero, shot('morse-hello'), 'morse') + band(s.Follow, detail('morse-hello'))
       + `<section class="try"><div class="wrap"><h2>${s.Try.h2.text}</h2><label for="message">${s.Try.label.text}</label><input id="message" maxlength="40" value="${s.Try.sample.text}" autocomplete="off" autocapitalize="characters" spellcheck="false"><div class="strip" dir="ltr" aria-hidden="true"></div><p>${s.Try.text.text}</p></div></section>
-<section class="two white"><div class="wrap"><h2>${s.Learn.h2.text}</h2>${s.Learn.item.map((i) => `<article><h3>${i.name}</h3><p>${i.rest}</p></article>`).join('')}<p class="limit">${s.Learn.text.text}</p></div></section>`
+<section class="two white"><div class="wrap"><h2>${s.Learn.h2.text}</h2>${s.Learn.item.map((i, n) => `<article><div class="pic low">${shot(['morse-dictionary', 'morse-decoder'][n])}</div><h3>${i.name}</h3><p>${i.rest}</p></article>`).join('')}<p class="limit">${s.Learn.text.text}</p></div></section>`
       + faq(s['Good to know']) + close(s.Closing, 'morse', 'apple-watch-flashlight'),
 
-    'apple-watch-flashlight': (s) => hero(s.Hero, shot('torch-button-on') + shot('watch-torch-on', 'watch'), 'watch', 'duo')
-      + `<section class="kinds"><div class="wrap"><h2>${s['What it does'].h2.text}</h2><ul class="rows plain">${s['What it does'].item.map((i) => `<li><h3>${i.name}</h3><p>${i.rest}</p></li>`).join('')}</ul><p class="safety alone">${s['What it does'].safety.text}</p></div></section>`
+    'apple-watch-flashlight': (s) => hero(s.Hero, shot('torch-button-on') + shot('watch-torch-70', 'watch'), 'watch', 'duo')
+      + `<section class="kinds"><div class="wrap"><h2>${s['What it does'].h2.text}</h2><ul class="faces">${s['What it does'].item.map((i, n) => `<li>${shot(['watch-torch-off', 'watch-torch-70', 'watch-strobe', 'watch-sport'][n], 'watch')}<h3>${i.name}</h3><p>${i.rest}</p></li>`).join('')}</ul><p class="safety alone">${s['What it does'].safety.text}</p></div></section>`
       + band(s['When it helps'], pair('Shelf')) + faq(s['Good to know']) + close(s.Closing, 'watch', 'automatic-flashlight'),
 
     'running-light': (s) => hero(s.Hero, shot('sport'), 'running')
       + `<section class="steps white"><div class="wrap"><h2>${s['How it works'].h2.text}</h2>${pair('Cover to Turn Off', s['How it works'].hidden, s['How it works'].seen)}<ol>${s['How it works'].step.map((t) => `<li><p>${t.text}</p></li>`).join('')}</ol></div></section>`
-      + band(s['On the watch']) + faq(s['Good to know']) + close(s.Closing, 'running', 'automatic-flashlight'),
+      + band(s['On the watch'], `<div class="wrist">${shot('watch-sport', 'watch')}</div>`) + faq(s['Good to know']) + close(s.Closing, 'running', 'automatic-flashlight'),
 
     support: (s) => {
       const groups = Object.entries(s).filter(([, v]) => v.q).map(([name, v]) => [name.toLowerCase().replaceAll(' ', '-'), v]);

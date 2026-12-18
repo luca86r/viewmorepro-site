@@ -27,13 +27,13 @@ const FIG = {
     on: `${halo(104, 50)}${back('', true)}`,
   },
   'Brighter Sideways': {
-    off: `${halo(104, 50, 26)}${back('', true)}`,
+    off: `${halo(104, 50, 35)}${back('', true)}`,
     on: `${halo(170, 84, 62)}${back('', true, 'transform="rotate(90 120 100)"')}`,
   },
   // L'iPhone appoggiato su una mensola e l'orologio al polso.
   Shelf: {
-    off: `<path class="t" d="M16 176H132"/><g transform="translate(-38 -14)">${side(-14, false)}</g>${watch}`,
-    on: `<path class="t" d="M16 176H132"/><g transform="translate(-38 -14)">${side(-14, true)}</g>${watch}`,
+    off: `<path class="t" d="M22 40V176H136"/><g transform="translate(-52 2)">${side(-8, false)}</g>${watch}`,
+    on: `<path class="t" d="M22 40V176H136"/><g transform="translate(-52 2)">${side(-8, true)}</g>${watch}`,
   },
 };
 export const fig = (name, state, box = '0 0 240 200') => `<svg class="fig ${state}" viewBox="${box}" aria-hidden="true">${FIG[name][state]}</svg>`;
