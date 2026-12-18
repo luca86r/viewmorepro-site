@@ -10,7 +10,8 @@ Prese da Luca il 18-12-2026.
 - **Versione.** Si racconta la 3.0. Si lavora da subito e si pubblica quando la 3.0 è sullo store.
 - **Misure.** Niente statistiche, cookie o banner. I download si misurano in App Store Connect, con un token di campagna (`ct`) per ogni posizione dei link.
 - **Tecnica.** Astro, sito statico su GitHub Pages, controlli a ogni pull request, pubblicazione automatica all'unione in `master`.
-- **Lingue.** Si scrive e si approva in inglese, poi si traduce nelle lingue più diffuse al mondo fra quelle che l'app parla, non in tutte e 45. L'elenco è da scegliere (#9).
+- **Lingue.** Si scrive e si approva in inglese, poi si traduce nelle lingue più diffuse al mondo fra quelle che l'app parla, non in tutte e 45. Prima inglese, spagnolo, tedesco, francese, portoghese (Brasile) e italiano; poi giapponese, cinese semplificato, arabo e hindi (#9).
+- **Prezzi e pubblicità.** Nessuna cifra, niente pubblicità nelle pagine promozionali, un'indicazione accanto alle modalità a pagamento, la cui forma si sceglie con la grafica (#10).
 - **Indirizzo.** `viewmore.lucarubin.com`.
 - **Privacy.** Il sito ospita anche la pagina sulla privacy che serve all'app (#8).
 - **Repository pubblico.** Niente dati di vendita in documenti e issue.

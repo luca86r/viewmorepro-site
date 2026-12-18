@@ -31,7 +31,10 @@ I nomi inglesi sono quelli dell'app.
 
 **Limiti**
 - Funzionano **solo con l'app aperta in primo piano**. In secondo piano, o a schermo bloccato, iOS spegne il LED.
-- A luce spenta lo schermo si blocca come al solito, e da lì il gesto non accende più la luce. Dal codice, da provare su un dispositivo (luca86r/viewmorepro#83). Finché non è risolto, vietato promettere «lasciala sul tavolo, si accende quando la riprendi» senza condizioni.
+- Con un'accensione automatica lo schermo non si blocca da solo, nemmeno a luce spenta, senza limite di tempo, e consuma batteria. Corretto con luca86r/viewmorepro#83 (`d30b40a`, su `develop`), provato nella logica ma **non ancora su un dispositivo**.
+- Alla prima apertura è attivo «With the Button»: il gesto va scelto, da Power. Nessun testo fa credere che funzioni da subito.
+- Raise si spegne anche tenendo il telefono in piano in mano, schermo in su, entro circa 26° dall'orizzontale. Schermo in giù resta accesa.
+- Cover usa il sensore di prossimità, che gli iPad non hanno.
 - Con Raise, Tilt e Straighten il pulsante apre gli Automatismi, non accende e non spegne. Vietato «the button always works».
 - Durante il Morse le accensioni automatiche sono sospese.
 
@@ -49,8 +52,9 @@ I nomi inglesi sono quelli dell'app.
 
 ## Sport
 
-- Due flash al secondo alla luminosità massima, per farsi vedere. A pagamento.
-- In tasca lo schermo si spegne con il sensore di prossimità; l'app resta aperta.
+- Due flash al secondo alla luminosità massima, per aiutare a farsi notare. Non illumina la strada. A pagamento.
+- Lo schermo si spegne quando il sensore davanti è coperto; l'app resta aperta. Bloccare il telefono ferma Sport.
+- Il LED è sul retro, accanto alla fotocamera: **in una tasca profonda non si vede**. Da provare in corsa prima di pubblicare la pagina.
 - Vietato presentarla come dispositivo di sicurezza o promettere che eviti incidenti.
 
 ## Luce dallo schermo
@@ -62,7 +66,7 @@ I nomi inglesi sono quelli dell'app.
 ## Apple Watch
 
 - Comanda la torcia **dell'iPhone**: accende, spegne, cambia tipo di luce, regola la luminosità con la Digital Crown.
-- Serve l'app attiva sull'iPhone; se non lo è, l'orologio dice come fare. L'orologio non fa luce da solo.
+- Serve l'app aperta sull'iPhone; se non lo è, l'orologio dice come fare. Con «With the Button» e luce spenta l'iPhone si blocca come al solito, e da lì l'orologio non può più accendere la luce. L'orologio non fa luce da solo.
 
 ## Acquisti e pubblicità
 
