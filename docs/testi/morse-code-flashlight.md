@@ -11,28 +11,36 @@
 
 ## Follow
 [h2] Follow it letter by letter
-[text] The app highlights the character the light is sending, so you always know where you are in the message. Change the text while it's sending, and the new version starts at the next repeat.
+[text] The app highlights each character as the light sends it. Change the text while it's sending, and the new version starts at the next repeat.
+
+## Try
+[h2] See your message in Morse
+[label] Your message
+[sample] HELLO
+[text] Short marks are dots, long ones are dashes.
 
 ## Learn
 [h2] Learn the code as you go
-[item] Dictionary. Every letter, number and punctuation mark with its dots and dashes. Tap one and the flashlight flashes it once.
-[item] Decode. Seen a signal? Tap in the dots and dashes, and the app turns them into text.
-[text] Decode works by hand: it doesn't read flashes through the camera.
+[item] Dictionary. Every character you can send, with its dots and dashes. Tap one and the flashlight flashes it once.
+[item] Decode. Seen a signal? Tap in the dots and dashes, end each letter, and read the text.
+[text] Both are in Settings, under Morse. Decode works by hand: it doesn't read flashes through the camera.
 
 ## Good to know
 [h2] Good to know
 [q] Which characters can I send?
-[a] The letters A to Z, numbers, and . , ? ! / @ = +. Accents come off by themselves, so "café" goes out as CAFE. Letters from other alphabets are skipped, and the app tells you which ones.
+[a] The letters A to Z, numbers, and . , ? ! / @ = +. Accents are removed, so "café" goes out as CAFE. Letters from other alphabets are skipped, and the app tells you which ones.
+[q] Can I lock the iPhone while it sends?
+[a] No. Keep ViewMore Pro open on screen. If you lock the phone or switch apps, the message stops.
 [q] Do I need Morse to send an SOS?
 [a] No. SOS is a light of its own, next to Morse. Choose it, turn the light on, and it repeats.
 [q] What happens to the gestures?
-[a] They pause while Morse is selected, so moving the phone doesn't interrupt your message.
+[a] Raise, Tilt, Straighten and Cover pause while Morse is selected. With Shake to Turn On, a shake starts or stops the message.
 [q] Can I send from my Apple Watch?
 [a] Yes. Write the message on the iPhone first. Then start and stop it from your wrist.
 [safety] Morse and SOS flash. Flashing lights can cause seizures in people with photosensitive epilepsy. Don't point them at others without warning them.
 
 ## Closing
 [h2] Start with your name
-[text] Open ViewMore Pro, choose Morse, write your name and tap Send.
+[text] Open ViewMore Pro, choose Morse, replace SOS with your name and tap Send.
 [button] Download on the App Store
 [link] Start and stop it from your wrist → Apple Watch

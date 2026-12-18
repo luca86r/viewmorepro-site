@@ -1,4 +1,4 @@
-// Legge i testi approvati in docs/testi: gli impianti li prendono da qui, così le parole sono identiche nei tre.
+// Legge i testi da docs/testi: il design li prende da qui, così le parole restano in un posto solo.
 import { readFileSync } from 'node:fs';
 
 const esc = (s) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replace(/(\w)'(\w)/g, '$1’$2').replaceAll("'", '’');

@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ViewMore Pro, tre impianti grafici</title>
-<meta name="claude:search" content="Confronto di tre impianti grafici per il sito di ViewMore Pro: La parete, Il foglietto, Spento e acceso. Si sfogliano le pagine Home e Automatismi dal vivo, a misura di computer e di iPhone.">
+<title>ViewMore Pro, il sito in anteprima</title>
+<meta name="claude:search" content="Anteprima del sito di ViewMore Pro nella grafica scelta. Si sfogliano tutte le pagine dal vivo, a misura di computer, iPad e iPhone.">
 <meta name="robots" content="noindex">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#161618);--ink:light-dark(#161618,#f2f2f3);--soft:light-dark(#5b5b61,#b0b0b6);--line:light-dark(#c9c9ce,#45454b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,sans-serif;overflow-x:clip}
-header,.bar,.about{max-width:1240px;margin:auto;padding:0 20px}
+header,.bar{max-width:1240px;margin:auto;padding:0 20px}
 h1{font-size:34px;line-height:1.1;margin:32px 0 8px}
 p{margin:0;max-width:44em}
 .bar{display:flex;flex-wrap:wrap;gap:10px 28px;padding-block:22px 16px}
@@ -19,23 +19,20 @@ input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor
 label span{display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:7px;font-weight:600}
 input:checked+span{background:var(--ink);color:var(--bg)}
 input:focus-visible+span{outline:3px solid #0a74ff;outline-offset:2px}
-.about{padding-bottom:20px}.about p{min-height:3em}
 #stage{overflow:hidden;border-block:1px solid var(--line);margin:auto}
 iframe{border:0;display:block;transform-origin:0 0;background:#fff}
-#stage.phone{width:392px;max-width:100%;border:1px solid var(--line);border-radius:28px;margin-bottom:40px}
+#stage.phone,#stage.pad{max-width:100%;border:1px solid var(--line);border-radius:28px;margin-bottom:40px}
 @media(max-width:700px){.size{display:none}#stage.phone{border-radius:0;border-inline:0}label span{padding:0 12px}}
 </style></head><body>
-<header><h1>Tre impianti grafici per ViewMore Pro</h1><p>Stesse pagine, stessi testi, stesse schermate dell’app: cambia solo la grafica. In cima a ogni pagina tocca il telefono per posarlo e riprenderlo.</p></header>
+<header><h1>Il sito di ViewMore Pro, in anteprima</h1><p>La grafica che hai scelto, B con la luce di A, su tutte le pagine. Nelle pagine Home e Automatismi tocca il telefono per posarlo e riprenderlo.</p></header>
 <form class="bar" id="f"></form>
-<div class="about"><p id="say" aria-live="polite"></p></div>
-<div id="stage"><iframe id="view" title="Anteprima dell’impianto"></iframe></div>
+<div id="stage"><iframe id="view" title="Anteprima della pagina"></iframe></div>
 <script>{
-const ABOUT={a:'La pagina è una stanza buia. La luce esce da dietro il telefono e illumina il muro: se lo posi, la stanza torna scura.',b:'Il manuale della torcia. Prende il grigio, il nero, l’arancio e il tratto spesso dell’icona, e mostra ogni gesto come una coppia: spento e acceso.',c:'La pagina è l’interruttore. Tutto lo schermo passa dal nero all’ambra, e le lettere da sottili a larghe.'};
-const groups=[['i','Impianto',[['a','A. La parete'],['b','B. Il foglietto'],['c','C. Spento, acceso']]],['p','Pagina',[['index','Home'],['automatic','Automatismi']]],['s','Formato',[['big','Computer'],['phone','iPhone']]]];
+const groups=[['p','Pagina',[['home','Home'],['automatic-flashlight','Automatismi'],['morse-code-flashlight','Morse'],['apple-watch-flashlight','Apple Watch'],['running-light','Corsa'],['support','Assistenza'],['404','Errore 404']]],['s','Formato',[['big','Computer'],['pad','iPad'],['phone','iPhone']]]];
 const f=document.getElementById('f'),st=document.getElementById('stage'),v=document.getElementById('view'),small=matchMedia('(max-width:700px)');
 f.innerHTML=groups.map(([n,l,o])=>`<fieldset class="${n==='s'?'size':''}"><legend>${l}</legend>${o.map(([k,t],x)=>`<label><input type="radio" name="${n}" id="${n}-${k}" value="${k}"${x?'':' checked'}><span>${t}</span></label>`).join('')}</fieldset>`).join('');
-const fit=()=>{const phone=small.matches||f.s.value==='phone';st.className=phone?'phone':'';const w=phone?Math.min(390,innerWidth):1440,h=phone?844:900,k=phone?1:document.body.clientWidth/w;v.style.cssText=`width:${w}px;height:${h}px;transform:scale(${k})`;st.style.height=h*k+'px'};
-const go=()=>{document.getElementById('say').textContent=ABOUT[f.i.value];v.src=`${f.i.value}/${f.p.value}.html`;fit()};
+const fit=()=>{const s=small.matches?'phone':f.s.value;st.className=s;const full=document.body.clientWidth,[w,h]={big:[1440,900],pad:[820,1180],phone:[Math.min(390,innerWidth),844]}[s],k=s==='big'?full/w:small.matches?1:Math.min(1,(full-40)/w);st.style.width=s==='big'?'':small.matches?'100%':w*k+2+'px';v.style.cssText=`width:${w}px;height:${h}px;transform:scale(${k})`;st.style.height=h*k+'px'};
+const go=()=>{v.src=`${f.p.value}.html`;fit()};
 f.addEventListener('change',e=>e.target.name==='s'?fit():go());f.addEventListener('submit',e=>e.preventDefault());
 addEventListener('resize',fit);go();
 }</script></body></html>
