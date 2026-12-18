@@ -34,4 +34,12 @@ for (const [width, height] of [[1440, 900], [820, 1180], [390, 844], [320, 640]]
   }
   await context.close();
 }
+for (const [width, height] of [[1440, 1000], [390, 844]]) {   // la pagina di confronto: computer, iPhone, e un cambio di impianto
+  const page = await browser.newPage({ viewport: { width, height } });
+  await page.goto(`${DIST}index.html`); await page.waitForTimeout(3500);
+  await page.screenshot({ path: `${OUT}/confronto-${width}.png` });
+  await page.locator('#i-b').check(); if (width > 700) await page.locator('#s-phone').check();
+  await page.waitForTimeout(3500);
+  await page.screenshot({ path: `${OUT}/confronto-b-${width}.png`, fullPage: true });
+}
 await browser.close();
