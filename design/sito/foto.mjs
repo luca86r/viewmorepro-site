@@ -19,8 +19,10 @@ for (const [width, height] of [[1440, 900], [820, 1180], [390, 844], [320, 640]]
     await page.goto(`${DIST}${name}.html`);
     await page.evaluate(() => document.fonts.ready);
     const out = await page.evaluate((w) => [...document.querySelectorAll('h1,h2,h3,p,a,dt,dd,button,input,summary,.phone,.watch,.strip,.qr')]
-      .filter((e) => { const r = e.getBoundingClientRect(); return r.width && (r.right > w + 1 || r.left < -1 || e.scrollWidth > e.clientWidth + 2 && getComputedStyle(e).display !== 'inline' && /^(H|P|D)/.test(e.tagName)); })
+      .filter((e) => { const r = e.getBoundingClientRect(); return e.checkVisibility() && r.width && (r.right > w + 1 || r.left < -1 || e.scrollWidth > e.clientWidth + 2 && getComputedStyle(e).display !== 'inline' && /^(H|P|D)/.test(e.tagName)); })
       .map((e) => `${e.tagName} «${e.textContent.trim().slice(0, 40)}»`), width);
+    const wide = await page.evaluate(() => document.documentElement.scrollWidth);
+    if (wide > width) out.push(`pagina larga ${wide}`);
     if (out.length) console.log(`ESCE ${name} ${width}: ${out.slice(0, 6).join(' | ')}`);
     const { violations } = await new AxeBuilder({ page }).analyze();
     for (const v of violations) console.log(`AXE ${name} ${width} ${v.id}: ${v.nodes.length} · ${v.nodes.slice(0, 3).map((n) => n.target).join(' | ')}`);
