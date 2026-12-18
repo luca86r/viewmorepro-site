@@ -38,7 +38,7 @@ export function pagine({ shot, gesture, store, link, common }) {
 
     support: (s) => {
       const groups = Object.entries(s).filter(([, v]) => v.q).map(([name, v]) => [name.toLowerCase().replaceAll(' ', '-'), v]);
-      return `<section class="service"><div class="wrap"><h1>${s.Hero.h1.text}</h1><p class="lead">${s.Hero.lead.text}</p><ul class="jump">${groups.map(([id, v]) => `<li><a href="#${id}">${v.h2.text}</a></li>`).join('')}</ul></div></section>`
+      return `<section class="service"><div class="wrap"><h1>${s.Hero.h1.text}</h1><p class="lead">${s.Hero.lead.text}</p><ul class="jump">${groups.map(([id, v]) => `<li><a href="#${id}">${v.h2.text}</a></li>`).join('')}<li><a href="#contact">${s.Contact.h2.text}</a></li></ul></div></section>`
         + groups.map(([id, v]) => faq(v, id)).join('')
         + `<section class="band" id="contact"><div class="wrap"><h2>${s.Contact.h2.text}</h2><div><p>${s.Contact.text.text}</p><p>${s.Contact.email.text}</p></div></div></section>`;
     },

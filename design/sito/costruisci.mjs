@@ -55,7 +55,7 @@ if (field) {
 const NAV = [['automatic-flashlight', menu.automatic], ['morse-code-flashlight', menu.morse], ['running-light', menu.running], ['apple-watch-flashlight', menu.watch]];
 const nav = (here) => {
   const links = NAV.map(([to, t]) => `<a href="${to}.html"${to === here ? ' aria-current="page"' : ''}>${t.text}</a>`).join('');
-  return `<header class="nav"><a class="brand" href="home.html"><img src="catture/icona.png" alt="" width="36" height="36">ViewMore Pro</a><nav class="wide" aria-label="Main">${links}</nav><details class="menu"><summary>${menu.menu.text}</summary><nav aria-label="Main">${links}</nav></details><a class="get" href="${storeUrl('en-nav').replaceAll('&', '&amp;')}">${menu.download.text}</a></header>`;
+  return `<header class="nav"><a class="brand" href="home.html"><img src="catture/icona.png" alt="" width="36" height="36">ViewMore Pro</a><nav class="wide" aria-label="Main">${links}</nav><details class="menu"><summary>${menu.menu.text}</summary><nav aria-label="Main">${links}<a class="in" href="${storeUrl('en-nav').replaceAll('&', '&amp;')}">${menu.download.text}</a></nav></details><a class="get" href="${storeUrl('en-nav').replaceAll('&', '&amp;')}">${menu.download.text}</a></header>`;
 };
 const foot = `<footer class="foot"><a href="support.html">${menu.support.text}</a><a href="#">${menu.privacy.text}</a></footer>`;
 
@@ -78,7 +78,7 @@ for (const [name, body] of Object.entries(all)) {
   writeFileSync(at(`dist/${name}.html`), `<!doctype html>
 <html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
 <title>${t.title}</title><meta name="description" content="${t.description}"><link rel="icon" href="data:,"><link rel="stylesheet" href="stile.css"></head>
-<body>${nav(name)}<main>${body(t.sections)}</main>${foot}<script>${SCRIPT}</script></body></html>`);
+<body${name === 'home' ? '' : ' class="page"'}>${nav(name)}<main>${body(t.sections)}</main>${foot}<script>${SCRIPT}</script></body></html>`);
 }
 for (const [lang, [h1, lead, h2]] of Object.entries(TRIALS)) {
   const t = leggi('home'); t.sections.Hero.h1.text = h1; t.sections.Hero.lead.text = lead; t.sections['Five kinds of light'].h2.text = h2; t.sections.Closing.h2.text = h1;
