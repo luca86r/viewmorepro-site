@@ -1,0 +1,83 @@
+# Scheda dei fatti
+
+Verificata il 18-12-2026 sul ramo `develop` dell'app (`1ec62b5`): spec in `openspec/specs/`, codice, `Config/`. È un **limite**, non un elenco di cose da dire: nessun testo afferma di più, ma un fatto non entra in pagina solo perché è vero. Si ricontrolla prima della pubblicazione.
+
+I nomi inglesi sono quelli dell'app.
+
+## Requisiti
+
+- iPhone con iOS 17 o successivo. iPad con iOS 17 e **con il flash**: gli altri non possono installarla.
+- Apple Watch con watchOS 10 o successivo.
+- L'app parla 45 lingue.
+- Sull'App Store dal 18-12-2010.
+
+## Torcia
+
+- Un tocco sul pulsante al centro accende e spegne, con «With the Button».
+- La manopola attorno al pulsante regola la luminosità.
+- Cinque tipi di luce, tutti gratuiti: Steady, Strobe (da 1 a 20 flash al secondo), Pulse, SOS, Morse.
+- A ogni avvio la luce parte fissa, mai lampeggiante.
+- L'interfaccia è sempre scura.
+
+## Accensione automatica
+
+| modalità | che cosa fa | |
+|---|---|---|
+| Raise to Turn On | spenta con il telefono disteso a schermo in su, accesa in ogni altra posizione | gratis |
+| Tilt to Turn On | spenta con il telefono dritto, accesa in ogni altra posizione | a pagamento |
+| Straighten to Turn On | spenta con il telefono girato di lato, accesa in ogni altra posizione | a pagamento |
+| Shake to Turn On | una scossa accende, un'altra spegne | a pagamento |
+| Cover to Turn Off | spenta con il sensore in alto coperto, accesa quando si scopre | a pagamento |
+
+**Limiti**
+- Funzionano **solo con l'app aperta in primo piano**. In secondo piano, o a schermo bloccato, iOS spegne il LED.
+- A luce spenta lo schermo si blocca come al solito, e da lì il gesto non accende più la luce. Dal codice, da provare su un dispositivo (luca86r/viewmorepro#83). Finché non è risolto, vietato promettere «lasciala sul tavolo, si accende quando la riprendi» senza condizioni.
+- Con Raise, Tilt e Straighten il pulsante apre gli Automatismi, non accende e non spegne. Vietato «the button always works».
+- Durante il Morse le accensioni automatiche sono sospese.
+
+## Luminosità automatica
+
+- Brighter Sideways: gratis. Brighter Upright, Brighter When Flat: a pagamento.
+- La luce segue l'inclinazione del telefono e non scende sotto il 10%.
+
+## Morse
+
+- Si scrive un messaggio, fino a 40 caratteri, e la torcia lo ripete in codice internazionale.
+- Lettere latine, cifre e la punteggiatura `. , ? ! / @ = +`. I caratteri di altre scritture si saltano, e l'app lo dice.
+- Durante la trasmissione l'app evidenzia il carattere trasmesso.
+- Dizionario dei segni, e decodifica di punti e linee **inseriti a mano**. Vietato far credere che legga i lampi con la fotocamera.
+
+## Sport
+
+- Due flash al secondo alla luminosità massima, per farsi vedere. A pagamento.
+- In tasca lo schermo si spegne con il sensore di prossimità; l'app resta aperta.
+- Vietato presentarla come dispositivo di sicurezza o promettere che eviti incidenti.
+
+## Luce dallo schermo
+
+- Tutto lo schermo diventa luce, alla luminosità massima, che torna com'era alla chiusura.
+- Otto colori con nome (White, Warm White, Red, Orange, Yellow, Green, Blue, Violet) più il selettore di sistema.
+- Color in Motion: il colore cambia muovendo il telefono. A pagamento.
+
+## Apple Watch
+
+- Comanda la torcia **dell'iPhone**: accende, spegne, cambia tipo di luce, regola la luminosità con la Digital Crown.
+- Serve l'app attiva sull'iPhone; se non lo è, l'orologio dice come fare. L'orologio non fa luce da solo.
+
+## Acquisti e pubblicità
+
+- L'app si scarica gratis. Contiene un banner nella schermata della torcia, e un annuncio a tutto schermo può comparire chiudendo una proposta d'acquisto.
+- Nessuna pubblicità sopra la luce dallo schermo, lo Sport e i fogli, né durante una trasmissione Morse.
+- Otto modalità si sbloccano una per una, con un acquisto unico, non un abbonamento. «Remove Ads» toglie la pubblicità. «Unlock All» sblocca tutto e la toglie.
+- Se e come dirlo nel sito: issue #10.
+
+## Sicurezza
+
+- Strobe, Pulse, SOS, Morse, Sport e Color in Motion lampeggiano e possono dare problemi a chi ha l'epilessia fotosensibile. L'app avvisa la prima volta.
+- Dove il sito le mostra serve l'avviso. Nessun video o animazione del sito lampeggia.
+
+## Non si può dire
+
+- «La più luminosa»: la luce è quella del LED dell'iPhone, uguale per ogni torcia.
+- Widget, Centro di Controllo, tasto Azione: non esistono nella 3.0.
+- Recensioni, voti, numero di utenti: non ci sono dati che li reggano.
