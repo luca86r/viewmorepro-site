@@ -31,9 +31,9 @@ export const gesture = () => `<button class="gesture on" type="button" data-gest
 const SCRIPT = `for (const b of document.querySelectorAll('[data-gesture]')) {
   const root = b.closest('[data-light]') ?? b;
   const set = (on) => { b.classList.toggle('on', on); root.dataset.light = on ? 'on' : 'off'; b.setAttribute('aria-pressed', on); };
-  let last = 0;   // almeno un secondo e due fra un passaggio e l'altro: neanche toccando in fretta la pagina lampeggia
+  let last = -2000;   // almeno un secondo e due fra un passaggio e l'altro: neanche toccando in fretta la pagina lampeggia
   b.addEventListener('click', (e) => { if (e.timeStamp - last > 1200) { last = e.timeStamp; set(!b.classList.contains('on')); } });
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { set(false); setTimeout(() => set(true), 1100); }
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { set(false); setTimeout(() => { if (last < 0) { last = performance.now(); set(true); } }, 1100); }
 }`;
 
 const page = (id, t, body) => `<!doctype html>

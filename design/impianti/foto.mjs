@@ -24,6 +24,7 @@ for (const [width, height] of [[1440, 900], [820, 1180], [390, 844], [320, 640]]
     if (width !== 820) await page.screenshot({ path: `${OUT}/${id}-${name}-${width}-prima.jpg`, type: 'jpeg', quality: 85 });
     if (name === 'index' && width !== 820) {
       await page.locator('[data-gesture]').click();
+      if (await page.locator('[data-gesture]').getAttribute('aria-pressed') !== 'false') console.log(`ESCE ${id}: il gesto non si spegne`);
       await page.screenshot({ path: `${OUT}/${id}-spenta-${width}.jpg`, type: 'jpeg', quality: 85 });
     }
     if (width === 1440) {
