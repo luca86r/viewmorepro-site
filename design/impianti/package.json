@@ -1,0 +1,14 @@
+{
+  "name": "impianti",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node costruisci.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/anybody": "5.3.1",
+    "@fontsource-variable/instrument-sans": "5.3.1",
+    "@fontsource/barlow": "5.3.1",
+    "@fontsource/barlow-condensed": "5.3.1"
+  }
+}
