@@ -1,0 +1,38 @@
+# La pubblicazione su GitHub Pages, a https://viewmore.lucarubin.com (#7, #12).
+# Per ora parte SOLO a mano: il sito esce quando la 3.0 è sullo store. Quel giorno si aggiunge «push: branches: [master]»
+# e si mette LIVE a true in src/lib/site.mjs. Dominio e sorgente «GitHub Actions» stanno nelle impostazioni di Pages.
+name: Pubblica
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+env:
+  ASTRO_TELEMETRY_DISABLED: 1
+jobs:
+  costruisci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run build
+      - run: npm run controlla
+      - name: Anteprime di condivisione
+        run: npx playwright install --with-deps chromium && node scripts/anteprime.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+  pubblica:
+    needs: costruisci
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

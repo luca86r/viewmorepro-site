@@ -1,0 +1,31 @@
+---
+import { APP_ID, LIVE, LOCALES, RTL } from '../lib/site.mjs';
+interface Props { title: string; description: string; locale?: string; path?: string }
+// path: la pagina senza la lingua, per esempio '' o 'running-light/'; assente nella 404
+const { title, description, locale = 'en', path } = Astro.props;
+const url = (l: string) => new URL(`/${l}/${path}`, Astro.site).href;
+---
+<!doctype html>
+<html lang={locale} dir={RTL.includes(locale) ? 'rtl' : 'ltr'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="apple-itunes-app" content={`app-id=${APP_ID}`} />
+    <link rel="icon" href="data:," />
+    {!LIVE && <meta name="robots" content="noindex" />}
+    {path !== undefined && (
+      <>
+        <link rel="canonical" href={url(locale)} />
+        {LOCALES.map((l) => <link rel="alternate" hreflang={l} href={url(l)} />)}
+        <link rel="alternate" hreflang="x-default" href={url('en')} />
+        <meta property="og:title" content={title} />
+        <meta property="og:description" content={description} />
+        <meta property="og:url" content={url(locale)} />
+        <meta property="og:image" content={new URL(`/og/${locale}/${path === '' ? 'home' : path.replace(/\/$/, '')}.jpg`, Astro.site).href} />
+      </>
+    )}
+  </head>
+  <body><slot /></body>
+</html>
