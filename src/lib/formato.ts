@@ -5,8 +5,8 @@ export interface Riga { text: string; paid: boolean; name: string; rest: string 
 // Apostrofi e virgolette tipografici; nomi e coppie che non vanno spezzati a capo.
 const rifinisci = (s: string) => s
   .replace(/(\w)'(\w)/g, '$1’$2').replaceAll("'", '’').replace(/"([^"]+)"/g, '“$1”')
-  .replace(/ViewMore Pro|App Store|Apple Watch|(?:iOS|watchOS|version) \d+/g, (m) => m.replace(' ', '\u00a0'))
-  .replace(/\b(in|one)-(app|time)\b/g, '$1-\u2060$2');
+  .replace(/ViewMore Pro|App Store|Apple Watch|(?:iOS|watchOS|versi[oó]ne?|version|versão) \d+/gi, (m) => m.replace(' ', '\u00a0'))
+  .replace(/\b(in|one)-(app|time)\b/gi, '$1-\u2060$2');
 
 function riga(grezzo: string): Riga {
   const paid = / \[paid\]$/.test(grezzo);

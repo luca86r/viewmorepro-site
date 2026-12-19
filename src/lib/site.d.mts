@@ -1,4 +1,5 @@
 export type PageId = 'home' | 'automatic' | 'morse' | 'running' | 'watch' | 'support';
+export const LANGUAGES: Record<string, string>;
 export const LOCALES: string[];
 export const RTL: string[];
 export const PAGES: Record<PageId, string>;

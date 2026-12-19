@@ -38,11 +38,12 @@ section{padding:var(--gap) 0;scroll-margin-top:0}
 .menu nav{position:absolute;inset:72px 0 auto;background:#fff;border-radius:16px;padding:10px 24px;display:grid;box-shadow:0 0 0 3px var(--ink)}
 .menu nav a{min-height:54px;font-size:21px}
 .menu nav .in{display:none}
-.foot{display:flex;gap:28px;padding:24px 0 40px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 48px;padding:24px 0 40px}.foot div{display:flex;flex-wrap:wrap;gap:0 24px}
 
 /* Azioni */
 .btn{display:inline-flex;align-items:center;min-height:54px;text-decoration:none;background:var(--ink);color:#fff;font-weight:600;font-size:19px;border-radius:10px;padding:0 26px;transition:background .15s,transform .15s}
 .btn:hover{background:#000}.btn:active{transform:translateY(1px)}
+.badge{display:block;flex:none;border-radius:9px}.badge img{height:56px;width:auto;max-width:none}
 .more{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:5px;text-decoration-thickness:2px}
 .more:hover{text-decoration-thickness:4px}
 .store{display:flex;align-items:center;gap:24px}

@@ -56,5 +56,5 @@ const app = id === 'home' && {
     )}
     {app && <script is:inline type="application/ld+json" set:html={JSON.stringify(app)} />}
   </head>
-  <body class={id === 'home' ? undefined : 'page'}><Nav here={id} /><main><slot /></main><Foot /></body>
+  <body class={id === 'home' ? undefined : 'page'}><Nav here={id} /><main><slot /></main><Foot here={id} /></body>
 </html>
