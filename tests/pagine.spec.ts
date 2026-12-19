@@ -9,7 +9,7 @@ import { overlaps, fastLoops } from './misure';
 const PAGES = (readdirSync('dist', { recursive: true }) as string[])
   .filter((f) => f === '404.html' || f.endsWith('/index.html')).map((f) => `/${f.replace(/index\.html$/, '')}`).sort();
 
-const WINDOWS = [{ w: 1440, h: 900 }, { w: 1440, h: 780 }, { w: 1280, h: 700 }, { w: 1024, h: 700 }, { w: 390, h: 664 }, { w: 320, h: 568 }];
+const WINDOWS = [{ w: 1440, h: 900 }, { w: 1440, h: 780 }, { w: 1280, h: 700 }, { w: 1024, h: 700 }, { w: 820, h: 1180 }, { w: 390, h: 664 }, { w: 320, h: 568 }];
 const AA = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
 
 async function settle(page: Page) {
@@ -61,6 +61,35 @@ for (const path of PAGES) test.describe(path, () => {
       expect(await top(), 'la prima riga del titolo si è spostata').toBe(during);
     });
   }
+});
+
+// Ciò che risponde a chi visita.
+test('il gesto si spegne, e due tocchi in fretta contano per uno', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/en/');
+  const gesture = page.locator('.gesture');
+  await expect(gesture).toHaveAttribute('aria-pressed', 'true');
+  await page.waitForTimeout(1300);
+  await gesture.dblclick();
+  await expect(gesture).toHaveAttribute('aria-pressed', 'false');
+});
+test('il gesto parte da solo, spento e poi acceso', async ({ page }) => {
+  await page.goto('/en/');
+  await expect(page.locator('.gesture')).toHaveAttribute('aria-pressed', 'false');
+  await expect(page.locator('.gesture')).toHaveAttribute('aria-pressed', 'true');
+});
+test('il menu su iPhone', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/en/');
+  await page.locator('.menu summary').click();
+  await page.locator('.menu').getByRole('link', { name: 'Morse' }).click();
+  await expect(page).toHaveURL(/morse-code-flashlight/);
+});
+test('il campo del Morse', async ({ page }) => {
+  await page.goto('/en/morse-code-flashlight/');
+  await expect(page.locator('.sign b')).toHaveText([...'HELLO']);
+  await page.locator('#message').fill('Café 73');
+  await expect(page.locator('.sign b')).toHaveText([...'CAFE73']);
 });
 
 // Il controllo positivo: pagine sbagliate di proposito, che devono risultare rosse.

@@ -1,0 +1,21 @@
+---
+import type { Pagina } from '../lib/formato';
+import Band from '../components/Band.astro';
+import Closing from '../components/Closing.astro';
+import Faq from '../components/Faq.astro';
+import Hero from '../components/Hero.astro';
+import MorseTry from '../components/MorseTry.astro';
+import Shot from '../components/Shot.astro';
+interface Props { p: Pagina }
+const { p } = Astro.props;
+const learn = p.s('Learn');
+---
+<Hero s={p.s('Hero')} id="morse"><Shot name="morse-hello" first /></Hero>
+<Band s={p.s('Follow')}><div class="detail"><Shot name="morse-hello" kind="crop" /></div></Band>
+<MorseTry s={p.s('Try')} />
+<section class="two white"><div class="wrap"><h2>{learn.t('h2')}</h2>
+  {learn.all('item').map((i, n) => <article><div class="pic low"><Shot name={['morse-dictionary', 'morse-decoder'][n]!} w={270} /></div><h3>{i.name}</h3><p>{i.rest}</p></article>)}
+  <p class="limit">{learn.t('text')}</p>
+</div></section>
+<Faq s={p.s('Good to know')} />
+<Closing s={p.s('Closing')} id="morse" to="watch" />

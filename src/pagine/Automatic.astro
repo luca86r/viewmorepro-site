@@ -1,0 +1,25 @@
+---
+import type { Pagina } from '../lib/formato';
+import { GESTI } from '../lib/figure';
+import { testi } from '../lib/testi';
+import Closing from '../components/Closing.astro';
+import Faq from '../components/Faq.astro';
+import Gesture from '../components/Gesture.astro';
+import Hero from '../components/Hero.astro';
+import Paid from '../components/Paid.astro';
+import Pair from '../components/Pair.astro';
+import Shot from '../components/Shot.astro';
+interface Props { p: Pagina }
+const { p } = Astro.props;
+const c = testi(Astro.currentLocale ?? 'en', 'comuni').s('Common');
+const on = p.s('Turning on'), bright = p.s('Brightness');
+---
+<Hero s={p.s('Hero')} id="automatic"><Gesture /></Hero>
+<section class="each"><div class="wrap"><h2>{on.t('h2')}</h2>
+  {on.voci.map((g, n) => <article><div class="copy"><h3>{g.titolo.text}</h3><Paid of={g.titolo} /><p>{g.t('text')}</p><p class="use">{g.t('use')}</p></div><Pair name={GESTI[n]!} off={c.t('off')} on={c.t('on')} /></article>)}
+</div></section>
+<section class="beside white"><div class="wrap"><Shot name="automations-brightness" w={290} /><div class="copy"><h2>{bright.t('h2')}</h2>
+  <dl>{bright.all('item').map((i) => <div><dt>{i.name}</dt><dd>{i.rest} <Paid of={i} /></dd></div>)}</dl><p>{bright.t('text')}</p>
+</div></div></section>
+<Faq s={p.s('Good to know')} />
+<Closing s={p.s('Closing')} id="automatic" to="running"><Shot name="torch-raise-on" /></Closing>

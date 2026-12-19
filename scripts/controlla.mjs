@@ -2,13 +2,14 @@
 // - link interni, ancore, testi alternativi, id ripetuti;
 // - ogni link all'App Store porta i suoi token, nella lingua della pagina; ogni codice QR si legge e porta dove dice il nome;
 // - lingua, direzione, titolo, descrizione, indirizzo canonico e hreflang di ogni pagina;
+// - con LIVE acceso: la pagina sulla privacy c'è, e nessun testo è ancora segnato «Non si pubblica»;
 // - nessuna frase che la scheda dei fatti vieta (docs/fatti.md).
 // Ogni controllo ha la sua prova in tests/controlla.test.mjs.
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import jsQR from 'jsqr';
-import { LOCALES, PROVIDER, APP_ID, RTL, storeUrl } from '../src/lib/site.mjs';
+import { LOCALES, LIVE, PROVIDER, APP_ID, RTL, storeUrl } from '../src/lib/site.mjs';
 
 // Frasi false in inglese, ovunque; e quelle che nelle pagine promozionali promettono più di ciò che si scarica (#10).
 const FALSE_CLAIMS = [/\b(the |our )?brightest (flashlight|torch|light|app)\b/i, /\bbutton[^.]{0,40} always works\b/i, /\ball features (are )?(free|included)\b/i];
@@ -96,10 +97,10 @@ export function check(dist, { locales = LOCALES, rtl = RTL } = {}) {
   // i codici QR: i quadretti dello SVG diventano punti, e si leggono come farebbe la fotocamera
   const qr = join(dist, 'qr');
   for (const name of existsSync(qr) ? readdirSync(qr) : []) {
-    const svg = readFileSync(join(qr, name), 'utf8'), n = +svg.match(/viewBox="0 0 (\d+)/)[1], k = 8, side = n * k;
+    const svg = readFileSync(join(qr, name), 'utf8'), n = +svg.match(/viewBox="0 0 (\d+)/)[1], k = 8, quiet = 4, side = (n + quiet * 2) * k;
     const px = new Uint8ClampedArray(side * side * 4).fill(255);
     for (const [, x, y] of svg.matchAll(/M(\d+) (\d+)h1v1h-1z/g))
-      for (let i = 0; i < k; i++) for (let j = 0; j < k; j++) { const o = ((+y * k + i) * side + +x * k + j) * 4; px.fill(0, o, o + 3); }
+      for (let i = 0; i < k; i++) for (let j = 0; j < k; j++) { const o = (((+y + quiet) * k + i) * side + (+x + quiet) * k + j) * 4; px.fill(0, o, o + 3); }
     const read = jsQR(px, side, side)?.data, want = storeUrl(name.replace('.svg', ''));
     if (read !== want) errors.push(`/qr/${name}: il codice porta a ${read ?? 'niente'}, non a ${want}`);
   }
@@ -107,8 +108,17 @@ export function check(dist, { locales = LOCALES, rtl = RTL } = {}) {
   return { errors, pages: pages.length };
 }
 
+/** Ciò che deve esserci il giorno dell'uscita, quando LIVE diventa vero. */
+export function ready(dist, testi, { locales = LOCALES } = {}) {
+  const errors = locales.filter((l) => !existsSync(join(dist, l, 'privacy/index.html'))).map((l) => `uscita: manca la pagina sulla privacy in ${l} (#8)`);
+  for (const f of readdirSync(testi, { recursive: true })) if (/[\\/]/.test(f) && f.endsWith('.md') && /^\*\*Non si pubblica/m.test(readFileSync(join(testi, f), 'utf8'))) errors.push(`uscita: ${f} è segnato «Non si pubblica»`);
+  return errors;
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const { errors, pages } = check(fileURLToPath(new URL('../dist/', import.meta.url)));
+  const at = (p) => fileURLToPath(new URL(p, import.meta.url));
+  const { errors, pages } = check(at('../dist/'));
+  if (LIVE) errors.push(...ready(at('../dist/'), at('../src/testi/')));
   if (errors.length) { console.error(`${errors.join('\n')}\n\n${errors.length} problemi in ${pages} pagine.`); process.exit(1); }
   console.log(`${pages} pagine controllate (app ${APP_ID}, fornitore ${PROVIDER}): tutto a posto.`);
 }

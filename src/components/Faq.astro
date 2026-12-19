@@ -1,0 +1,12 @@
+---
+import type { Sezione } from '../lib/formato';
+import Linked from './Linked.astro';
+interface Props { s: Sezione; id?: string }
+const { s, id } = Astro.props;
+const answers = s.all('a');
+if (answers.length !== s.all('q').length) throw new Error(`domande e risposte non sono pari in «${s.nome}»`);
+---
+<section class="faq" id={id}><div class="wrap"><h2>{s.t('h2')}</h2><div>
+  <dl>{s.all('q').map((q, i) => <div><dt>{q.text}</dt><dd><Linked text={answers[i]!.text} /></dd></div>)}</dl>
+  {s.has('safety') && <p class="safety">{s.t('safety')}</p>}
+</div></div></section>

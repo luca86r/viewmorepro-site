@@ -62,4 +62,4 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 ## Contact
 [h2] Still stuck?
 [text] In the app, open Settings and tap Report a Problem. The email already includes your iOS and app versions, which helps us find the cause.
-[email] No mail app, or can't open ViewMore Pro? Write to the support address.
+[email] No mail app, or can't open ViewMore Pro? Write to viewmore@lucarubin.com.

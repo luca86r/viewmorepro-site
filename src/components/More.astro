@@ -1,0 +1,6 @@
+---
+import { PAGES, type PageId } from '../lib/site.mjs';
+interface Props { to: PageId; text: string }
+const { to, text } = Astro.props;
+---
+<a class="more" href={`/${Astro.currentLocale ?? 'en'}/${PAGES[to]}`}>{text}</a>

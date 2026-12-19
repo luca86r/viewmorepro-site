@@ -23,6 +23,7 @@ const context = await browser.newContext({ viewport: { width: 1440, height: 756 
 const page = await context.newPage();
 for (const { path, out } of pages) {
   await page.goto(base + path.replace(/^\/\//, '/'), { waitUntil: 'networkidle' });
+  await page.addStyleTag({ content: '.wide,.get,.store,.hero .note{display:none!important}' });   // in un'immagine non si toccano
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(1000);   // l'entrata del titolo (700 ms) è finita
   await mkdir(dirname(out), { recursive: true });

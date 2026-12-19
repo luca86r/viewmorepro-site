@@ -1,0 +1,14 @@
+---
+import type { Pagina } from '../lib/formato';
+import Faq from '../components/Faq.astro';
+import Linked from '../components/Linked.astro';
+interface Props { p: Pagina }
+const { p } = Astro.props;
+const hero = p.s('Hero'), contact = p.s('Contact');
+const groups = [...p.sezioni.values()].filter((s) => s.has('q')).map((s) => ({ s, id: s.nome.toLowerCase().replaceAll(' ', '-') }));
+---
+<section class="service"><div class="wrap"><h1>{hero.t('h1')}</h1><p class="lead">{hero.t('lead')}</p>
+  <ul class="jump">{groups.map(({ s, id }) => <li><a href={`#${id}`}>{s.t('h2')}</a></li>)}<li><a href="#contact">{contact.t('h2')}</a></li></ul>
+</div></section>
+{groups.map(({ s, id }) => <Faq s={s} id={id} />)}
+<section class="band" id="contact"><div class="wrap"><h2>{contact.t('h2')}</h2><div><p>{contact.t('text')}</p><p><Linked text={contact.t('email')} /></p></div></div></section>

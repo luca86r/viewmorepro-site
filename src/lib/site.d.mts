@@ -1,7 +1,10 @@
+export type PageId = 'home' | 'automatic' | 'morse' | 'running' | 'watch' | 'support';
 export const LOCALES: string[];
 export const RTL: string[];
+export const PAGES: Record<PageId, string>;
 export const APP_ID: string;
 export const PROVIDER: string;
+export const CONTACT: string;
 export const LIVE: boolean;
 export const QR_CODES: string[];
 export function storeUrl(ct: string): string;

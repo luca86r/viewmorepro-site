@@ -1,0 +1,27 @@
+---
+// Il messaggio scritto da chi visita, disegnato in punti e linee. Resta fermo: niente lampeggia.
+import type { Sezione } from '../lib/formato';
+interface Props { s: Sezione }
+const { s } = Astro.props;
+---
+<section class="try"><div class="wrap">
+  <h2>{s.t('h2')}</h2>
+  <label for="message">{s.t('label')}</label>
+  <input id="message" maxlength="40" value={s.t('sample')} autocomplete="off" autocapitalize="characters" spellcheck="false" />
+  <div class="strip" dir="ltr" aria-hidden="true"></div>
+  <p>{s.t('text')}</p>
+</div></section>
+<script>
+  import { segni } from '../lib/morse';
+  const field = document.querySelector<HTMLInputElement>('#message')!, strip = document.querySelector('.strip')!;
+  const el = (tag: string, cls = '') => { const e = document.createElement(tag); if (cls) e.className = cls; return e; };
+  const draw = () => strip.replaceChildren(...segni(field.value).map(({ char, code }) => {
+    const sign = el('span', code ? 'sign' : 'space'), marks = el('span', 'marks'), name = el('b');
+    for (const m of code) marks.append(el('i', m === '-' ? 'dash' : ''));
+    name.textContent = char;
+    sign.append(marks, name);
+    return sign;
+  }));
+  field.addEventListener('input', draw);
+  draw();
+</script>

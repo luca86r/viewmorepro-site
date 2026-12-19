@@ -1,0 +1,13 @@
+---
+// Una cattura vera dell'app, nella sua cornice. `w` è la larghezza massima a cui si vede: decide quale misura si scarica.
+import type { ImageMetadata } from 'astro';
+import { Picture } from 'astro:assets';
+import { testi } from '../lib/testi';
+interface Props { name: string; kind?: 'phone' | 'watch' | 'crop'; class?: string; w?: number; first?: boolean }
+const { name, kind = 'phone', class: cls, w = { phone: 310, watch: 236, crop: 640 }[kind], first = false } = Astro.props;
+const locale = Astro.currentLocale ?? 'en';
+const src = import.meta.glob<ImageMetadata>('../catture/*/*.png', { import: 'default', eager: true })[`../catture/${locale}/${name}.png`];
+if (!src) throw new Error(`manca la cattura ${name} in ${locale}`);
+const widths = { phone: [320, 480, 640, 800], watch: [240, 416], crop: [640, 960, 1206] }[kind];
+---
+<span class:list={[kind, cls]}><Picture src={src} alt={testi(locale, 'comuni').s('Alt').t(name)} formats={['avif']} fallbackFormat="webp" widths={widths} sizes={`(max-width: 640px) min(${w}px, 92vw), ${w}px`} loading={first ? 'eager' : 'lazy'} fetchpriority={first ? 'high' : 'auto'} /></span>
