@@ -175,8 +175,8 @@ dt{font-weight:600;font-size:22px;line-height:1.3}dd{margin-top:4px}dl>div+div{m
 .lost .wrap{min-height:0}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
-/* Titoli per lingua: il tedesco spezza le parole lunghe, le altre scritture vogliono più aria */
-:lang(de) :is(h1,h2,h3){hyphens:auto;overflow-wrap:anywhere}:lang(de) h1{font-size:clamp(50px,7vw,100px)}
+/* Titoli per lingua: in tedesco sono un po' più piccoli, così «Taschenlampe» non si spezza; le altre scritture vogliono più aria */
+:lang(de) :is(h1,h2,h3){overflow-wrap:break-word}:lang(de) h1{font-size:clamp(50px,7vw,100px)}
 :is(:lang(ar),:lang(hi)) :is(h1,h2,h3,.sign b){font-stretch:75%;letter-spacing:0;line-height:1.25}
 :is(:lang(ar),:lang(hi)) h1{font-size:clamp(46px,6.2vw,90px)}
 :is(:lang(ja),:lang(zh)) :is(h1,h2,h3){letter-spacing:0;line-height:1.2;word-break:auto-phrase;text-wrap:wrap;font-weight:800}

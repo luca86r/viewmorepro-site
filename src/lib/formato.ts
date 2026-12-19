@@ -6,7 +6,10 @@ export interface Riga { text: string; paid: boolean; name: string; rest: string 
 const rifinisci = (s: string) => s
   .replace(/(\w)'(\w)/g, '$1’$2').replaceAll("'", '’').replace(/"([^"]+)"/g, '“$1”')
   .replace(/ViewMore Pro|App Store|Apple Watch|(?:iOS|watchOS|versi[oó]ne?|version|versão) \d+/gi, (m) => m.replace(' ', '\u00a0'))
-  .replace(/\b(in|one)-(app|time)\b/gi, '$1-\u2060$2');
+  .replace(/(?<=\p{L})-(?=\p{L}{1,4}(?!\p{L}))/gu, '-\u2060');   // in-app, Reprenez-le, Pegue-o
+
+/** Senza i segni invisibili, per i motori di ricerca e le anteprime. */
+export const piano = (s: string) => s.replaceAll('\u2060', '').replaceAll('\u00a0', ' ');
 
 function riga(grezzo: string): Riga {
   const paid = / \[paid\]$/.test(grezzo);
