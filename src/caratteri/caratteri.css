@@ -1,0 +1,5 @@
+/* Arabo e hindi (scripts/caratteri.mjs). Si scaricano solo nelle pagine in quelle lingue: li nomina solo html:lang(…). */
+@font-face{font-family:"Titoli ar";src:url(ar-titoli.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0600-06FF}
+@font-face{font-family:"Testo ar";src:url(ar-testo.woff2) format("woff2");font-weight:400 600;font-display:swap;unicode-range:U+0600-06FF}
+@font-face{font-family:"Titoli hi";src:url(hi-titoli.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0900-097F,U+200C-200D,U+20B9,U+25CC}
+@font-face{font-family:"Testo hi";src:url(hi-testo.woff2) format("woff2");font-weight:400 600;font-display:swap;unicode-range:U+0900-097F,U+200C-200D,U+20B9,U+25CC}

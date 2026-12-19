@@ -1,7 +1,7 @@
 // I valori del sito in un posto solo: li leggono le pagine, la configurazione e i controlli.
 
 /** Le lingue del sito, in ordine (#9, #18), con il nome che ognuna dà a sé stessa. */
-export const LANGUAGES = { en: 'English', es: 'Español', de: 'Deutsch', fr: 'Français', 'pt-BR': 'Português (Brasil)', it: 'Italiano' };
+export const LANGUAGES = { en: 'English', es: 'Español', de: 'Deutsch', fr: 'Français', 'pt-BR': 'Português (Brasil)', it: 'Italiano', ja: '日本語', 'zh-Hans': '简体中文', ar: 'العربية', hi: 'हिन्दी' };
 export const LOCALES = Object.keys(LANGUAGES);
 export const RTL = ['ar'];
 

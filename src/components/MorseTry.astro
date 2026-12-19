@@ -7,7 +7,7 @@ const { s } = Astro.props;
 <section class="try"><div class="wrap">
   <h2>{s.t('h2')}</h2>
   <label for="message">{s.t('label')}</label>
-  <input id="message" maxlength="40" value={s.t('sample')} autocomplete="off" autocapitalize="characters" spellcheck="false" />
+  <input id="message" dir="ltr" maxlength="40" value={s.t('sample')} autocomplete="off" autocapitalize="characters" spellcheck="false" />
   <div class="strip" dir="ltr" aria-hidden="true"></div>
   <p>{s.t('text')}</p>
 </div></section>

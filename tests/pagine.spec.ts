@@ -79,7 +79,7 @@ test('il gesto parte da solo, spento e poi acceso', async ({ page }) => {
   await expect(page.locator('.gesture')).toHaveAttribute('aria-pressed', 'true');
 });
 test('la radice porta alla lingua del browser', async ({ browser }) => {
-  for (const [locale, path] of [['en-GB', '/en/'], ...(PAGES.includes('/pt-BR/') ? [['pt-PT', '/pt-BR/'], ['it-CH', '/it/'], ['ko-KR', '/en/']] : [])] as const) {
+  for (const [locale, path] of [['en-GB', '/en/'], ...(PAGES.includes('/pt-BR/') ? [['pt-PT', '/pt-BR/'], ['it-CH', '/it/'], ['zh-CN', '/zh-Hans/'], ['ar-EG', '/ar/'], ['ko-KR', '/en/']] : [])] as const) {
     const context = await browser.newContext({ locale });
     const page = await context.newPage();
     await page.goto('/');
