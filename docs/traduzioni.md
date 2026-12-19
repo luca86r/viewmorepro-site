@@ -21,6 +21,10 @@ Per chi traduce e per chi rivede: due persone o agenti diversi. Il formato dei f
 8. **Virgolette, apostrofi e spazi** sono quelli della lingua, già scritti nel file. Il francese mette lo spazio insecabile prima di `: ; ! ? %`.
 9. **I nomi della versione 2.5** (Assistenza) erano tradotti solo in italiano: nelle altre lingue l'app li mostrava in inglese, e si lasciano in inglese.
 
+10. **Giapponese, cinese, arabo, hindi:** l'app trasmette in Morse solo lettere latine e cifre. Dove l'inglese dice «scrivi un messaggio», la traduzione lo precisa (rōmaji, pinyin, lettere latine o inglesi).
+11. **Giapponese e cinese:** i titoli vanno a capo solo fra le parole, e i punti li trova la costruzione (`src/lib/formato.ts`). Il titolo di `[item]` si chiude con `。`, in hindi con `। `.
+12. **Arabo:** virgolette dritte, come nell'app.
+
 ## Il formato, senza eccezioni
 
 - Stessi file, stesse righe, stesso ordine dell'originale. Restano in inglese i titoli `## …` e le posizioni fra parentesi quadre, `[paid]` compreso.

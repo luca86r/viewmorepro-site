@@ -23,6 +23,15 @@ test('posizioni, targhetta, voci e tipografia', () => {
   assert.equal(b.rest, 'Runs. Reprenez-\u2060la.');
   assert.deepEqual([p.s('Hero').voci[0].titolo.text, p.s('Hero').voci[0].titolo.paid], ['Tilt', true]);
 });
+test('giapponese e cinese: nei titoli si va a capo solo fra le parole; nel testo niente cambia', () => {
+  const t = (l, riga) => leggi(`${l}/prova`, `## Hero\n${riga}`).s('Hero');
+  assert.equal(t('ja', '[h1] 持ち上げるだけでライトが点灯。').t('h1'), '持ち上げるだけで\u200bライトが\u200b点灯。');
+  assert.equal(t('zh-Hans', '[h1] 拿起手机，手电筒就亮。').t('h1'), '拿起\u200b手机，\u200b手电筒\u200b就\u200b亮。');
+  assert.equal(t('ja', '[text] ライトが点灯。').t('text'), 'ライトが点灯。');
+  const i = t('zh-Hans', '[item] 亮度。转动表冠。').one('item');
+  assert.deepEqual([i.name, i.rest], ['亮度', '转动表冠。']);
+  assert.equal(t('ar', '[text] نوع "متقطع"').t('text'), 'نوع "متقطع"');
+});
 test('un testo o una sezione che manca ferma la costruzione', () => {
   assert.throws(() => p.s('Hero').t('lead'), /manca il testo \[lead\]/);
   assert.throws(() => p.s('Closing'), /manca la sezione/);
