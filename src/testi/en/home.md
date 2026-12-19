@@ -12,7 +12,7 @@
 
 ## Why another flashlight
 [h2] Your iPhone has a flashlight. This one pays attention.
-[text] For one quick look, the built-in flashlight is fine. But when you keep picking the phone up and putting it down, ViewMore Pro saves you the tapping. With Raise to Turn On, the light is on as soon as you open the app with the phone in your hand. Prefer a switch? There's one big button.
+[text] For one quick look, the built-in flashlight is fine. But when you keep picking the phone up and putting it down, ViewMore Pro saves you the tapping. With Raise to Turn On, the light is on as soon as you open the app with the phone tilted in your hand. Prefer a switch? There's one big button.
 
 ## Automatic
 [h2] Choose the gesture that suits you

@@ -24,7 +24,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 [q] Warum sperrt sich mein iPhone nicht von selbst?
 [a] Solange das Licht an ist oder eine Geste aktiv ist, lässt ViewMore Pro den Bildschirm an. Das verbraucht etwas Batterie. Sperr das iPhone, wenn du fertig bist.
 [q] Kann das Licht gleich beim Öffnen der App angehen?
-[a] Ja. Aktiviere in den Einstellungen unter „Beim Start“ die Option „Taschenlampe beim Start an“. Mit Anheben, Neigen und Aufrichten brauchst du sie nicht.
+[a] Ja. Aktiviere in den Einstellungen der App unter „Beim Start“ die Option „Taschenlampe beim Start an“. Mit Anheben, Neigen und Aufrichten brauchst du sie nicht.
 
 ## Purchases
 [h2] Käufe
@@ -46,7 +46,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 ## Updating
 [h2] Update auf Version 3.0
 [q] Bleiben meine Einstellungen erhalten?
-[a] Ja. Deine Geste, dein Helligkeitsmodus, deine Farbe und die Einstellungen für den Start werden übernommen. Die Taschenlampe startet immer mit konstantem Licht, auch wenn du zuletzt Strobo verwendet hast.
+[a] Ja. Deine Geste, dein Helligkeitsmodus, deine Farbe und die Einstellungen für den Start werden übernommen. Die Helligkeit selbst wird auf 70 % zurückgesetzt. Die Taschenlampe startet immer mit konstantem Licht, auch wenn du zuletzt Strobo verwendet hast.
 [q] Ich finde Motion 1, Motion 2 oder Rotation Mode nicht. Wo sind sie?
 [a] Sie haben neue Namen. Beim Einschalten: Motion 1 ist „Zum Einschalten anheben“, Motion 2 ist „Zum Einschalten neigen“, Rotation Mode ist „Zum Einschalten aufrichten“, Proximity mode ist „Zum Ausschalten abdecken“. Bei der Helligkeit: Motion 1 ist „Heller, wenn aufrecht“, Motion 2 ist „Heller, wenn flach“, Rotation Mode ist „Heller im Querformat“.
 [q] Bleiben meine Käufe erhalten?
@@ -61,5 +61,5 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 
 ## Contact
 [h2] Noch Fragen?
-[text] Öffne in der App die Einstellungen und tippe auf „Problem melden“. Die E-Mail enthält bereits deine iOS- und App-Version. Das hilft uns, die Ursache zu finden.
+[text] Öffne in der App die Einstellungen und tippe auf „Problem melden“. Die E-Mail enthält bereits deine iOS- und App-Version. Das hilft mir, die Ursache zu finden.
 [email] Keine Mail-App, oder lässt sich ViewMore Pro nicht öffnen? Schreib an viewmore@lucarubin.com.
