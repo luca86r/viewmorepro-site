@@ -1,7 +1,8 @@
 // I valori del sito in un posto solo: li leggono le pagine, la configurazione e i controlli.
 
-/** Le lingue pubblicate, in ordine (#9). Una lingua entra qui quando le sue pagine sono approvate. */
-export const LOCALES = ['en'];
+/** Le lingue del sito, in ordine (#9, #18), con il nome che ognuna dà a sé stessa. */
+export const LANGUAGES = { en: 'English', es: 'Español', de: 'Deutsch', fr: 'Français', 'pt-BR': 'Português (Brasil)', it: 'Italiano' };
+export const LOCALES = Object.keys(LANGUAGES);
 export const RTL = ['ar'];
 
 /** Le pagine e il loro indirizzo dopo la lingua. Il nome va anche nei token dell'App Store. */
@@ -15,7 +16,7 @@ export const PAGES = {
 };
 
 export const APP_ID = '409121888';
-/** Il token del fornitore per le campagne: da confermare in App Store Connect prima di pubblicare (#12). */
+/** Il token del fornitore per le campagne, confermato da Luca il 19-12-2026. */
 export const PROVIDER = '408708';
 export const CONTACT = 'viewmore@lucarubin.com';
 

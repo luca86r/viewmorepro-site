@@ -1,9 +1,12 @@
 ---
-// Il pulsante dell'App Store. Da computer, accanto, il codice QR: l'app si installa sul telefono.
+// Il badge ufficiale dell'App Store, nella lingua della pagina, com'è: Apple non permette di modificarlo. Da computer, accanto, il codice QR: l'app si installa sul telefono.
+import type { ImageMetadata } from 'astro';
 import { storeUrl, type PageId } from '../lib/site.mjs';
 import { testi } from '../lib/testi';
 interface Props { id: PageId; place: 'top' | 'end'; text: string }
 const { id, place, text } = Astro.props;
 const locale = Astro.currentLocale ?? 'en';
+const badge = import.meta.glob<ImageMetadata>('../badge/*.svg', { import: 'default', eager: true })[`../badge/${locale}.svg`];
+if (!badge) throw new Error(`manca il badge dell'App Store in ${locale}`);
 ---
-<div class="store"><a class="btn" href={storeUrl(`${locale}-${id}-${place}`)}>{text}</a><span class="qr"><img src={`/qr/${locale}-${id}-qr.svg`} alt="" width="84" height="84" loading="lazy" /><span>{testi(locale, 'comuni').s('Common').t('qr')}</span></span></div>
+<div class="store"><a class="badge" href={storeUrl(`${locale}-${id}-${place}`)}><img src={badge.src} alt={text} width={Math.round(badge.width * 56 / badge.height)} height="56" /></a><span class="qr"><img src={`/qr/${locale}-${id}-qr.svg`} alt="" width="84" height="84" loading="lazy" /><span>{testi(locale, 'comuni').s('Common').t('qr')}</span></span></div>

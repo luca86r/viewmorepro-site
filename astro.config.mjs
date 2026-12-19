@@ -8,6 +8,5 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { format: 'directory' },
   i18n: { defaultLocale: 'en', locales: [...LOCALES], routing: { prefixDefaultLocale: true, redirectToDefaultLocale: false } },
-  redirects: { '/': '/en/' },
-  integrations: [sitemap({ filter: (page) => !page.endsWith('/404/') })],
+  integrations: [sitemap({ filter: (page) => !page.endsWith('/404/') && new URL(page).pathname !== '/' })],
 });

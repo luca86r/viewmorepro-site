@@ -4,18 +4,18 @@ import '@fontsource/barlow/latin-600.css';
 import '@fontsource/barlow-condensed/latin-700.css';
 import '../styles.css';
 import body from '@fontsource/barlow/files/barlow-latin-400-normal.woff2?url';
-import title from '@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2?url';
+import display from '@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2?url';
 import { getImage } from 'astro:assets';
 import icon from '../catture/icona.png';
 import Foot from '../components/Foot.astro';
 import Nav from '../components/Nav.astro';
-import type { Sezione } from '../lib/formato';
+import { piano, type Sezione } from '../lib/formato';
 import { APP_ID, LIVE, LOCALES, PAGES, RTL, type PageId } from '../lib/site.mjs';
 
 interface Props { testa: Sezione; id?: PageId }   // id: assente nella 404, che non ha un indirizzo suo
 const { testa, id } = Astro.props;
 const locale = Astro.currentLocale ?? 'en';
-const description = testa.t('description'), path = id && PAGES[id];
+const title = piano(testa.t('title')), description = piano(testa.t('description')), path = id && PAGES[id];
 const url = (l: string) => new URL(`/${l}/${path}`, Astro.site).href;
 const og = new URL(`/og/${locale}/${path?.replace(/\/$/, '') || 'home'}.jpg`, Astro.site).href;
 const [tab, touch] = await Promise.all([96, 180].map((width) => getImage({ src: icon, width, format: 'png' })));
@@ -30,11 +30,11 @@ const app = id === 'home' && {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{testa.t('title')}</title>
+    <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content="#ebebeb" />
     <meta name="apple-itunes-app" content={`app-id=${APP_ID}`} />
-    <link rel="preload" href={title} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={display} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={body} as="font" type="font/woff2" crossorigin />
     <link rel="icon" type="image/png" href={tab!.src} />
     <link rel="apple-touch-icon" href={touch!.src} />
@@ -47,7 +47,7 @@ const app = id === 'home' && {
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="ViewMore Pro" />
         <meta property="og:locale" content={locale.replace('-', '_')} />
-        <meta property="og:title" content={testa.t('title')} />
+        <meta property="og:title" content={title} />
         <meta property="og:description" content={description} />
         <meta property="og:url" content={url(locale)} />
         <meta property="og:image" content={og} />
@@ -56,5 +56,5 @@ const app = id === 'home' && {
     )}
     {app && <script is:inline type="application/ld+json" set:html={JSON.stringify(app)} />}
   </head>
-  <body class={id === 'home' ? undefined : 'page'}><Nav here={id} /><main><slot /></main><Foot /></body>
+  <body class={id === 'home' ? undefined : 'page'}><Nav here={id} /><main><slot /></main><Foot here={id} /></body>
 </html>

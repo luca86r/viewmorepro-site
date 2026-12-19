@@ -1,7 +1,12 @@
 ---
 // La privacy si aggiunge qui quando la sua pagina esiste (#8).
-import { PAGES } from '../lib/site.mjs';
+import { LANGUAGES, LOCALES, PAGES, type PageId } from '../lib/site.mjs';
 import { testi } from '../lib/testi';
+interface Props { here?: PageId }
+const { here = 'home' } = Astro.props;
 const locale = Astro.currentLocale ?? 'en';
 ---
-<footer class="foot"><a href={`/${locale}/${PAGES.support}`}>{testi(locale, 'comuni').s('Nav').t('support')}</a></footer>
+<footer class="foot">
+  <div><a href={`/${locale}/${PAGES.support}`}>{testi(locale, 'comuni').s('Nav').t('support')}</a></div>
+  {LOCALES.length > 1 && <div>{LOCALES.map((l) => <a href={`/${l}/${PAGES[here]}`} lang={l} hreflang={l} aria-current={l === locale ? 'true' : undefined}>{LANGUAGES[l]}</a>)}</div>}
+</footer>

@@ -78,6 +78,15 @@ test('il gesto parte da solo, spento e poi acceso', async ({ page }) => {
   await expect(page.locator('.gesture')).toHaveAttribute('aria-pressed', 'false');
   await expect(page.locator('.gesture')).toHaveAttribute('aria-pressed', 'true');
 });
+test('la radice porta alla lingua del browser', async ({ browser }) => {
+  for (const [locale, path] of [['en-GB', '/en/'], ...(PAGES.includes('/pt-BR/') ? [['pt-PT', '/pt-BR/'], ['it-CH', '/it/'], ['ko-KR', '/en/']] : [])] as const) {
+    const context = await browser.newContext({ locale });
+    const page = await context.newPage();
+    await page.goto('/');
+    await page.waitForURL(`**${path}`);
+    await context.close();
+  }
+});
 test('il menu su iPhone', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/en/');
