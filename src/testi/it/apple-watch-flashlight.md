@@ -1,7 +1,7 @@
 # Apple Watch · `/en/apple-watch-flashlight/`
 
 [title] Comanda la torcia dell’iPhone da Apple Watch · ViewMore Pro
-[description] Lascia l’iPhone dove ti serve luce, con l’app aperta, e comanda la torcia da Apple Watch: accendi, spegni e regoli la luminosità. Si scarica gratis.
+[description] Lascia l’iPhone dove ti serve luce, con l’app aperta, e comanda la torcia da Apple Watch: accendi, spegni e regola la luminosità. Si scarica gratis.
 
 ## Hero
 [h1] Comanda la torcia dell’iPhone dal polso
@@ -26,7 +26,7 @@
 [q] L’orologio fa luce da solo?
 [a] No. La luce è quella dell’iPhone. L’orologio è il telecomando.
 [q] ViewMore Pro deve essere aperta sull’iPhone?
-[a] Sì, aperta sullo schermo e con l’iPhone sbloccato. Se non lo è, l’orologio ti dice di aprirla.
+[a] Sì, aperta sullo schermo e con l’iPhone sbloccato. Altrimenti l’orologio ti dice di aprirla.
 [q] Perché l’orologio non riesce a riaccendere la luce?
 [a] Se la luce è spenta e usi «Con il pulsante», l’iPhone si blocca da solo come al solito. Sbloccalo con ViewMore Pro sullo schermo e l’orologio torna a funzionare. Per una pausa breve, abbassa la luce invece di spegnerla.
 [q] E se uso «Alza», «Inclina» o «Raddrizza»?
@@ -38,6 +38,6 @@
 
 ## Closing
 [h2] Provala dall’altra parte della stanza
-[text] Apri ViewMore Pro su tutti e due, appoggia l’iPhone da qualche parte e tocca «Accendi». Poi gira la Corona.
+[text] Apri ViewMore Pro su iPhone e Apple Watch, appoggia il telefono da qualche parte e tocca «Accendi». Poi gira la Corona.
 [button] Scarica su App Store
-[link] Lascia accendere la luce al telefono → Automatismi
+[link] Lascia che la luce si accenda da sola → Automatismi

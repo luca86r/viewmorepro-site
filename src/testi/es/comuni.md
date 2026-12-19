@@ -18,7 +18,7 @@
 [on] Encendida
 [less] Menos luz
 [more] Más luz
-[down] Apóyalo
+[down] Déjalo en la mesa
 [up] Levántalo
 
 ## Alt

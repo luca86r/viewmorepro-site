@@ -2,12 +2,12 @@
 
 Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte al punto.
 
-[title] ViewMore Pro Hilfe: Taschenlampe, Käufe, Apple Watch
+[title] Hilfe zu ViewMore Pro: Taschenlampe, Käufe, Apple Watch
 [description] Antworten zur Taschenlampe, zu Käufen, zum Update auf Version 3.0 und zur Apple Watch. Und so meldest du ein Problem.
 
 ## Hero
 [h1] Hilfe zu ViewMore Pro
-[lead] Such deine Frage unten. Wenn sie nicht dabei ist, schreib mir aus der App.
+[lead] Such unten nach deiner Frage. Wenn sie nicht dabei ist, schreib mir aus der App.
 
 ## The light
 [h2] Das Licht
@@ -18,7 +18,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 [q] Das Licht geht aus, während ich das iPhone halte. Warum?
 [a] Mit „Zum Einschalten anheben“ ist das Licht immer aus, wenn das iPhone waagerecht ist und der Bildschirm nach oben zeigt, auch in deiner Hand. Neige es ein wenig, und das Licht kommt zurück. Bei „Zum Einschalten neigen“ ist es aus, wenn du das iPhone aufrecht hältst. Bei „Zum Einschalten aufrichten“, wenn das iPhone quer gedreht ist. Bei „Zum Ausschalten abdecken“, wenn der Sensor oben abgedeckt ist.
 [q] Das Licht geht aus, wenn ich das iPhone sperre oder die App wechsle. Kann ich es anlassen?
-[a] Nein. iOS schaltet die Taschenlampe aus, wenn eine App nicht mehr auf dem Bildschirm ist. Kehrst du zu ViewMore Pro zurück, geht konstantes Licht wieder an. Strobo, Pulsieren, SOS, Morse und Sport stoppen, und du startest sie neu.
+[a] Nein. iOS schaltet die Taschenlampe aus, wenn eine App nicht mehr auf dem Bildschirm ist. Kehrst du zu ViewMore Pro zurück, geht konstantes Licht wieder an. Strobo, Pulsieren, SOS, Morse und Sport stoppen, und du musst sie neu starten.
 [q] Die Helligkeit ändert sich von selbst. Wie stelle ich das ab?
 [a] Tippe auf „Helligkeit“ und wähle „Mit dem Drehregler“.
 [q] Warum sperrt sich mein iPhone nicht von selbst?
@@ -37,8 +37,8 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 [q] Wie entferne ich die Werbung?
 [a] Mit „Werbung entfernen“ in den Einstellungen oder mit „Alles freischalten“. Beides entfernt das Banner und die Vollbildwerbung.
 [q] Da steht „Auf Bestätigung warten“. Was nun?
-[a] Jemand muss den Kauf bestätigen, zum Beispiel ein Elternteil bei einer Kaufanfrage. Er wird freigeschaltet, sobald die Bestätigung eintrifft.
-[q] Ich habe auf einem anderen iPhone gekauft. Zahle ich noch einmal?
+[a] Der Kauf muss erst bestätigt werden, zum Beispiel von einem Elternteil per „Kaufanfrage“. Sobald die Bestätigung eintrifft, wird er freigeschaltet.
+[q] Ich habe schon auf einem anderen iPhone gekauft. Muss ich noch einmal zahlen?
 [a] Nein. Verwende denselben Apple Account, dann wird der Kauf auch dort freigeschaltet. Wenn nicht, tippe auf „Käufe wiederherstellen“.
 [q] Wie beantrage ich eine Erstattung?
 [a] Erstattungen übernimmt Apple. Melde dich bei reportaproblem.apple.com an und wähle den Kauf aus.

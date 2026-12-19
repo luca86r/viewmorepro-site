@@ -15,9 +15,9 @@
 ## How it works
 [h2] Starten, loslaufen
 [hidden] Tiefe Tasche: verdeckt
-[seen] Flache Tasche: sichtbar
+[seen] Kleine Tasche: sichtbar
 [step] Tippe auf „Aktivierung“, wähle „Sport“ und tippe dann auf „Sport starten“.
-[step] Lass das Licht frei. Es sitzt neben der Kamera, eine tiefe Tasche verdeckt es also. Halte das iPhone in der Hand oder nimm eine flache Tasche, aus der es oben herausschaut, mit der Rückseite von dir weg.
+[step] Lass das Licht frei. Es sitzt neben der Kamera, eine tiefe Tasche verdeckt es also. Halte das iPhone in der Hand oder steck es in eine kleine Tasche, aus der es oben herausschaut, mit der Rückseite nach außen.
 [step] Ist die Vorderseite des iPhone abgedeckt, geht der Bildschirm von selbst aus, und das Licht blinkt weiter. Drück nicht die Seitentaste: Wenn du das iPhone sperrst, stoppt Sport.
 [step] Wenn du zurück bist, tippe auf „Beenden“.
 
@@ -27,15 +27,15 @@
 
 ## Good to know
 [h2] Gut zu wissen
-[q] Ersetzt es Reflektoren oder eine Lauflampe?
+[q] Ersetzt Sport Reflektoren oder eine Lauflampe?
 [a] Nein. Es ist eine Ergänzung. Trag etwas Reflektierendes und halte dich an die Verkehrsregeln.
 [q] Kann ich die App beim Laufen verlassen?
 [a] Sport stoppt, wenn du ViewMore Pro verlässt oder das iPhone sperrst, weil iOS die Taschenlampe ausschaltet.
-[q] Kann es mir den Boden beleuchten?
-[a] Sport kann das nicht. Wenn du gehst, probier „Zum Einschalten neigen“: Neige das iPhone nach vorn, und du siehst, wohin du trittst.
-[safety] Sport blinkt mit voller Helligkeit. Blinkende Lichter können bei Menschen mit photosensitiver Epilepsie Anfälle auslösen, auch bei Menschen, denen du begegnest. Richte das Licht niemandem in die Augen. Die App warnt dich, wenn du Sport zum ersten Mal startest.
+[q] Kann Sport auch den Boden beleuchten?
+[a] Nein. Wenn du gehst, probier „Zum Einschalten neigen“: Neige das iPhone nach vorn, und du siehst, wohin du trittst.
+[safety] Sport blinkt mit voller Helligkeit. Blinkende Lichter können bei Menschen mit photosensitiver Epilepsie Anfälle auslösen, auch bei Menschen, denen du begegnest. Leuchte damit niemandem in die Augen. Die App warnt dich, wenn du Sport zum ersten Mal startest.
 
 ## Closing
-[h2] Zwei Blitze pro Sekunde. Ein Tippen genügt.
+[h2] Zwei Blitze pro Sekunde. Einmal tippen genügt.
 [button] Laden im App Store
-[link] Mehr Wege, das Licht einzuschalten → Automatismi
+[link] Das Licht anders einschalten → Automatismi

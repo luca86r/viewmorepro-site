@@ -16,14 +16,14 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 [q] La linterna no se enciende. ¿Qué puedo hacer?
 [a] Cierra cualquier app que esté usando la cámara. Si el iPhone está caliente, deja que se enfríe: hasta entonces, la linterna puede dar menos luz o no estar disponible.
 [q] La luz se apaga mientras sostengo el teléfono. ¿Por qué?
-[a] Con “Levantar para encender”, la luz está apagada siempre que el teléfono está plano y boca arriba, incluso en la mano. Inclínalo un poco y la luz vuelve. Con Inclinar, está apagada cuando sostienes el teléfono en vertical. Con Enderezar, cuando el teléfono está de lado. Con Tapar, cuando el sensor de la parte superior está tapado.
+[a] Con “Levantar para encender”, la luz está apagada siempre que el teléfono está en horizontal con la pantalla hacia arriba, incluso en la mano. Inclínalo un poco y la luz vuelve. Con Inclinar, está apagada cuando sostienes el teléfono en vertical. Con Enderezar, cuando el teléfono está de lado. Con Tapar, cuando el sensor de la parte superior está tapado.
 [q] La luz se apaga cuando bloqueo el iPhone o cambio de app. ¿Puedo mantenerla encendida?
 [a] No. iOS apaga la linterna cuando una app deja de estar en pantalla. Vuelve a ViewMore Pro y la luz fija se enciende de nuevo. Estrobo, Onda, SOS, Morse y Sport se detienen, y hay que volver a iniciarlos.
 [q] El brillo cambia solo. ¿Cómo lo evito?
 [a] Toca Brillo y elige “Con el dial”.
 [q] ¿Por qué el iPhone no se bloquea solo?
 [a] Mientras la luz está encendida, o un gesto está a la espera, ViewMore Pro mantiene la pantalla activa. Esto consume algo de batería. Bloquea el iPhone cuando termines.
-[q] ¿Puedo encender la luz en cuanto se abre la app?
+[q] ¿Puede encenderse la luz al abrir la app?
 [a] Sí. En Ajustes, en “Al abrir”, activa “Linterna encendida al abrir”. Con Levantar, Inclinar y Enderezar no hace falta.
 
 ## Purchases
@@ -46,7 +46,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 ## Updating
 [h2] Actualizar a la versión 3.0
 [q] ¿Se conservan mis ajustes?
-[a] Sí. Se conservan el gesto, el modo de brillo, el color y los ajustes de apertura. La linterna siempre empieza con luz fija, aunque la última vez usaras Estrobo.
+[a] Sí. Se conservan el gesto, el modo de brillo, el color y los ajustes de “Al abrir”. La linterna siempre empieza con luz fija, aunque la última vez usaras Estrobo.
 [q] No encuentro Motion 1, Motion 2 ni Rotation Mode. ¿Dónde están?
 [a] Tienen nombres nuevos. Para encender: Motion 1 es “Levantar para encender”, Motion 2 es “Inclinar para encender”, Rotation Mode es “Enderezar para encender” y Proximity mode es “Tapar para apagar”. Para el brillo: Motion 1 es “Más luz en vertical”, Motion 2 es “Más luz boca arriba” y Rotation Mode es “Más luz de lado”.
 [q] ¿Conservo mis compras?

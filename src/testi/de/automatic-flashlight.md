@@ -1,6 +1,6 @@
 # Automatismi · `/en/automatic-flashlight/`
 
-[title] Automatische Taschenlampe fürs iPhone · ViewMore Pro
+[title] Automatische Taschenlampen-App fürs iPhone · ViewMore Pro
 [description] App öffnen, iPhone in die Hand nehmen, und das Licht ist an. Fünf Wege, es ohne Taste zu schalten: Anheben ist kostenlos, die anderen sind optionale Käufe.
 
 ## Hero
@@ -17,7 +17,7 @@
 [use] Gut für: Arbeiten, bei denen du immer wieder nachsehen musst. Leg das iPhone hin und nimm es hoch, wenn du Licht brauchst. Du willst Licht beim Arbeiten? Leg es mit dem Bildschirm nach unten, dann bleibt das Licht an und zeigt nach oben.
 ### Zum Einschalten neigen [paid]
 [text] Aus, solange du das iPhone aufrecht hältst. An in jeder anderen Lage, etwa zum Boden geneigt.
-[use] Gut für: unterwegs zu Fuß. Hältst du das iPhone senkrecht, ist das Licht aus. Neige es nach vorn, um zu sehen, wohin du trittst.
+[use] Gut für: Wege zu Fuß. Hältst du das iPhone senkrecht, ist das Licht aus. Neige es nach vorn, um zu sehen, wohin du trittst.
 ### Zum Einschalten schütteln [paid]
 [text] Einmal schütteln schaltet das Licht ein. Noch einmal schaltet es aus.
 [use] Gut für: Handschuhe, oder wenn du den Bildschirm nicht sehen kannst.
@@ -33,8 +33,8 @@
 [h2] Helligkeit, die deiner Hand folgt
 [item] Heller im Querformat. Je weiter du das iPhone zur Seite drehst, desto heller wird das Licht.
 [item] Heller, wenn aufrecht. Am hellsten, wenn du das Licht geradeaus richtest. [paid]
-[item] Heller, wenn flach. Am hellsten, wenn das iPhone flach ist und das Licht auf den Boden zeigt. [paid]
-[text] Machst du es lieber selbst? Wähle „Mit dem Drehregler“ und stell sie von Hand ein.
+[item] Heller, wenn flach. Am hellsten, wenn du das iPhone flach hältst und das Licht auf den Boden zeigt. [paid]
+[text] Machst du es lieber selbst? Wähle „Mit dem Drehregler“ und stell die Helligkeit von Hand ein.
 
 ## Good to know
 [h2] Gut zu wissen

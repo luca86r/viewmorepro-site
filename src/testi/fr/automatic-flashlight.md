@@ -1,11 +1,11 @@
 # Automatismi · `/en/automatic-flashlight/`
 
 [title] Lampe torche automatique pour iPhone · ViewMore Pro
-[description] Ouvrez l’app, prenez l’iPhone : c’est allumé. Cinq gestes pour votre lampe torche, sans bouton : « Lever » est gratuit, les autres en achat facultatif.
+[description] Ouvrez l’app, prenez l’iPhone : c’est allumé. Cinq gestes pour commander la lampe torche sans bouton. « Lever » est gratuit, les autres en achat facultatif.
 
 ## Hero
 [h1] Une lampe torche qui s’allume toute seule
-[lead] Choisissez un geste une seule fois. Ensuite, tant que l’app est ouverte, c’est la façon dont vous tenez l’iPhone qui allume et éteint la lumière.
+[lead] Il suffit de choisir un geste une fois. Ensuite, tant que l’app est ouverte, c’est la façon dont vous tenez l’iPhone qui allume et éteint la lumière.
 [button] Télécharger dans l’App Store
 [note] Téléchargement gratuit, avec « Lever pour allumer » et « Plus vive sur le côté » compris. Les autres modes automatiques sont des achats intégrés facultatifs.
 [video] Raise to Turn On, in mano e sul tavolo
@@ -13,7 +13,7 @@
 ## Turning on
 [h2] Cinq gestes. Choisissez-en un.
 ### Lever pour allumer
-[text] Éteinte tant que le téléphone est posé à plat, écran vers le haut. Allumée dès que vous le relevez. Si vous le tenez à l’horizontale dans la main, elle s’éteint aussi.
+[text] Lumière éteinte tant que le téléphone est posé à plat, écran vers le haut. Allumée dès que vous le relevez. Si vous le tenez à l’horizontale dans la main, elle s’éteint aussi.
 [use] Pratique pour les travaux où l’on s’arrête souvent pour regarder. Posez le téléphone, prenez-le quand il vous faut de la lumière. Vous voulez éclairer pendant que vous travaillez ? Posez-le écran vers le bas : la lumière reste allumée, orientée vers le haut.
 ### Incliner pour allumer [paid]
 [text] Éteinte quand vous tenez le téléphone à la verticale. Allumée dans toute autre position, par exemple incliné vers le sol.
@@ -23,7 +23,7 @@
 [use] Pratique avec des gants, ou quand vous ne voyez pas l’écran.
 ### Couvrir pour éteindre [paid]
 [text] Éteinte tant que le capteur en haut de l’écran est couvert. Allumée quand il est découvert. Sur iPhone uniquement.
-[use] Pratique dans la poche. Rangez-y le téléphone sans le verrouiller : l’écran et la lumière s’éteignent. Sortez-le : la lumière est allumée.
+[use] Pratique dans la poche. Rangez-y le téléphone sans le verrouiller : l’écran et la lumière s’éteignent. Sortez-le : la lumière se rallume.
 ### Redresser pour allumer [paid]
 [text] Éteinte quand le téléphone est tourné sur le côté. Allumée dans toute autre position.
 [use] Pratique pour éteindre d’un tour de poignet.
@@ -46,7 +46,7 @@
 [a] Choisissez « Avec le bouton ». Le bouton central allume et éteint la lumière.
 
 ## Closing
-[h2] Posez-la. Reprenez-la.
+[h2] Posez l’iPhone. Reprenez-le.
 [text] Choisissez « Lever pour allumer », posez le téléphone écran vers le haut, puis reprenez-le. Ce mode est gratuit.
 [button] Télécharger dans l’App Store
 [link] Vous allez courir ? → Corsa

@@ -6,7 +6,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 [description] Des réponses sur la lampe torche, les achats, le passage à la version 3.0 et l’Apple Watch, et comment signaler un problème.
 
 ## Hero
-[h1] Aide de ViewMore Pro
+[h1] Aide ViewMore Pro
 [lead] Cherchez votre question ci-dessous. Si elle n’y est pas, écrivez-moi depuis l’app.
 
 ## The light
@@ -31,7 +31,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 [q] Comment restaurer ce que j’ai acheté ?
 [a] Ouvrez « Réglages » dans l’app et touchez « Restaurer les achats », tout en bas. Utilisez le compte Apple avec lequel vous avez acheté.
 [q] Y a-t-il des abonnements ?
-[a] Non. Chaque achat est un achat unique.
+[a] Non. Chaque achat se paie une seule fois.
 [q] Que comprend « Tout débloquer » ?
 [a] Tous les modes payants, et la suppression des publicités. Vous pouvez aussi débloquer les modes un par un, dans « Réglages », sous « Fonctions supplémentaires ».
 [q] Comment supprimer les publicités ?
@@ -39,7 +39,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 [q] L’app affiche « En attente d’approbation ». Que faire ?
 [a] L’achat doit être approuvé par quelqu’un, par exemple un parent avec « Demande d’autorisation d’achat ». Il se débloque dès que l’approbation arrive.
 [q] J’ai acheté sur un autre iPhone. Dois-je payer de nouveau ?
-[a] Non. Utilisez le même compte Apple et l’achat se débloque là aussi. Sinon, touchez « Restaurer les achats ».
+[a] Non. Utilisez le même compte Apple et l’achat se débloque là aussi. S’il reste bloqué, touchez « Restaurer les achats ».
 [q] Comment demander un remboursement ?
 [a] C’est Apple qui gère les remboursements. Connectez-vous à reportaproblem.apple.com et choisissez l’achat.
 
@@ -51,7 +51,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 [a] Ils ont un nouveau nom. Pour l’allumage : « Motion 1 » est « Lever pour allumer », « Motion 2 » est « Incliner pour allumer », « Rotation Mode » est « Redresser pour allumer », « Proximity mode » est « Couvrir pour éteindre ». Pour la luminosité : « Motion 1 » est « Plus vive à la verticale », « Motion 2 » est « Plus vive à plat », « Rotation Mode » est « Plus vive sur le côté ».
 [q] Mes achats sont-ils conservés ?
 [a] Oui. Si quelque chose semble bloqué, touchez « Restaurer les achats » en bas de « Réglages ».
-[q] Mon iPhone a iOS 16. Puis-je faire la mise à jour ?
+[q] Mon iPhone est sous iOS 16. Puis-je faire la mise à jour ?
 [a] La version 3.0 nécessite iOS 17 ou version ultérieure. Vous pouvez continuer à utiliser la version 2.5.
 
 ## Apple Watch

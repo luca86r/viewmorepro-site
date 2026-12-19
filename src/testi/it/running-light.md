@@ -16,9 +16,9 @@
 [h2] Avvialo e vai
 [hidden] Tasca profonda: nascosta
 [seen] Tasca poco profonda: visibile
-[step] Tocca Accensione, scegli Sport, poi tocca «Avvia Sport».
+[step] Tocca «Accensione», scegli Sport, poi tocca «Avvia Sport».
 [step] Lascia scoperta la luce. È accanto alla fotocamera, quindi una tasca profonda la nasconde. Tieni il telefono in mano, oppure usa una tasca poco profonda da cui spunti la parte alta, con il retro rivolto verso l’esterno.
-[step] Quando il davanti del telefono è coperto, lo schermo si spegne da solo e la luce continua a lampeggiare. Non premere il tasto laterale: bloccare l’iPhone ferma Sport.
+[step] Quando il davanti del telefono è coperto, lo schermo si spegne da solo e la luce continua a lampeggiare. Non premere il tasto laterale: se blocchi l’iPhone, Sport si ferma.
 [step] Quando torni, tocca «Esci».
 
 ## On the watch
@@ -31,9 +31,9 @@
 [a] No. È un’aggiunta. Indossa qualcosa di riflettente e rispetta le regole della strada.
 [q] Posso uscire dall’app mentre corro?
 [a] Se esci da ViewMore Pro o blocchi l’iPhone, Sport si ferma, perché iOS spegne la torcia.
-[q] Può illuminarmi il terreno?
+[q] Può illuminarmi la strada?
 [a] Sport no. Se cammini, prova «Inclina per accendere»: inclini il telefono in avanti e vedi dove metti i piedi.
-[safety] Sport lampeggia alla luminosità massima. Le luci a intermittenza possono provocare crisi in chi soffre di epilessia fotosensibile, comprese le persone che incroci. Non puntarlo negli occhi di nessuno. L’app ti avvisa la prima volta che avvii Sport.
+[safety] Sport lampeggia alla luminosità massima. Le luci a intermittenza possono provocare crisi in chi soffre di epilessia fotosensibile, comprese le persone che incroci. Non puntare la luce negli occhi di nessuno. L’app ti avvisa la prima volta che avvii Sport.
 
 ## Closing
 [h2] Due flash al secondo. Un tocco per partire.

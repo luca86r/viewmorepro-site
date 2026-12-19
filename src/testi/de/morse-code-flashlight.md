@@ -4,7 +4,7 @@
 [description] Schreib eine Nachricht, und die Taschenlampe deines iPhone morst sie Buchstabe für Buchstabe, immer wieder. Mit Morsealphabet und Decoder. Kostenlos laden.
 
 ## Hero
-[h1] Schreib etwas. Deine Taschenlampe sendet es.
+[h1] Du schreibst. Deine Taschenlampe morst.
 [lead] Wähle „Morse“ unter dem Drehregler, schreib bis zu 40 Zeichen und tippe auf „Senden“. ViewMore Pro blinkt deine Nachricht im internationalen Morsecode und wiederholt sie, bis du auf „Stopp“ tippst.
 [button] Laden im App Store
 [note] Kostenlos laden, Morse ist inklusive.
@@ -30,11 +30,11 @@
 [q] Welche Zeichen kann ich senden?
 [a] Die Buchstaben A bis Z, Ziffern und . , ? ! / @ = +. Akzente und Umlautpunkte fallen weg: „Café“ wird als CAFE gesendet, „grün“ als GRUN. Buchstaben aus anderen Alphabeten werden übersprungen, und die App sagt dir, welche.
 [q] Kann ich das iPhone beim Senden sperren?
-[a] Nein. Lass ViewMore Pro auf dem Bildschirm geöffnet. Wenn du das iPhone sperrst oder die App wechselst, stoppt die Nachricht.
+[a] Nein. Lass ViewMore Pro auf dem Bildschirm geöffnet. Wenn du das iPhone sperrst oder die App wechselst, stoppt die Übertragung.
 [q] Brauche ich Morse, um SOS zu senden?
 [a] Nein. SOS ist eine eigene Lichtart, direkt neben Morse. Wähle sie, schalte das Licht ein, und das Signal wiederholt sich.
 [q] Was passiert mit den Gesten?
-[a] Anheben, Neigen, Aufrichten und Abdecken sind pausiert, solange „Morse“ ausgewählt ist. Mit „Zum Einschalten schütteln“ startet oder stoppt Schütteln die Nachricht.
+[a] Anheben, Neigen, Aufrichten und Abdecken sind pausiert, solange „Morse“ ausgewählt ist. Mit „Zum Einschalten schütteln“ startest oder stoppst du die Nachricht durch Schütteln.
 [q] Kann ich von der Apple Watch aus senden?
 [a] Ja. Schreib die Nachricht zuerst auf dem iPhone. Dann startest und stoppst du sie am Handgelenk.
 [safety] Morse und SOS blinken. Blinkende Lichter können bei Menschen mit photosensitiver Epilepsie Anfälle auslösen. Richte sie nicht auf andere Menschen, ohne diese vorher zu warnen.

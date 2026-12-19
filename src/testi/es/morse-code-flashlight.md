@@ -5,7 +5,7 @@
 
 ## Hero
 [h1] Escribe un mensaje. Tu linterna lo transmite.
-[lead] Elige Morse debajo del dial, escribe hasta 40 caracteres y toca Transmitir. ViewMore Pro transmite tu mensaje con parpadeos, en código Morse internacional, y lo repite hasta que tocas Detener.
+[lead] Elige Morse debajo del dial, escribe hasta 40 caracteres y toca Transmitir. ViewMore Pro transmite tu mensaje con parpadeos, en código Morse internacional, y lo repite hasta que toques Detener.
 [button] Consíguelo en el App Store
 [note] Descarga gratuita, con Morse incluido.
 
@@ -28,7 +28,7 @@
 ## Good to know
 [h2] Conviene saber
 [q] ¿Qué caracteres puedo transmitir?
-[a] Las letras de la A a la Z, los números y . , ? ! / @ = +. Los acentos se quitan, así que “café” sale como CAFE. Las letras de otros alfabetos se omiten, y la app te dice cuáles.
+[a] Las letras de la A a la Z, los números y . , ? ! / @ = +. Los acentos se quitan, así que “café” sale como CAFE y la ñ, como N. Las letras de otros alfabetos se omiten, y la app te dice cuáles.
 [q] ¿Puedo bloquear el iPhone mientras transmite?
 [a] No. Mantén ViewMore Pro abierta en pantalla. Si bloqueas el teléfono o cambias de app, el mensaje se detiene.
 [q] ¿Necesito Morse para enviar un SOS?

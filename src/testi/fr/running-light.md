@@ -3,7 +3,7 @@
 **Non si pubblica finché Sport non è stato provato in corsa su un telefono:** dove si porta, se il LED resta scoperto, se lo schermo si spegne.
 
 [title] Lumière clignotante pour courir la nuit · ViewMore Pro
-[description] Une lumière clignotante sur iPhone pour la course à pied ou la marche de nuit : deux flashs par seconde, luminosité maximale, arrêt sur Apple Watch.
+[description] Une lumière clignotante sur iPhone pour courir ou marcher la nuit : deux flashs par seconde, luminosité maximale, bouton d’arrêt sur Apple Watch.
 
 ## Hero
 [h1] Une lumière clignotante pour courir la nuit
@@ -27,7 +27,7 @@
 
 ## Good to know
 [h2] Bon à savoir
-[q] Est-ce que Sport remplace un équipement réfléchissant ou une lampe de course ?
+[q] Est-ce que Sport remplace un équipement réfléchissant ou une lampe de running ?
 [a] Non. C’est un complément. Portez quelque chose de réfléchissant et respectez le code de la route.
 [q] Puis-je quitter l’app pendant que je cours ?
 [a] Sport s’arrête si vous quittez ViewMore Pro ou verrouillez l’iPhone, car iOS éteint la lampe torche.
@@ -36,6 +36,6 @@
 [safety] Sport clignote à luminosité maximale. Les lumières clignotantes peuvent provoquer des crises chez les personnes atteintes d’épilepsie photosensible, y compris celles que vous croisez. Ne dirigez la lumière vers les yeux de personne. L’app vous avertit la première fois que vous lancez Sport.
 
 ## Closing
-[h2] Deux flashs par seconde. Lancés d’un toucher.
+[h2] Deux flashs par seconde. Un toucher suffit.
 [button] Télécharger dans l’App Store
 [link] D’autres façons d’allumer la lumière → Automatismi

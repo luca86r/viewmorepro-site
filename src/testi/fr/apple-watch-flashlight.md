@@ -1,11 +1,11 @@
 # Apple Watch · `/en/apple-watch-flashlight/`
 
-[title] Lampe torche d’iPhone pilotée par Apple Watch · ViewMore Pro
-[description] Laissez l’iPhone là où il faut de la lumière, app ouverte. Depuis l’Apple Watch, allumez, éteignez et réglez sa lampe torche. Téléchargement gratuit.
+[title] Lampe torche de l’iPhone depuis l’Apple Watch · ViewMore Pro
+[description] Laissez l’iPhone là où il faut de la lumière, app ouverte, et pilotez sa lampe torche depuis l’Apple Watch : marche, arrêt, luminosité. Téléchargement gratuit.
 
 ## Hero
 [h1] Pilotez la lampe torche de l’iPhone depuis votre poignet
-[lead] Laissez l’iPhone là où vous avez besoin de lumière, avec ViewMore Pro ouverte. Depuis votre Apple Watch, allumez et éteignez la lampe torche, et rendez-la plus vive ou moins vive.
+[lead] Laissez l’iPhone là où vous avez besoin de lumière, avec l’app ViewMore Pro ouverte. Depuis votre Apple Watch, allumez et éteignez la lampe torche, et réglez sa luminosité.
 [button] Télécharger dans l’App Store
 [note] Téléchargement gratuit, app pour la montre comprise. Nécessite watchOS 10 ou version ultérieure, et un iPhone avec iOS 17 ou version ultérieure.
 
@@ -23,7 +23,7 @@
 
 ## Good to know
 [h2] Bon à savoir
-[q] La montre éclaire-t-elle toute seule ?
+[q] Est-ce la montre qui éclaire ?
 [a] Non. La lumière est celle de l’iPhone. La montre sert de télécommande.
 [q] ViewMore Pro doit-elle être ouverte sur l’iPhone ?
 [a] Oui, ouverte à l’écran, avec l’iPhone déverrouillé. Sinon, la montre vous demande de l’ouvrir.

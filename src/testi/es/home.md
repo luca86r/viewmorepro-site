@@ -1,7 +1,7 @@
 # Home · `/en/`
 
 [title] ViewMore Pro: linterna que se enciende al levantar el iPhone
-[description] Una linterna para iPhone que responde a cómo lo sostienes. Apóyalo y la luz se apaga. Levántalo y se vuelve a encender. Descarga gratuita.
+[description] Una linterna para iPhone que responde a cómo lo sostienes. Déjalo en la mesa y la luz se apaga. Levántalo y se vuelve a encender. Descarga gratuita.
 
 ## Hero
 [h1] Levántalo. Ya hay luz.
@@ -16,7 +16,7 @@
 
 ## Automatic
 [h2] Elige el gesto que más te convenga
-[item] Levantar para encender. Apagada con el teléfono plano, boca arriba. Encendida en cuanto lo inclinas para levantarlo.
+[item] Levantar para encender. Apagada con el teléfono boca arriba. Encendida en cuanto lo inclinas al levantarlo.
 [item] Inclinar para encender. Apagada con el teléfono en vertical, encendida cuando lo inclinas hacia el suelo. [paid]
 [item] Agitar para encender. Una sacudida enciende la luz, otra la apaga. [paid]
 [item] Tapar para apagar. Apagada con el teléfono en el bolsillo, encendida cuando lo sacas. [paid]
@@ -39,7 +39,7 @@
 [safety] Estrobo, Onda, SOS, Morse y Sport parpadean. Las luces que parpadean pueden provocar crisis en personas con epilepsia fotosensible. No las dirijas hacia otras personas sin avisarlas.
 
 ## Screen Light
-[h2] Más suave, y en color
+[h2] Más suave y en color
 [text] A veces el LED es demasiado. “Luz de pantalla” llena toda la pantalla de blanco, blanco cálido, rojo o el color que prefieras.
 [video] Luce dallo schermo: bianco caldo, poi rosso, con un passaggio lento
 

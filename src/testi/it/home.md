@@ -1,7 +1,7 @@
 # Home · `/en/`
 
 [title] ViewMore Pro: la torcia che si accende quando la sollevi
-[description] Una torcia per iPhone che risponde a come la tieni. Posala e la luce si spegne. Sollevala e si riaccende. Si scarica gratis.
+[description] Una torcia per iPhone che sa come la tieni. Posala e la luce si spegne. Sollevala e si riaccende. Si scarica gratis.
 
 ## Hero
 [h1] Sollevala. È già accesa.
@@ -55,7 +55,7 @@
 
 ## Closing
 [h2] Prova il gesto stasera
-[text] Apri ViewMore Pro, tocca Accensione e scegli «Alza per accendere». Posa l’iPhone con lo schermo in su. Ora riprendilo.
+[text] Apri ViewMore Pro, tocca «Accensione» e scegli «Alza per accendere». Posa l’iPhone con lo schermo in su. Ora riprendilo.
 [button] Scarica su App Store
 [note] Si scarica gratis. Alcune modalità sono acquisti in-app facoltativi. Richiede iOS 17 o successivo.
 [maker] Creata da Luca Rubin. Sull’App Store dal 2010, rifatta da zero per la versione 3.0.

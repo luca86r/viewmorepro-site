@@ -34,7 +34,7 @@
 [q] Mi serve il Morse per trasmettere un SOS?
 [a] No. SOS è un tipo di luce a sé, accanto a Morse. Sceglilo, accendi la luce e si ripete.
 [q] Che cosa succede ai gesti?
-[a] «Alza», «Inclina», «Raddrizza» e «Copri» sono sospesi mentre è scelto Morse. Con «Scuoti per accendere», una scossa avvia o ferma il messaggio.
+[a] «Alza», «Inclina», «Raddrizza» e «Copri» restano sospesi finché è selezionato Morse. Con «Scuoti per accendere», una scossa avvia o ferma il messaggio.
 [q] Posso trasmettere da Apple Watch?
 [a] Sì. Prima scrivi il messaggio sull’iPhone. Poi lo avvii e lo fermi dal polso.
 [safety] Morse e SOS lampeggiano. Le luci a intermittenza possono provocare crisi in chi soffre di epilessia fotosensibile. Non puntarle verso altre persone senza avvisarle.

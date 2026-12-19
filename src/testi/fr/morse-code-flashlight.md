@@ -16,14 +16,14 @@
 ## Try
 [h2] Votre message en morse
 [label] Votre message
-[sample] HELLO
+[sample] SALUT
 [text] Les signes courts sont des points, les longs sont des traits.
 
 ## Learn
 [h2] Apprenez le code peu à peu
 [item] Dictionnaire. Tous les caractères que vous pouvez envoyer, avec leurs points et leurs traits. Touchez-en un et la lampe torche le fait clignoter une fois.
 [item] Décoder. Vous avez vu un signal ? Saisissez les points et les traits, terminez chaque lettre et lisez le texte.
-[text] Les deux se trouvent dans « Réglages », sous « Morse ». « Décoder » fonctionne à la main : il ne lit pas les flashs avec l’appareil photo.
+[text] Les deux se trouvent dans « Réglages », sous « Morse ». Avec « Décoder », la saisie se fait à la main : l’app ne lit pas les flashs avec l’appareil photo.
 
 ## Good to know
 [h2] Bon à savoir

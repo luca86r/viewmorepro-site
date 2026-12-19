@@ -13,14 +13,14 @@
 ## Turning on
 [h2] Cinco gestos. Elige uno.
 ### Levantar para encender
-[text] Apagada mientras el teléfono está plano, boca arriba. Encendida en cuanto lo inclinas para levantarlo. Si lo sostienes plano en la mano, también se apaga.
-[use] Útil para: tareas en las que te detienes a mirar una y otra vez. Deja el teléfono y levántalo cuando necesites luz. ¿Quieres luz mientras trabajas? Déjalo boca abajo y sigue encendida, apuntando hacia arriba.
+[text] Apagada mientras el teléfono está boca arriba. Encendida en cuanto lo inclinas al levantarlo. Si lo sostienes boca arriba en la mano, también se apaga.
+[use] Útil para: tareas en las que te detienes a mirar una y otra vez. Deja el teléfono y levántalo cuando necesites luz. ¿Quieres luz mientras trabajas? Déjalo boca abajo: la luz sigue encendida y apunta hacia arriba.
 ### Inclinar para encender [paid]
 [text] Apagada mientras sostienes el teléfono en vertical. Encendida en cualquier otra posición, por ejemplo inclinado hacia el suelo.
 [use] Útil para: caminar. Con el teléfono en vertical, la luz está apagada. Inclínalo hacia delante para ver dónde pisas.
 ### Agitar para encender [paid]
 [text] Una sacudida enciende la luz. Otra la apaga.
-[use] Útil para: cuando llevas guantes o no puedes ver la pantalla.
+[use] Útil para: usar la linterna con guantes o sin ver la pantalla.
 ### Tapar para apagar [paid]
 [text] Apagada mientras el sensor de la parte superior de la pantalla está tapado. Encendida cuando lo destapas. Solo en el iPhone.
 [use] Útil para: el bolsillo. Guarda el teléfono sin bloquearlo: la pantalla y la luz se apagan. Sácalo y la luz se enciende.
@@ -33,7 +33,7 @@
 [h2] Un brillo que sigue tu mano
 [item] Más luz de lado. Cuanto más giras el teléfono de lado, más intensa es la luz.
 [item] Más luz en vertical. Al máximo cuando apuntas la luz al frente. [paid]
-[item] Más luz boca arriba. Al máximo cuando el teléfono está plano, apuntando al suelo. [paid]
+[item] Más luz boca arriba. Al máximo cuando el teléfono está boca arriba, con la luz apuntando al suelo. [paid]
 [text] ¿Prefieres hacerlo tú? Elige “Con el dial” y ajusta el brillo a mano.
 
 ## Good to know
@@ -46,7 +46,7 @@
 [a] Elige “Con el botón”. El botón central enciende y apaga la luz.
 
 ## Closing
-[h2] Apóyalo. Levántalo.
+[h2] Déjalo en la mesa. Levántalo.
 [text] Elige “Levantar para encender”, deja el teléfono boca arriba y vuelve a levantarlo. Ese modo es gratis.
 [button] Consíguelo en el App Store
 [link] ¿Sales a correr? → Corsa

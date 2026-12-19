@@ -1,7 +1,7 @@
 # Apple Watch · `/en/apple-watch-flashlight/`
 
 [title] Linterna del iPhone desde el Apple Watch · ViewMore Pro
-[description] Deja el iPhone donde necesites luz, con la app abierta, y controla la linterna desde el Apple Watch: encender, apagar y brillo. Descarga gratuita.
+[description] Deja el iPhone donde necesites luz, con la app abierta, y controla la linterna desde el Apple Watch: encendido, apagado y brillo. Descarga gratuita.
 
 ## Hero
 [h1] Controla la linterna del iPhone desde la muñeca
@@ -19,7 +19,7 @@
 
 ## When it helps
 [h2] ¿Manos ocupadas? Deja el teléfono donde está.
-[text] Apoya el iPhone en un estante y apúntalo hacia lo que estás haciendo. ¿Demasiada luz? Gira la corona. ¿Listo? Toca Apagar.
+[text] Apoya el iPhone en un estante y apúntalo hacia lo que estás haciendo. ¿Demasiada luz? Gira la corona. ¿Has terminado? Toca Apagar.
 
 ## Good to know
 [h2] Conviene saber
@@ -37,7 +37,7 @@
 [a] Sí. Escribe el mensaje en el iPhone y luego toca Transmitir en el reloj.
 
 ## Closing
-[h2] Pruébalo con el teléfono lejos de ti
+[h2] Pruébalo desde el otro lado de la habitación
 [text] Abre ViewMore Pro en los dos, apoya el iPhone en algún lugar y toca Encender. Después, gira la corona.
 [button] Consíguelo en el App Store
 [link] Deja que el teléfono encienda la luz → Automatismi
