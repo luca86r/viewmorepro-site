@@ -16,7 +16,7 @@ Prese da Luca il 18-12-2026.
 - **Indirizzo.** `viewmore.lucarubin.com`.
 - **Contatto.** In Assistenza si scrive a `viewmore@lucarubin.com`, lo stesso indirizzo dell'app (19-12-2026, #6).
 - **Grafica e testi di tutte le pagine** approvati il 19-12-2026 (PR #16). Il prototipo del design è nella storia di git, commit `84a7f3c`, cartella `design/sito`.
-- **Traduzioni** in spagnolo, tedesco, francese, portoghese (Brasile) e italiano approvate il 19-12-2026 (PR #19, #18).
+- **Traduzioni** in spagnolo, tedesco, francese, portoghese (Brasile) e italiano approvate il 19-12-2026 (PR #19, #18); in giapponese, cinese semplificato, arabo e hindi lo stesso giorno (PR #22, #18).
 - **Privacy.** Il sito ospita anche la pagina sulla privacy che serve all'app (#8).
 - **Repository pubblico.** Niente dati di vendita in documenti e issue.
 
