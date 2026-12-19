@@ -71,8 +71,8 @@ I nomi inglesi sono quelli dell'app.
 
 - Comanda la torcia **dell'iPhone**: accende, spegne, cambia tipo di luce, regola la luminosità con la Digital Crown.
 - Serve l'app aperta sull'iPhone; se non lo è, l'orologio dice come fare. Con «With the Button» e luce spenta l'iPhone si blocca come al solito, e da lì l'orologio non può più accendere la luce. L'orologio non fa luce da solo.
-- Il Morse si scrive sull'iPhone e si avvia e ferma dall'orologio. In Strobe, toccando la frequenza, la Corona regola quella.
-- Con Raise, Tilt e Straighten l'orologio dice «Auto» e propone di passare al manuale. Con Shake e Cover accende e spegne. Con una luminosità automatica la Corona propone il manuale. In Sport l'orologio può solo uscire.
+- Il Morse si scrive sull'iPhone e si avvia e ferma dall'orologio. In Strobe, toccando la frequenza, la Digital Crown regola quella.
+- Con Raise, Tilt e Straighten l'orologio dice «Auto» e propone di passare al manuale. Con Shake e Cover accende e spegne. Con una luminosità automatica la Digital Crown propone il manuale. In Sport l'orologio può solo uscire.
 
 ## Acquisti e pubblicità
 
@@ -90,7 +90,7 @@ I nomi inglesi sono quelli dell'app.
 
 ## Sicurezza
 
-- Strobe, Pulse, SOS, Morse, Sport e Color in Motion lampeggiano e possono dare problemi a chi ha l'epilessia fotosensibile. L'app avvisa la prima volta.
+- Strobe, Pulse, SOS, Morse, Sport e Color in Motion possono causare problemi a chi soffre di epilessia fotosensibile. È la frase dell'app, decisa da Luca, e il sito la usa uguale (Color in Motion cambia colore piano, non lampeggia). L'app avvisa la prima volta.
 - Dove il sito le mostra serve l'avviso. Nessun video o animazione del sito lampeggia.
 
 ## Non si può dire

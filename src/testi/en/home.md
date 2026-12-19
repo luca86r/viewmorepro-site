@@ -36,7 +36,7 @@
 [item] SOS. The international distress signal, on repeat.
 [item] Morse. Type a message and the flashlight sends it.
 [link] Send a message in Morse → Morse
-[safety] Strobe, Pulse, SOS, Morse and Sport flash. Flashing lights can cause seizures in people with photosensitive epilepsy. Don't point them at others without warning them.
+[safety] Strobe, Pulse, SOS, Morse and Sport flash. Flashing lights can cause problems for people with photosensitive epilepsy. Don't point them at others without warning them.
 
 ## Screen Light
 [h2] Softer, and in color

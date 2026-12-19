@@ -36,7 +36,7 @@
 [item] SOS. La señal internacional de socorro, una y otra vez.
 [item] Morse. Escribe un mensaje y la linterna lo transmite.
 [link] Transmite un mensaje en Morse → Morse
-[safety] Estrobo, Onda, SOS, Morse y Sport parpadean. Las luces que parpadean pueden provocar crisis en personas con epilepsia fotosensible. No las dirijas hacia otras personas sin avisarlas.
+[safety] Estrobo, Onda, SOS, Morse y Sport parpadean. Las luces que parpadean pueden causar problemas a personas con epilepsia fotosensible. No las dirijas hacia otras personas sin avisarlas.
 
 ## Screen Light
 [h2] Más suave y en color

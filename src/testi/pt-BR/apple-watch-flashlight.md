@@ -15,7 +15,7 @@
 [item] Brilho. Gire a Digital Crown.
 [item] Tipo de luz. Fixa, Estrobo, Pulso, SOS ou Morse. No Estrobo, toque na frequência para ajustá-la também com a Digital Crown.
 [item] Esporte. Se estiver ativo no iPhone, você pode encerrá-lo pelo relógio.
-[safety] Estrobo, Pulso, SOS, Morse e Esporte piscam. Luzes intermitentes podem provocar crises em pessoas com epilepsia fotossensível. Não as aponte para outras pessoas sem avisá-las.
+[safety] Estrobo, Pulso, SOS, Morse e Esporte piscam. Luzes intermitentes podem causar problemas em pessoas com epilepsia fotossensível. Não as aponte para outras pessoas sem avisá-las.
 
 ## When it helps
 [h2] Mãos ocupadas? Deixe o celular onde está.

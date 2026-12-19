@@ -36,7 +36,7 @@
 [item] SOS. Le signal de détresse international, en boucle.
 [item] Morse. Écrivez un message et la lampe torche l’envoie.
 [link] Envoyer un message en morse → Morse
-[safety] Strobo, Onde, SOS, Morse et Sport clignotent. Les lumières clignotantes peuvent provoquer des crises chez les personnes atteintes d’épilepsie photosensible. Ne les dirigez pas vers d’autres personnes sans les prévenir.
+[safety] Strobo, Onde, SOS, Morse et Sport clignotent. Les lumières clignotantes peuvent causer des problèmes aux personnes atteintes d’épilepsie photosensible. Ne les dirigez pas vers d’autres personnes sans les prévenir.
 
 ## Screen Light
 [h2] Plus douce, et en couleur
@@ -50,7 +50,7 @@
 
 ## Apple Watch
 [h2] Pilotez-la depuis votre poignet
-[text] Laissez l’iPhone là où vous avez besoin de lumière, avec l’app ViewMore Pro ouverte. Depuis votre montre, allumez ou éteignez, changez de type de lumière et réglez la luminosité avec la Digital Crown.
+[text] Laissez l’iPhone là où vous avez besoin de lumière, avec l’app ViewMore Pro ouverte. Depuis votre montre, allumez ou éteignez, changez de type de lumière et réglez la luminosité avec la Digital Crown.
 [link] Découvrir l’app sur Apple Watch → Apple Watch
 
 ## Closing

@@ -33,7 +33,7 @@
 [a] O modo Esporte para se você sair do ViewMore Pro ou bloquear o iPhone, porque o iOS apaga a lanterna.
 [q] Ele ilumina o chão para mim?
 [a] O modo Esporte, não. Se você for caminhar, experimente Inclinar para Acender: incline o celular para a frente e veja onde pisa.
-[safety] O modo Esporte pisca com o brilho máximo. Luzes intermitentes podem provocar crises em pessoas com epilepsia fotossensível, inclusive em quem cruza com você. Não aponte a luz para os olhos de ninguém. O app avisa na primeira vez que você inicia o modo Esporte.
+[safety] O modo Esporte pisca com o brilho máximo. Luzes intermitentes podem causar problemas em pessoas com epilepsia fotossensível, inclusive em quem cruza com você. Não aponte a luz para os olhos de ninguém. O app avisa na primeira vez que você inicia o modo Esporte.
 
 ## Closing
 [h2] Dois flashes por segundo. Um toque para iniciar.

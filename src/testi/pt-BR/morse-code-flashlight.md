@@ -37,7 +37,7 @@
 [a] Elevar, Inclinar, Endireitar e Cobrir ficam em pausa enquanto Morse está selecionado. Com Agitar para Acender, uma sacudida inicia ou interrompe a mensagem.
 [q] Posso transmitir pelo Apple Watch?
 [a] Sim. Primeiro, escreva a mensagem no iPhone. Depois, inicie e pare a transmissão pelo pulso.
-[safety] Morse e SOS piscam. Luzes intermitentes podem provocar crises em pessoas com epilepsia fotossensível. Não as aponte para outras pessoas sem avisá-las.
+[safety] Morse e SOS piscam. Luzes intermitentes podem causar problemas em pessoas com epilepsia fotossensível. Não as aponte para outras pessoas sem avisá-las.
 
 ## Closing
 [h2] Comece pelo seu nome

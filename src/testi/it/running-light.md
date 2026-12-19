@@ -33,7 +33,7 @@
 [a] Se esci da ViewMore Pro o blocchi l’iPhone, Sport si ferma, perché iOS spegne la torcia.
 [q] Può illuminarmi la strada?
 [a] Sport no. Se cammini, prova «Inclina per accendere»: inclini il telefono in avanti e vedi dove metti i piedi.
-[safety] Sport lampeggia alla luminosità massima. Le luci a intermittenza possono provocare crisi in chi soffre di epilessia fotosensibile, comprese le persone che incroci. Non puntare la luce negli occhi di nessuno. L’app ti avvisa la prima volta che avvii Sport.
+[safety] Sport lampeggia alla luminosità massima. Le luci che lampeggiano possono causare problemi a chi soffre di epilessia fotosensibile, comprese le persone che incroci. Non puntare la luce negli occhi di nessuno. L’app ti avvisa la prima volta che avvii Sport.
 
 ## Closing
 [h2] Due flash al secondo. Un tocco per partire.

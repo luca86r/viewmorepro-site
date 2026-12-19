@@ -35,5 +35,5 @@
 [sport] Sport running
 [watch-torch-70] ViewMore Pro on Apple Watch, light on at 70%
 [watch-torch-off] ViewMore Pro on Apple Watch, light off
-[watch-strobe] Strobe on Apple Watch, the Crown sets the frequency
+[watch-strobe] Strobe on Apple Watch, the Digital Crown sets the frequency
 [watch-sport] Sport on Apple Watch, with the Exit button

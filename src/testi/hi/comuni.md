@@ -35,5 +35,5 @@
 [sport] स्पोर्ट चालू
 [watch-torch-70] Apple Watch पर ViewMore Pro, लाइट 70% पर चालू
 [watch-torch-off] Apple Watch पर ViewMore Pro, लाइट बंद
-[watch-strobe] Apple Watch पर स्ट्रोब, Crown फ़्रीक्वेंसी सेट करता है
+[watch-strobe] Apple Watch पर स्ट्रोब, Digital Crown फ़्रीक्वेंसी सेट करता है
 [watch-sport] Apple Watch पर स्पोर्ट, “बाहर निकलें” बटन के साथ

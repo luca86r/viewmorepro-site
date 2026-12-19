@@ -33,7 +33,7 @@
 [a] Sport s’arrête si vous quittez ViewMore Pro ou verrouillez l’iPhone, car iOS éteint la lampe torche.
 [q] Peut-il éclairer le sol devant moi ?
 [a] Sport, non. Si vous marchez, essayez « Incliner pour allumer » : penchez le téléphone vers l’avant et vous voyez où vous posez les pieds.
-[safety] Sport clignote à luminosité maximale. Les lumières clignotantes peuvent provoquer des crises chez les personnes atteintes d’épilepsie photosensible, y compris celles que vous croisez. Ne dirigez la lumière vers les yeux de personne. L’app vous avertit la première fois que vous lancez Sport.
+[safety] Sport clignote à luminosité maximale. Les lumières clignotantes peuvent causer des problèmes aux personnes atteintes d’épilepsie photosensible, y compris celles que vous croisez. Ne dirigez la lumière vers les yeux de personne. L’app vous avertit la première fois que vous lancez Sport.
 
 ## Closing
 [h2] Deux flashs par seconde. Un toucher suffit.

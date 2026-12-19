@@ -37,7 +37,7 @@
 [a] « Lever », « Incliner », « Redresser » et « Couvrir » sont en pause tant que Morse est sélectionné. Avec « Secouer pour allumer », une secousse lance ou arrête le message.
 [q] Puis-je envoyer depuis mon Apple Watch ?
 [a] Oui. Écrivez d’abord le message sur l’iPhone. Ensuite, lancez-le et arrêtez-le depuis votre poignet.
-[safety] Morse et SOS clignotent. Les lumières clignotantes peuvent provoquer des crises chez les personnes atteintes d’épilepsie photosensible. Ne les dirigez pas vers d’autres personnes sans les prévenir.
+[safety] Morse et SOS clignotent. Les lumières clignotantes peuvent causer des problèmes aux personnes atteintes d’épilepsie photosensible. Ne les dirigez pas vers d’autres personnes sans les prévenir.
 
 ## Closing
 [h2] Commencez par votre nom

@@ -37,7 +37,7 @@
 [a] Anheben, Neigen, Aufrichten und Abdecken sind pausiert, solange „Morse“ ausgewählt ist. Mit „Zum Einschalten schütteln“ startest oder stoppst du die Nachricht durch Schütteln.
 [q] Kann ich von der Apple Watch aus senden?
 [a] Ja. Schreib die Nachricht zuerst auf dem iPhone. Dann startest und stoppst du sie am Handgelenk.
-[safety] Morse und SOS blinken. Blinkende Lichter können bei Menschen mit photosensitiver Epilepsie Anfälle auslösen. Richte sie nicht auf andere Menschen, ohne diese vorher zu warnen.
+[safety] Morse und SOS blinken. Blinkende Lichter können bei Menschen mit photosensitiver Epilepsie Probleme verursachen. Richte sie nicht auf andere Menschen, ohne diese vorher zu warnen.
 
 ## Closing
 [h2] Fang mit deinem Namen an

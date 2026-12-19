@@ -15,7 +15,7 @@
 [item] Helligkeit. Dreh die Digital Crown.
 [item] Lichtart. Konstant, Strobo, Pulsieren, SOS oder Morse. Tippe bei Strobo auf die Frequenz, dann stellst du auch sie mit der Digital Crown ein.
 [item] Sport. Wenn Sport auf dem iPhone läuft, kannst du es auf der Uhr beenden.
-[safety] Strobo, Pulsieren, SOS, Morse und Sport blinken. Blinkende Lichter können bei Menschen mit photosensitiver Epilepsie Anfälle auslösen. Richte sie nicht auf andere Menschen, ohne diese vorher zu warnen.
+[safety] Strobo, Pulsieren, SOS, Morse und Sport blinken. Blinkende Lichter können bei Menschen mit photosensitiver Epilepsie Probleme verursachen. Richte sie nicht auf andere Menschen, ohne diese vorher zu warnen.
 
 ## When it helps
 [h2] Beide Hände voll? Lass das iPhone, wo es ist.

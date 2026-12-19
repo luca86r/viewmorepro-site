@@ -36,7 +36,7 @@
 [item] SOS. O sinal internacional de socorro, repetido até você apagar.
 [item] Morse. Digite uma mensagem e a lanterna a transmite.
 [link] Transmita uma mensagem em Morse → Morse
-[safety] Estrobo, Pulso, SOS, Morse e Esporte piscam. Luzes intermitentes podem provocar crises em pessoas com epilepsia fotossensível. Não as aponte para outras pessoas sem avisá-las.
+[safety] Estrobo, Pulso, SOS, Morse e Esporte piscam. Luzes intermitentes podem causar problemas em pessoas com epilepsia fotossensível. Não as aponte para outras pessoas sem avisá-las.
 
 ## Screen Light
 [h2] Mais suave e em cores

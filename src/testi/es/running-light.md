@@ -33,7 +33,7 @@
 [a] Sport se detiene si sales de ViewMore Pro o bloqueas el iPhone, porque iOS apaga la linterna.
 [q] ¿Puede iluminarme el suelo?
 [a] Sport no. Si vas caminando, prueba “Inclinar para encender”: inclina el teléfono hacia delante y verás dónde pisas.
-[safety] Sport parpadea con el brillo al máximo. Las luces que parpadean pueden provocar crisis en personas con epilepsia fotosensible, incluidas las personas con las que te cruzas. No dirijas la luz a los ojos de nadie. La app te avisa la primera vez que inicias Sport.
+[safety] Sport parpadea con el brillo al máximo. Las luces que parpadean pueden causar problemas a personas con epilepsia fotosensible, incluidas las personas con las que te cruzas. No dirijas la luz a los ojos de nadie. La app te avisa la primera vez que inicias Sport.
 
 ## Closing
 [h2] Dos parpadeos por segundo. Un toque y empieza.

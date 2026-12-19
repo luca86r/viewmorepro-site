@@ -36,7 +36,7 @@
 [item] SOS. Il segnale internazionale di soccorso, a ripetizione.
 [item] Morse. Scrivi un messaggio e la torcia lo trasmette.
 [link] Trasmetti un messaggio in Morse → Morse
-[safety] Strobo, Onda, SOS, Morse e Sport lampeggiano. Le luci a intermittenza possono provocare crisi in chi soffre di epilessia fotosensibile. Non puntarle verso altre persone senza avvisarle.
+[safety] Strobo, Onda, SOS, Morse e Sport lampeggiano. Le luci che lampeggiano possono causare problemi a chi soffre di epilessia fotosensibile. Non puntarle verso altre persone senza avvisarle.
 
 ## Screen Light
 [h2] Più morbida, e a colori
@@ -50,7 +50,7 @@
 
 ## Apple Watch
 [h2] Comandala dal polso
-[text] Lascia l’iPhone dove ti serve luce, con ViewMore Pro aperta. Dall’orologio accendi e spegni, cambi il tipo di luce e regoli la luminosità con la Corona.
+[text] Lascia l’iPhone dove ti serve luce, con ViewMore Pro aperta. Dall’orologio accendi e spegni, cambi il tipo di luce e regoli la luminosità con la Digital Crown.
 [link] Guardala su Apple Watch → Apple Watch
 
 ## Closing
