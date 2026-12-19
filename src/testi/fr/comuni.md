@@ -35,5 +35,5 @@
 [sport] Sport en cours
 [watch-torch-70] ViewMore Pro sur Apple Watch, lumière allumée à 70 %
 [watch-torch-off] ViewMore Pro sur Apple Watch, lumière éteinte
-[watch-strobe] Strobo sur Apple Watch, la Digital Crown règle la fréquence
+[watch-strobe] Strobo sur Apple Watch, la Digital Crown règle la fréquence
 [watch-sport] Sport sur Apple Watch, avec le bouton « Quitter »

@@ -37,7 +37,7 @@
 [a] Levantar, Inclinar, Enderezar y Tapar se ponen en pausa mientras Morse está seleccionado. Con “Agitar para encender”, una sacudida inicia o detiene el mensaje.
 [q] ¿Puedo transmitir desde el Apple Watch?
 [a] Sí. Escribe primero el mensaje en el iPhone. Luego inícialo y detenlo desde la muñeca.
-[safety] Morse y SOS parpadean. Las luces que parpadean pueden provocar crisis en personas con epilepsia fotosensible. No las dirijas hacia otras personas sin avisarlas.
+[safety] Morse y SOS parpadean. Las luces que parpadean pueden causar problemas a personas con epilepsia fotosensible. No las dirijas hacia otras personas sin avisarlas.
 
 ## Closing
 [h2] Empieza por tu nombre

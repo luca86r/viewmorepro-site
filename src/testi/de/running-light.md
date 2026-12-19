@@ -33,7 +33,7 @@
 [a] Sport stoppt, wenn du ViewMore Pro verlässt oder das iPhone sperrst, weil iOS die Taschenlampe ausschaltet.
 [q] Kann Sport auch den Boden beleuchten?
 [a] Nein. Wenn du gehst, probier „Zum Einschalten neigen“: Neige das iPhone nach vorn, und du siehst, wohin du trittst.
-[safety] Sport blinkt mit voller Helligkeit. Blinkende Lichter können bei Menschen mit photosensitiver Epilepsie Anfälle auslösen, auch bei Menschen, denen du begegnest. Leuchte damit niemandem in die Augen. Die App warnt dich, wenn du Sport zum ersten Mal startest.
+[safety] Sport blinkt mit voller Helligkeit. Blinkende Lichter können bei Menschen mit photosensitiver Epilepsie Probleme verursachen, auch bei Menschen, denen du begegnest. Leuchte damit niemandem in die Augen. Die App warnt dich, wenn du Sport zum ersten Mal startest.
 
 ## Closing
 [h2] Zwei Blitze pro Sekunde. Einmal tippen genügt.

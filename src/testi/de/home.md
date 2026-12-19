@@ -36,7 +36,7 @@
 [item] SOS. Das internationale Notsignal, in Dauerschleife.
 [item] Morse. Schreib eine Nachricht, und die Taschenlampe sendet sie.
 [link] Eine Nachricht morsen → Morse
-[safety] Strobo, Pulsieren, SOS, Morse und Sport blinken. Blinkende Lichter können bei Menschen mit photosensitiver Epilepsie Anfälle auslösen. Richte sie nicht auf andere Menschen, ohne diese vorher zu warnen.
+[safety] Strobo, Pulsieren, SOS, Morse und Sport blinken. Blinkende Lichter können bei Menschen mit photosensitiver Epilepsie Probleme verursachen. Richte sie nicht auf andere Menschen, ohne diese vorher zu warnen.
 
 ## Screen Light
 [h2] Sanfter und in Farbe

@@ -35,5 +35,5 @@
 [sport] Sport en marcha
 [watch-torch-70] ViewMore Pro en el Apple Watch, luz encendida al 70 %
 [watch-torch-off] ViewMore Pro en el Apple Watch, luz apagada
-[watch-strobe] Estrobo en el Apple Watch, la corona ajusta la frecuencia
+[watch-strobe] Estrobo en el Apple Watch, la corona Digital Crown ajusta la frecuencia
 [watch-sport] Sport en el Apple Watch, con el botón Salir

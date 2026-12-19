@@ -37,7 +37,7 @@
 [a] «Alza», «Inclina», «Raddrizza» e «Copri» restano sospesi finché è selezionato Morse. Con «Scuoti per accendere», una scossa avvia o ferma il messaggio.
 [q] Posso trasmettere da Apple Watch?
 [a] Sì. Prima scrivi il messaggio sull’iPhone. Poi lo avvii e lo fermi dal polso.
-[safety] Morse e SOS lampeggiano. Le luci a intermittenza possono provocare crisi in chi soffre di epilessia fotosensibile. Non puntarle verso altre persone senza avvisarle.
+[safety] Morse e SOS lampeggiano. Le luci che lampeggiano possono causare problemi a chi soffre di epilessia fotosensibile. Non puntarle verso altre persone senza avvisarle.
 
 ## Closing
 [h2] Comincia dal tuo nome

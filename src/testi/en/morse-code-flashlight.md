@@ -37,7 +37,7 @@
 [a] Raise, Tilt, Straighten and Cover pause while Morse is selected. With Shake to Turn On, a shake starts or stops the message.
 [q] Can I send from my Apple Watch?
 [a] Yes. Write the message on the iPhone first. Then start and stop it from your wrist.
-[safety] Morse and SOS flash. Flashing lights can cause seizures in people with photosensitive epilepsy. Don't point them at others without warning them.
+[safety] Morse and SOS flash. Flashing lights can cause problems for people with photosensitive epilepsy. Don't point them at others without warning them.
 
 ## Closing
 [h2] Start with your name

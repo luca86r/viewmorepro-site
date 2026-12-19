@@ -13,13 +13,13 @@
 [h2] What you can do from the watch
 [item] On and off. One big button.
 [item] Brightness. Turn the Digital Crown.
-[item] Kind of light. Steady, Strobe, Pulse, SOS or Morse. In Strobe, tap the frequency and the Crown sets that too.
+[item] Kind of light. Steady, Strobe, Pulse, SOS or Morse. In Strobe, tap the frequency and the Digital Crown sets that too.
 [item] Sport. If it's running on the iPhone, you can end it from the watch.
-[safety] Strobe, Pulse, SOS, Morse and Sport flash. Flashing lights can cause seizures in people with photosensitive epilepsy. Don't point them at others without warning them.
+[safety] Strobe, Pulse, SOS, Morse and Sport flash. Flashing lights can cause problems for people with photosensitive epilepsy. Don't point them at others without warning them.
 
 ## When it helps
 [h2] Both hands busy? Leave the phone where it is.
-[text] Lean the iPhone on a shelf and point it at what you're doing. Too bright? Turn the Crown. Finished? Tap Turn Off.
+[text] Lean the iPhone on a shelf and point it at what you're doing. Too bright? Turn the Digital Crown. Finished? Tap Turn Off.
 
 ## Good to know
 [h2] Good to know
@@ -31,13 +31,13 @@
 [a] If the light is off and you use With the Button, the iPhone locks by itself as usual. Unlock it with ViewMore Pro on screen, and the watch works again. To pause for a moment, dim the light instead of turning it off.
 [q] What if I use Raise, Tilt or Straighten?
 [a] The phone's position decides, so the watch shows Auto. Tap it and confirm to switch the iPhone to With the Button and With the Dial. The light stays as it is.
-[q] The Crown doesn't change the brightness. Why?
-[a] The iPhone is using an automatic brightness, like Brighter Sideways. Turn the Crown, and the watch offers to switch to manual.
+[q] The Digital Crown doesn't change the brightness. Why?
+[a] The iPhone is using an automatic brightness, like Brighter Sideways. Turn the Digital Crown, and the watch offers to switch to manual.
 [q] Can I send Morse from the watch?
 [a] Yes. Write the message on the iPhone, then tap Send on the watch.
 
 ## Closing
 [h2] Try it with the phone across the room
-[text] Open ViewMore Pro on both, lean the iPhone somewhere and tap Turn On. Then turn the Crown.
+[text] Open ViewMore Pro on both, lean the iPhone somewhere and tap Turn On. Then turn the Digital Crown.
 [button] Download on the App Store
 [link] Let the phone turn the light on → Automatismi

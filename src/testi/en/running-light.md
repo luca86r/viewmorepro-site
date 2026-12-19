@@ -33,7 +33,7 @@
 [a] Sport stops if you leave ViewMore Pro or lock the iPhone, because iOS turns the flashlight off.
 [q] Can it light the ground for me?
 [a] Sport can't. If you're walking, try Tilt to Turn On: tip the phone forward and you see where you're stepping.
-[safety] Sport flashes at full brightness. Flashing lights can cause seizures in people with photosensitive epilepsy, including people you pass. Don't point it at anyone's eyes. The app warns you the first time you start Sport.
+[safety] Sport flashes at full brightness. Flashing lights can cause problems for people with photosensitive epilepsy, including people you pass. Don't point it at anyone's eyes. The app warns you the first time you start Sport.
 
 ## Closing
 [h2] Two flashes a second. One tap to start.
