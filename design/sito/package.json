@@ -1,0 +1,14 @@
+{
+  "name": "sito-design",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node costruisci.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/noto-sans-arabic": "^5.3.1",
+    "@fontsource-variable/noto-sans-devanagari": "^5.3.2",
+    "@fontsource/barlow": "5.3.1",
+    "@fontsource/barlow-condensed": "5.3.1"
+  }
+}

@@ -36,7 +36,9 @@ I nomi inglesi sono quelli dell'app.
 - Raise si spegne anche tenendo il telefono in piano in mano, schermo in su, entro circa 26° dall'orizzontale. Schermo in giù resta accesa.
 - Cover usa il sensore di prossimità, che gli iPad non hanno.
 - Con Raise, Tilt e Straighten il pulsante apre gli Automatismi, non accende e non spegne. Vietato «the button always works».
-- Durante il Morse le accensioni automatiche sono sospese.
+- Durante il Morse Raise, Tilt, Straighten e Cover sono sospese; con Shake una scossa trasmette o ferma.
+- Uscendo dall'app o bloccando l'iPhone, la luce fissa si riaccende al ritorno; quelle che lampeggiano e Sport si fermano e non ripartono.
+- Se la fotocamera è in uso o il telefono è caldo, il LED può non accendersi o essere più debole (limite di iOS).
 
 ## Luminosità automatica
 
@@ -47,6 +49,8 @@ I nomi inglesi sono quelli dell'app.
 
 - Si scrive un messaggio, fino a 40 caratteri, e la torcia lo ripete in codice internazionale.
 - Lettere latine, cifre e la punteggiatura `. , ? ! / @ = +`. I caratteri di altre scritture si saltano, e l'app lo dice.
+- Gli accenti si tolgono («café» diventa CAFE). Un messaggio cambiato durante la trasmissione entra alla ripetizione successiva. Il pulsante dice Send e Stop.
+- Toccare un segno del dizionario lo fa lampeggiare una volta.
 - Durante la trasmissione l'app evidenzia il carattere trasmesso.
 - Dizionario dei segni, e decodifica di punti e linee **inseriti a mano**. Vietato far credere che legga i lampi con la fotocamera.
 
@@ -67,13 +71,22 @@ I nomi inglesi sono quelli dell'app.
 
 - Comanda la torcia **dell'iPhone**: accende, spegne, cambia tipo di luce, regola la luminosità con la Digital Crown.
 - Serve l'app aperta sull'iPhone; se non lo è, l'orologio dice come fare. Con «With the Button» e luce spenta l'iPhone si blocca come al solito, e da lì l'orologio non può più accendere la luce. L'orologio non fa luce da solo.
+- Il Morse si scrive sull'iPhone e si avvia e ferma dall'orologio. In Strobe, toccando la frequenza, la Corona regola quella.
+- Con Raise, Tilt e Straighten l'orologio dice «Auto» e propone di passare al manuale. Con Shake e Cover accende e spegne. Con una luminosità automatica la Corona propone il manuale. In Sport l'orologio può solo uscire.
 
 ## Acquisti e pubblicità
 
 - L'app si scarica gratis. Contiene un banner nella schermata della torcia, e un annuncio a tutto schermo può comparire chiudendo una proposta d'acquisto.
 - Nessuna pubblicità sopra la luce dallo schermo, lo Sport e i fogli, né durante una trasmissione Morse.
 - Otto modalità si sbloccano una per una, con un acquisto unico, non un abbonamento. «Remove Ads» toglie la pubblicità. «Unlock All» sblocca tutto e la toglie.
+- «Restore Purchases» è in fondo alle Impostazioni e in fondo a Extra Features.
 - Se e come dirlo nel sito: issue #10.
+
+## Passaggio dalla 2.5
+
+- Le scelte si conservano, con i nomi nuovi; la luce parte comunque fissa. I prodotti sono gli stessi, quindi gli acquisti restano validi.
+- Nomi: accensione Motion 1 → Raise, Motion 2 → Tilt, Rotation → Straighten, Proximity → Cover; luminosità Rotation → Sideways, Motion 1 → Upright, Motion 2 → When Flat. Il livello di luminosità non passa: riparte dal 70%.
+- Con iOS 16 si resta sulla 2.5, che l'App Store continua a offrire.
 
 ## Sicurezza
 

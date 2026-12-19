@@ -14,6 +14,8 @@
 
 ## How it works
 [h2] Start it and go
+[hidden] Deep pocket: hidden
+[seen] Shallow pocket: visible
 [step] Tap Power, choose Sport, then tap Start Sport.
 [step] Keep the light uncovered. It's next to the camera, so a deep pocket hides it. Hold the phone in your hand, or use a shallow pocket with the top sticking out and the back facing away from you.
 [step] When the front of the phone is covered, the screen turns off by itself and the light keeps flashing. Don't press the side button: locking the iPhone stops Sport.

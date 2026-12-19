@@ -1,0 +1,21 @@
+# Passo 4 (#6): costruisce e fotografa il design scelto. Si toglie quando Astro lo ha portato (#7).
+name: Design
+on:
+  push:
+    branches: ['design/**']
+permissions:
+  contents: read
+jobs:
+  foto:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm ci --prefix design/sito
+      - run: npm run build --prefix design/sito
+      - run: npx playwright install --with-deps chromium
+      - run: cp design/sito/foto.mjs ./foto-design.mjs && node foto-design.mjs
+      - uses: actions/upload-artifact@v4
+        with: { name: design, path: foto, retention-days: 14 }

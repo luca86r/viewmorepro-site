@@ -12,6 +12,7 @@ Prese da Luca il 18-12-2026.
 - **Tecnica.** Astro, sito statico su GitHub Pages, controlli a ogni pull request, pubblicazione automatica all'unione in `master`.
 - **Lingue.** Si scrive e si approva in inglese, poi si traduce nelle lingue più diffuse al mondo fra quelle che l'app parla, non in tutte e 45. Prima inglese, spagnolo, tedesco, francese, portoghese (Brasile) e italiano; poi giapponese, cinese semplificato, arabo e hindi (#9).
 - **Prezzi e pubblicità.** Nessuna cifra, niente pubblicità nelle pagine promozionali, un'indicazione accanto alle modalità a pagamento, la cui forma si sceglie con la grafica (#10).
+- **Grafica.** «Il foglietto» (B): il grigio, il nero, l'arancio e il tratto spesso dell'icona, ogni gesto come coppia spento e acceso. Nella prima schermata, dietro il telefono, la luce della «Parete» (A). L'indicazione degli acquisti è una targhetta (#5).
 - **Indirizzo.** `viewmore.lucarubin.com`.
 - **Privacy.** Il sito ospita anche la pagina sulla privacy che serve all'app (#8).
 - **Repository pubblico.** Niente dati di vendita in documenti e issue.
