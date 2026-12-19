@@ -38,3 +38,5 @@ test('un testo o una sezione che manca ferma la costruzione', () => {
 });
 test('Morse: gli accenti cadono, gli altri alfabeti si saltano', () =>
   assert.equal(segni('Café 7ж?ø').map((s) => s.char + s.code).join('|'), 'C-.-.|A.-|F..-.|E.| |7--...|?..--..|O---|E.'));
+test('Morse: i caratteri a larghezza intera valgono come gli altri', () =>
+  assert.deepEqual(segni('ｓｏｓ　１２３？！，あ'), segni('SOS 123?!,')));
