@@ -12,7 +12,7 @@
 
 ## Why another flashlight
 [h2] O iPhone já tem lanterna. Esta presta atenção.
-[text] Para uma olhada rápida, a lanterna do iPhone basta. Mas, quando você pega e larga o celular o tempo todo, o ViewMore Pro poupa os toques na tela. Com Elevar para Acender, a luz acende assim que você abre o app com o celular na mão. Prefere um interruptor? Há um botão grande.
+[text] Para uma olhada rápida, a lanterna do iPhone basta. Mas, quando você pega e larga o celular o tempo todo, o ViewMore Pro poupa os toques na tela. Com Elevar para Acender, a luz acende assim que você abre o app com o celular inclinado na mão. Prefere um interruptor? Há um botão grande.
 
 ## Automatic
 [h2] Escolha o gesto ideal para você

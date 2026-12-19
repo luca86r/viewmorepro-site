@@ -24,7 +24,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 [q] Why doesn't my iPhone lock by itself?
 [a] While the light is on, or a gesture is waiting, ViewMore Pro keeps the screen awake. This uses some battery. Lock the iPhone when you're done.
 [q] Can I turn the light on as soon as the app opens?
-[a] Yes. In Settings, under At Launch, turn on Flashlight On at Launch. With Raise, Tilt and Straighten you don't need it.
+[a] Yes. In the app's settings, under At Launch, turn on Flashlight On at Launch. With Raise, Tilt and Straighten you don't need it.
 
 ## Purchases
 [h2] Purchases
@@ -46,7 +46,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 ## Updating
 [h2] Updating to version 3.0
 [q] Do I keep my settings?
-[a] Yes. Your gesture, brightness mode, color and launch settings come with you. The flashlight always starts as a steady light, even if you last used Strobe.
+[a] Yes. Your gesture, brightness mode, color and launch settings come with you. The brightness level goes back to 70%. The flashlight always starts as a steady light, even if you last used Strobe.
 [q] I can't find Motion 1, Motion 2 or Rotation Mode. Where are they?
 [a] They have new names. For turning on: Motion 1 is Raise to Turn On, Motion 2 is Tilt to Turn On, Rotation Mode is Straighten to Turn On, Proximity mode is Cover to Turn Off. For brightness: Motion 1 is Brighter Upright, Motion 2 is Brighter When Flat, Rotation Mode is Brighter Sideways.
 [q] Do I keep my purchases?
@@ -61,5 +61,5 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 
 ## Contact
 [h2] Still stuck?
-[text] In the app, open Settings and tap Report a Problem. The email already includes your iOS and app versions, which helps us find the cause.
+[text] In the app, open Settings and tap Report a Problem. The email already includes your iOS and app versions, which helps me find the cause.
 [email] No mail app, or can't open ViewMore Pro? Write to viewmore@lucarubin.com.

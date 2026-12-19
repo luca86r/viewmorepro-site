@@ -12,7 +12,7 @@
 
 ## Why another flashlight
 [h2] Dein iPhone hat eine Taschenlampe. Diese hier denkt mit.
-[text] Für einen kurzen Blick reicht die eingebaute Taschenlampe. Wenn du das iPhone aber ständig in die Hand nimmst und wieder weglegst, erspart dir ViewMore Pro das Tippen. Mit „Zum Einschalten anheben“ ist das Licht an, sobald du die App mit dem iPhone in der Hand öffnest. Lieber ein Schalter? Es gibt eine große Taste.
+[text] Für einen kurzen Blick reicht die eingebaute Taschenlampe. Wenn du das iPhone aber ständig in die Hand nimmst und wieder weglegst, erspart dir ViewMore Pro das Tippen. Mit „Zum Einschalten anheben“ ist das Licht an, sobald du die App öffnest und das iPhone schräg in der Hand hältst. Lieber ein Schalter? Es gibt eine große Taste.
 
 ## Automatic
 [h2] Wähle die Geste, die zu dir passt

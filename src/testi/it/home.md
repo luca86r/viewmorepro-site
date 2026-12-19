@@ -12,7 +12,7 @@
 
 ## Why another flashlight
 [h2] L’iPhone ha già una torcia. Questa segue i tuoi gesti.
-[text] Per un’occhiata veloce, la torcia dell’iPhone va bene. Ma se continui a prendere e posare il telefono, ViewMore Pro ti risparmia i tocchi. Con «Alza per accendere» la luce è accesa appena apri l’app con il telefono in mano. Preferisci un interruttore? C’è un solo pulsante, grande.
+[text] Per un’occhiata veloce, la torcia dell’iPhone va bene. Ma se continui a prendere e posare il telefono, ViewMore Pro ti risparmia i tocchi. Con «Alza per accendere» la luce è accesa appena apri l’app tenendo il telefono inclinato. Preferisci un interruttore? C’è un solo pulsante, grande.
 
 ## Automatic
 [h2] Scegli il gesto che fa per te

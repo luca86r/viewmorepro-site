@@ -24,7 +24,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 [q] Por que meu iPhone não se bloqueia sozinho?
 [a] Enquanto a luz está acesa ou o app espera um gesto, o ViewMore Pro mantém a tela ativa. Isso gasta um pouco de bateria. Bloqueie o iPhone quando terminar.
 [q] Posso acender a luz assim que o app abre?
-[a] Sim. Em Ajustes, na seção Ao Abrir, ative Lanterna Acesa ao Abrir. Com Elevar, Inclinar e Endireitar, não é preciso.
+[a] Sim. Nos ajustes do app, na seção Ao Abrir, ative Lanterna Acesa ao Abrir. Com Elevar, Inclinar e Endireitar, não é preciso.
 
 ## Purchases
 [h2] Compras
@@ -46,7 +46,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 ## Updating
 [h2] Atualizar para a versão 3.0
 [q] Meus ajustes são mantidos?
-[a] Sim. O gesto, o modo de brilho, a cor e os ajustes de abertura continuam com você. A lanterna sempre começa como luz fixa, mesmo que você tenha usado Estrobo por último.
+[a] Sim. O gesto, o modo de brilho, a cor e os ajustes de abertura continuam com você. O nível de brilho volta para 70%. A lanterna sempre começa como luz fixa, mesmo que você tenha usado Estrobo por último.
 [q] Não encontro Motion 1, Motion 2 nem Rotation Mode. Onde estão?
 [a] Eles têm nomes novos. Para acender: Motion 1 é Elevar para Acender, Motion 2 é Inclinar para Acender, Rotation Mode é Endireitar para Acender, Proximity mode é Cobrir para Apagar. Para o brilho: Motion 1 é Mais Luz em Pé, Motion 2 é Mais Luz Deitado, Rotation Mode é Mais Luz de Lado.
 [q] Minhas compras são mantidas?
@@ -61,5 +61,5 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 
 ## Contact
 [h2] Não resolveu?
-[text] No app, abra Ajustes e toque em Comunicar Problema. O e-mail já inclui as versões do iOS e do app, o que nos ajuda a encontrar a causa.
+[text] No app, abra Ajustes e toque em Comunicar Problema. O e-mail já inclui as versões do iOS e do app, o que me ajuda a encontrar a causa.
 [email] Não tem um app de e-mail ou não consegue abrir o ViewMore Pro? Escreva para viewmore@lucarubin.com.

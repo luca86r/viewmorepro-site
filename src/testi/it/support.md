@@ -24,7 +24,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 [q] Perché l’iPhone non si blocca da solo?
 [a] Finché la luce è accesa, o un gesto è attivo, ViewMore Pro tiene acceso lo schermo. Questo consuma un po’ di batteria. Blocca l’iPhone quando hai finito.
 [q] La luce può accendersi appena apro l’app?
-[a] Sì. Nelle Impostazioni, sotto «All’avvio», attiva «Torcia accesa all’avvio». Con «Alza», «Inclina» e «Raddrizza» non serve.
+[a] Sì. Nelle impostazioni dell’app, sotto «All’avvio», attiva «Torcia accesa all’avvio». Con «Alza», «Inclina» e «Raddrizza» non serve.
 
 ## Purchases
 [h2] Acquisti
@@ -46,7 +46,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 ## Updating
 [h2] Passare alla versione 3.0
 [q] Le mie impostazioni restano?
-[a] Sì. Il gesto, la modalità di luminosità, il colore e le impostazioni di avvio restano quelli che avevi. La torcia parte sempre con la luce fissa, anche se l’ultima volta usavi Strobo.
+[a] Sì. Il gesto, la modalità di luminosità, il colore e le impostazioni di avvio restano quelli che avevi. Il livello di luminosità riparte dal 70%. La torcia parte sempre con la luce fissa, anche se l’ultima volta usavi Strobo.
 [q] Non trovo Movimento 1, Movimento 2 o Rotazione. Dove sono?
 [a] Hanno nomi nuovi. Per l’accensione: Movimento 1 è «Alza per accendere», Movimento 2 è «Inclina per accendere», Rotazione è «Raddrizza per accendere», Prossimità è «Copri per spegnere». Per la luminosità: Movimento 1 è «Più luce se dritta», Movimento 2 è «Più luce se distesa», Rotazione è «Più luce di lato».
 [q] I miei acquisti restano?

@@ -12,7 +12,7 @@
 
 ## Why another flashlight
 [h2] Votre iPhone a une lampe torche. Celle-ci suit vos gestes.
-[text] Pour un coup d’œil rapide, la lampe torche de l’iPhone suffit. Mais quand vous n’arrêtez pas de prendre et de reposer le téléphone, ViewMore Pro vous évite de toucher l’écran à chaque fois. Avec « Lever pour allumer », la lumière est allumée dès que vous ouvrez l’app, téléphone en main. Vous préférez un interrupteur ? Il y a un grand bouton.
+[text] Pour un coup d’œil rapide, la lampe torche de l’iPhone suffit. Mais quand vous n’arrêtez pas de prendre et de reposer le téléphone, ViewMore Pro vous évite de toucher l’écran à chaque fois. Avec « Lever pour allumer », la lumière est allumée dès que vous ouvrez l’app en tenant le téléphone incliné. Vous préférez un interrupteur ? Il y a un grand bouton.
 
 ## Automatic
 [h2] Choisissez le geste qui vous convient

@@ -12,7 +12,7 @@
 
 ## Why another flashlight
 [h2] Tu iPhone ya trae linterna. Esta presta atención.
-[text] Para mirar algo un momento, la linterna del iPhone es suficiente. Pero si levantas y dejas el teléfono una y otra vez, ViewMore Pro te ahorra tocar la pantalla. Con “Levantar para encender”, la luz está encendida en cuanto abres la app con el teléfono en la mano. ¿Prefieres un interruptor? Hay un botón grande.
+[text] Para mirar algo un momento, la linterna del iPhone es suficiente. Pero si levantas y dejas el teléfono una y otra vez, ViewMore Pro te ahorra tocar la pantalla. Con “Levantar para encender”, la luz está encendida en cuanto abres la app con el teléfono inclinado en la mano. ¿Prefieres un interruptor? Hay un botón grande.
 
 ## Automatic
 [h2] Elige el gesto que más te convenga

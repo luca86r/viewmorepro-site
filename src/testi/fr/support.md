@@ -24,7 +24,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 [q] Pourquoi mon iPhone ne se verrouille-t-il pas tout seul ?
 [a] Tant que la lumière est allumée, ou qu’un geste est en attente, ViewMore Pro empêche l’écran de s’éteindre. Cela consomme un peu de batterie. Verrouillez l’iPhone quand vous avez terminé.
 [q] Puis-je allumer la lumière dès l’ouverture de l’app ?
-[a] Oui. Dans « Réglages », sous « À l’ouverture », activez « Lampe torche allumée à l’ouverture ». Avec « Lever », « Incliner » et « Redresser », vous n’en avez pas besoin.
+[a] Oui. Dans les réglages de l’app, sous « À l’ouverture », activez « Lampe torche allumée à l’ouverture ». Avec « Lever », « Incliner » et « Redresser », vous n’en avez pas besoin.
 
 ## Purchases
 [h2] Achats
@@ -46,7 +46,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 ## Updating
 [h2] Passer à la version 3.0
 [q] Mes réglages sont-ils conservés ?
-[a] Oui. Votre geste, votre mode de luminosité, votre couleur et vos réglages d’ouverture vous suivent. La lampe torche démarre toujours en lumière fixe, même si vous utilisiez Strobo la dernière fois.
+[a] Oui. Votre geste, votre mode de luminosité, votre couleur et vos réglages d’ouverture vous suivent. Le niveau de luminosité revient à 70 %. La lampe torche démarre toujours en lumière fixe, même si vous utilisiez Strobo la dernière fois.
 [q] Je ne trouve plus « Motion 1 », « Motion 2 » ni « Rotation Mode ». Où sont-ils ?
 [a] Ils ont un nouveau nom. Pour l’allumage : « Motion 1 » est « Lever pour allumer », « Motion 2 » est « Incliner pour allumer », « Rotation Mode » est « Redresser pour allumer », « Proximity mode » est « Couvrir pour éteindre ». Pour la luminosité : « Motion 1 » est « Plus vive à la verticale », « Motion 2 » est « Plus vive à plat », « Rotation Mode » est « Plus vive sur le côté ».
 [q] Mes achats sont-ils conservés ?
@@ -61,5 +61,5 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 
 ## Contact
 [h2] Besoin d’aide ?
-[text] Dans l’app, ouvrez « Réglages » et touchez « Signaler un problème ». L’e-mail contient déjà vos versions d’iOS et de l’app, ce qui nous aide à trouver la cause.
+[text] Dans l’app, ouvrez « Réglages » et touchez « Signaler un problème ». L’e-mail contient déjà vos versions d’iOS et de l’app, ce qui m’aide à trouver la cause.
 [email] Pas d’app de messagerie, ou impossible d’ouvrir ViewMore Pro ? Écrivez à viewmore@lucarubin.com.

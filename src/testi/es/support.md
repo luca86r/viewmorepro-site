@@ -24,7 +24,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 [q] ¿Por qué el iPhone no se bloquea solo?
 [a] Mientras la luz está encendida, o un gesto está a la espera, ViewMore Pro mantiene la pantalla activa. Esto consume algo de batería. Bloquea el iPhone cuando termines.
 [q] ¿Puede encenderse la luz al abrir la app?
-[a] Sí. En Ajustes, en “Al abrir”, activa “Linterna encendida al abrir”. Con Levantar, Inclinar y Enderezar no hace falta.
+[a] Sí. En los ajustes de la app, en “Al abrir”, activa “Linterna encendida al abrir”. Con Levantar, Inclinar y Enderezar no hace falta.
 
 ## Purchases
 [h2] Compras
@@ -46,7 +46,7 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 ## Updating
 [h2] Actualizar a la versión 3.0
 [q] ¿Se conservan mis ajustes?
-[a] Sí. Se conservan el gesto, el modo de brillo, el color y los ajustes de “Al abrir”. La linterna siempre empieza con luz fija, aunque la última vez usaras Estrobo.
+[a] Sí. Se conservan el gesto, el modo de brillo, el color y los ajustes de “Al abrir”. El nivel de brillo vuelve al 70 %. La linterna siempre empieza con luz fija, aunque la última vez usaras Estrobo.
 [q] No encuentro Motion 1, Motion 2 ni Rotation Mode. ¿Dónde están?
 [a] Tienen nombres nuevos. Para encender: Motion 1 es “Levantar para encender”, Motion 2 es “Inclinar para encender”, Rotation Mode es “Enderezar para encender” y Proximity mode es “Tapar para apagar”. Para el brillo: Motion 1 es “Más luz en vertical”, Motion 2 es “Más luz boca arriba” y Rotation Mode es “Más luz de lado”.
 [q] ¿Conservo mis compras?
@@ -61,5 +61,5 @@ Parla a chi ha già l'app: niente badge dell'App Store. Le risposte vanno dritte
 
 ## Contact
 [h2] ¿Aún con dudas?
-[text] En la app, abre Ajustes y toca “Informar de un problema”. El correo ya incluye las versiones de iOS y de la app, lo que nos ayuda a encontrar la causa.
+[text] En la app, abre Ajustes y toca “Informar de un problema”. El correo ya incluye las versiones de iOS y de la app, lo que me ayuda a encontrar la causa.
 [email] ¿No tienes una app de correo o no puedes abrir ViewMore Pro? Escribe a viewmore@lucarubin.com.
