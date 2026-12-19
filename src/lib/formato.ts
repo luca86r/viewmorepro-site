@@ -17,7 +17,7 @@ const FRASI: Record<string, (s: string) => string> = {
   ja: (s) => ja.parse(s).join('\u200b'),
   'zh-Hans': (s) => [...zh.segment(s)].map((x, i) => (i && x.isWordLike ? '\u200b' : '') + x.segment).join(''),
 };
-const TITOLI = ['h1', 'h2', 'q'];
+const TITOLI = ['h1', 'h2', 'q', 'qr', 'hidden', 'seen'];
 
 /** Senza i segni invisibili, per i motori di ricerca e le anteprime. */
 export const piano = (s: string) => s.replaceAll('\u2060', '').replaceAll('\u00a0', ' ');
