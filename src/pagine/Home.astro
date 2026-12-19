@@ -1,0 +1,34 @@
+---
+import type { Pagina } from '../lib/formato';
+import { GESTI, LUCI, pattern } from '../lib/figure';
+import { testi } from '../lib/testi';
+import Band from '../components/Band.astro';
+import Closing from '../components/Closing.astro';
+import Gesture from '../components/Gesture.astro';
+import Hero from '../components/Hero.astro';
+import More from '../components/More.astro';
+import Paid from '../components/Paid.astro';
+import Pair from '../components/Pair.astro';
+import Shot from '../components/Shot.astro';
+interface Props { p: Pagina }
+const { p } = Astro.props;
+const c = testi(Astro.currentLocale ?? 'en', 'comuni').s('Common');
+const auto = p.s('Automatic'), bright = p.s('Brightness'), kinds = p.s('Five kinds of light'), screen = p.s('Screen Light'), watch = p.s('Apple Watch'), run = p.s('Running');
+---
+<Hero s={p.s('Hero')} id="home"><Gesture /></Hero>
+<Band s={p.s('Why another flashlight')} />
+<section class="gestures"><div class="wrap"><h2>{auto.t('h2')}</h2><ul>
+  {auto.all('item').map((i, n) => <li><Pair name={GESTI[n]!} off={c.t('off')} on={c.t('on')} /><h3>{i.name}</h3><p>{i.rest}</p><Paid of={i} /></li>)}
+  <li class="limit"><p>{auto.t('text')}</p><More to="automatic" text={auto.t('link')} /></li>
+</ul></div></section>
+<section class="beside white"><div class="wrap"><Pair name="Brighter Sideways" off={c.t('less')} on={c.t('more')} class="level" /><div class="copy"><h2>{bright.t('h2')}</h2><p>{bright.t('text')}</p></div></div></section>
+<section class="kinds"><div class="wrap"><h2>{kinds.t('h2')}</h2>
+  <ul class="rows">{kinds.all('item').map((i, n) => <li><h3>{i.name}</h3><Fragment set:html={pattern(LUCI[n]!)} /><p>{i.rest}</p></li>)}</ul>
+  <div class="after"><p class="safety">{kinds.t('safety')}</p><More to="morse" text={kinds.t('link')} /></div>
+</div></section>
+<section class="trio white"><div class="wrap">
+  <article><div class="pic"><Shot name="screen-light-warm" w={172} /><Shot name="screen-light-red" w={172} /></div><h2>{screen.t('h2')}</h2><p>{screen.t('text')}</p></article>
+  <article><div class="pic"><Shot name="watch-torch-70" kind="watch" w={190} /></div><h2>{watch.t('h2')}</h2><p>{watch.t('text')}</p><More to="watch" text={watch.t('link')} /></article>
+  <article class="run"><div><h2>{run.t('h2')}</h2><p>{run.t('text')}</p><Paid of={run.one('text')} /><More to="running" text={run.t('link')} /></div><Shot name="sport" w={280} /></article>
+</div></section>
+<Closing s={p.s('Closing')} id="home"><Shot name="automations-power" /></Closing>

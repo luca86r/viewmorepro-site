@@ -1,0 +1,5 @@
+---
+import { testi } from '../lib/testi';
+interface Props { of: { paid: boolean } }
+---
+{Astro.props.of.paid && <span class="paid">{testi(Astro.currentLocale ?? 'en', 'comuni').s('Common').t('paid')}</span>}

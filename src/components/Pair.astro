@@ -1,0 +1,6 @@
+---
+import { fig, type Figura } from '../lib/figure';
+interface Props { name: Figura; off: string; on: string; class?: string }
+const { name, off, on, class: cls } = Astro.props;
+---
+<div class:list={['pair', cls]}><figure class="off"><Fragment set:html={fig(name, 'off')} /><figcaption>{off}</figcaption></figure><figure class="on"><Fragment set:html={fig(name, 'on')} /><figcaption>{on}</figcaption></figure></div>

@@ -1,6 +1,6 @@
 {
   "ci": {
-    "collect": { "staticDistDir": "dist", "url": ["http://localhost/en/"], "numberOfRuns": 3, "settings": { "skipAudits": ["is-crawlable"] } },
+    "collect": { "staticDistDir": "dist", "url": ["http://localhost/en/", "http://localhost/en/automatic-flashlight/", "http://localhost/en/morse-code-flashlight/", "http://localhost/en/support/"], "numberOfRuns": 3, "settings": { "skipAudits": ["is-crawlable"] } },
     "assert": {
       "assertions": {
         "categories:performance": ["warn", { "minScore": 0.9 }],

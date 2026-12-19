@@ -1,0 +1,7 @@
+---
+import type { Sezione } from '../lib/formato';
+import Lines from './Lines.astro';
+interface Props { s: Sezione }
+const { s } = Astro.props;
+---
+<section class:list={['band', Astro.slots.has('default') && 'figured']}><div class="wrap"><h2><Lines text={s.t('h2')} /></h2><p>{s.t('text')}</p><slot /></div></section>

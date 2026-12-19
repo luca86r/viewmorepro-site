@@ -48,7 +48,7 @@ jobs:
         run: node scripts/anteprime.mjs && node scripts/foto.mjs
       - uses: actions/upload-artifact@v4
         if: matrix.motore == 'chromium'
-        with: { name: foto, path: foto, retention-days: 7 }
+        with: { name: foto, path: "foto\ndist/og", retention-days: 7 }
       - uses: actions/upload-artifact@v4
         if: failure()
         with: { name: 'rendering-${{ matrix.motore }}', path: playwright-report, retention-days: 7 }

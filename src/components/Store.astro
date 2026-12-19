@@ -1,0 +1,9 @@
+---
+// Il pulsante dell'App Store. Da computer, accanto, il codice QR: l'app si installa sul telefono.
+import { storeUrl, type PageId } from '../lib/site.mjs';
+import { testi } from '../lib/testi';
+interface Props { id: PageId; place: 'top' | 'end'; text: string }
+const { id, place, text } = Astro.props;
+const locale = Astro.currentLocale ?? 'en';
+---
+<div class="store"><a class="btn" href={storeUrl(`${locale}-${id}-${place}`)}>{text}</a><span class="qr"><img src={`/qr/${locale}-${id}-qr.svg`} alt="" width="84" height="84" loading="lazy" /><span>{testi(locale, 'comuni').s('Common').t('qr')}</span></span></div>

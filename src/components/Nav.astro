@@ -1,0 +1,16 @@
+---
+import { Image } from 'astro:assets';
+import icon from '../catture/icona.png';
+import { PAGES, storeUrl, type PageId } from '../lib/site.mjs';
+import { testi } from '../lib/testi';
+interface Props { here?: PageId }
+const { here } = Astro.props;
+const locale = Astro.currentLocale ?? 'en', t = testi(locale, 'comuni').s('Nav'), get = storeUrl(`${locale}-nav`);
+const links = (['automatic', 'morse', 'running', 'watch'] as const).map((id) => ({ id, href: `/${locale}/${PAGES[id]}`, text: t.t(id) }));
+---
+<header class="nav">
+  <a class="brand" href={`/${locale}/`}><Image src={icon} alt="" width={36} height={36} densities={[2, 3]} loading="eager" />ViewMore Pro</a>
+  <nav class="wide" aria-label={t.t('label')}>{links.map((l) => <a href={l.href} aria-current={l.id === here ? 'page' : undefined}>{l.text}</a>)}</nav>
+  <details class="menu"><summary>{t.t('menu')}</summary><nav aria-label={t.t('label')}>{links.map((l) => <a href={l.href} aria-current={l.id === here ? 'page' : undefined}>{l.text}</a>)}<a class="in" href={get}>{t.t('download')}</a></nav></details>
+  <a class="get" href={get}>{t.t('download')}</a>
+</header>

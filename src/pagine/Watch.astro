@@ -1,0 +1,22 @@
+---
+import type { Pagina } from '../lib/formato';
+import { testi } from '../lib/testi';
+import Band from '../components/Band.astro';
+import Closing from '../components/Closing.astro';
+import Faq from '../components/Faq.astro';
+import Hero from '../components/Hero.astro';
+import Pair from '../components/Pair.astro';
+import Shot from '../components/Shot.astro';
+interface Props { p: Pagina }
+const { p } = Astro.props;
+const c = testi(Astro.currentLocale ?? 'en', 'comuni').s('Common');
+const does = p.s('What it does');
+---
+<Hero s={p.s('Hero')} id="watch" plate="duo"><Shot name="torch-button-on" first /><Shot name="watch-torch-70" kind="watch" first /></Hero>
+<section class="kinds"><div class="wrap"><h2>{does.t('h2')}</h2>
+  <ul class="faces">{does.all('item').map((i, n) => <li><Shot name={['watch-torch-off', 'watch-torch-70', 'watch-strobe', 'watch-sport'][n]!} kind="watch" w={212} /><h3>{i.name}</h3><p>{i.rest}</p></li>)}</ul>
+  <p class="safety alone">{does.t('safety')}</p>
+</div></section>
+<Band s={p.s('When it helps')}><Pair name="Shelf" off={c.t('off')} on={c.t('on')} /></Band>
+<Faq s={p.s('Good to know')} />
+<Closing s={p.s('Closing')} id="watch" to="automatic" />

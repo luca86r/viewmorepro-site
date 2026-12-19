@@ -1,0 +1,8 @@
+---
+// Rende toccabili l'indirizzo dei rimborsi di Apple e quello per scrivere a ViewMore Pro.
+import { CONTACT } from '../lib/site.mjs';
+interface Props { text: string }
+const LINKS: Record<string, string> = { 'reportaproblem.apple.com': 'https://reportaproblem.apple.com', [CONTACT]: `mailto:${CONTACT}` };
+const parts = Astro.props.text.split(/(reportaproblem\.apple\.com|[\w.]+@[\w.]+\w)/);
+---
+{parts.map((p) => (LINKS[p] ? <a href={LINKS[p]}>{p}</a> : p))}

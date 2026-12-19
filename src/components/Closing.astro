@@ -1,0 +1,14 @@
+---
+import type { Sezione } from '../lib/formato';
+import type { PageId } from '../lib/site.mjs';
+import Lines from './Lines.astro';
+import More from './More.astro';
+import Store from './Store.astro';
+interface Props { s: Sezione; id: PageId; to?: PageId }
+const { s, id, to } = Astro.props;
+const notes = [...s.all('note'), ...s.all('maker')];
+---
+<section class:list={['close', Astro.slots.has('default') && 'pictured']}><div class="wrap">
+  <div class="copy"><h2><Lines text={s.t('h2')} /></h2>{s.has('text') && <p class="lead">{s.t('text')}</p>}<Store id={id} place="end" text={s.t('button')} />{to && <More to={to} text={s.t('link')} />}{notes.map((n) => <p class="note">{n.text}</p>)}</div>
+  <slot />
+</div></section>

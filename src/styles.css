@@ -1,15 +1,10 @@
 /* Il foglietto: il grigio, il nero e l'arancio dell'icona, e il suo tratto spesso. Dietro il telefono, la luce. */
-@font-face{font-family:Barlow;src:url(font/barlow-400.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Barlow;src:url(font/barlow-600.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:BarlowC;src:url(font/barlow-c.woff2) format("woff2");font-weight:700;font-display:swap}
-/* Le altre scritture: Barlow ha solo il latino. Arabo e hindi hanno un compagno stretto; giapponese e cinese usano i caratteri del sistema, che pesano zero. */
-@font-face{font-family:Arabo;src:url(font/arabo.woff2) format("woff2");font-weight:100 900;font-stretch:62.5% 100%;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
-@font-face{font-family:Hindi;src:url(font/hindi.woff2) format("woff2");font-weight:100 900;font-stretch:62.5% 100%;font-display:swap;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}
-:root{--paper:#ebebeb;--ink:#262626;--amber:#ff9d00;--soft:#55555a;--title:BarlowC,Arabo,Hindi,"Arial Narrow",sans-serif;--gap:clamp(64px,8vw,112px)}
+:root{--paper:#ebebeb;--ink:#262626;--amber:#ff9d00;--soft:#55555a;--title:"Barlow Condensed","Arial Narrow",sans-serif;--gap:clamp(64px,8vw,112px)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
-body{background:var(--paper);color:var(--ink);font:400 18px/1.5 Barlow,Arabo,Hindi,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-img,svg{display:block;max-width:100%}
+body{background:var(--paper);color:var(--ink);font:400 18px/1.5 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,svg{display:block;max-width:100%}img{height:auto}
+picture{display:contents}
 ul,ol{list-style:none}
 a{color:inherit}
 button,input{font:inherit;color:inherit}
@@ -52,7 +47,7 @@ section{padding:var(--gap) 0;scroll-margin-top:0}
 .more:hover{text-decoration-thickness:4px}
 .store{display:flex;align-items:center;gap:24px}
 .qr{display:none}
-@media(min-width:1000px) and (hover:hover){.qr{display:flex;align-items:center;gap:12px;font-size:16px;line-height:1.25;max-width:190px}.qr svg{width:84px;height:84px;flex:none}}
+@media(min-width:1000px) and (hover:hover){.qr{display:flex;align-items:center;gap:12px;font-size:16px;line-height:1.25;max-width:190px}.qr img{width:84px;height:84px;flex:none}}
 
 /* Prima schermata: il testo sul foglio, il telefono nella stanza buia che si illumina */
 .hero{padding:20px 0 var(--gap)}

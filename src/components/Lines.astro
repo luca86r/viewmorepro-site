@@ -1,0 +1,6 @@
+---
+// Un titolo di più frasi va a capo fra una frase e l'altra, in ogni lingua.
+interface Props { text: string }
+const lines = Astro.props.text.split(/(?<=[.!?।])\s+|(?<=。)(?=.)/);
+---
+{lines.length > 1 ? lines.map((l) => <><span class="line">{l}</span>{' '}</>) : lines[0]}

@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
-import { check } from '../scripts/controlla.mjs';
+import { check, ready } from '../scripts/controlla.mjs';
 import { storeUrl } from '../src/lib/site.mjs';
 
 const SITE = 'https://viewmore.lucarubin.com';
@@ -49,3 +49,12 @@ test('due lingue corrette passano', () => assert.deepEqual(run({ 'en/index.html'
 red('traduzione mancante', { 'en/index.html': page({ langs }) }, /manca la pagina in ar/, two);
 red('arabo da sinistra a destra', { 'en/index.html': page({ langs }), 'ar/index.html': page({ lang: 'ar', langs }) }, /direzione/, two);
 red('hreflang mancante', { 'en/index.html': page({ langs: ['en'] }), 'ar/index.html': page({ lang: 'ar', dir: 'rtl', langs }) }, /hreflang ar/, two);
+
+test('uscita: senza privacy e con un testo in attesa, due rossi; poi nessuno', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'vm-')), put = (f, t) => { mkdirSync(dirname(join(dir, f)), { recursive: true }); writeFileSync(join(dir, f), t); };
+  put('testi/en/running-light.md', '# Corsa\n\n**Non si pubblica finché non è provata.**\n'); put('dist/en/index.html', '');
+  const go = () => ready(join(dir, 'dist'), join(dir, 'testi'), { locales: ['en'] });
+  assert.equal(go().length, 2);
+  put('testi/en/running-light.md', '# Corsa\n'); put('dist/en/privacy/index.html', '');
+  assert.deepEqual(go(), []);
+});

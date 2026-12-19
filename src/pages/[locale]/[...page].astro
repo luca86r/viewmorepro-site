@@ -1,0 +1,20 @@
+---
+// Tutte le pagine, in tutte le lingue: una per voce di PAGES e di LOCALES.
+import Base from '../../layouts/Base.astro';
+import { LOCALES, PAGES, type PageId } from '../../lib/site.mjs';
+import { testi } from '../../lib/testi';
+import Home from '../../pagine/Home.astro';
+import Automatic from '../../pagine/Automatic.astro';
+import Morse from '../../pagine/Morse.astro';
+import Running from '../../pagine/Running.astro';
+import Watch from '../../pagine/Watch.astro';
+import Support from '../../pagine/Support.astro';
+
+export const getStaticPaths = () => LOCALES.flatMap((locale) => (Object.keys(PAGES) as PageId[])
+  .map((id) => ({ params: { locale, page: PAGES[id].replace(/\/$/, '') || undefined }, props: { id } })));
+
+const { id } = Astro.props as { id: PageId };
+const p = testi(Astro.params.locale!, PAGES[id].replace(/\/$/, '') || 'home');
+const Corpo = { home: Home, automatic: Automatic, morse: Morse, running: Running, watch: Watch, support: Support }[id];
+---
+<Base testa={p.testa} id={id}><Corpo p={p} /></Base>

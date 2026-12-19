@@ -1,0 +1,13 @@
+---
+import type { Sezione } from '../lib/formato';
+import type { PageId } from '../lib/site.mjs';
+import Lines from './Lines.astro';
+import Store from './Store.astro';
+interface Props { s: Sezione; id: PageId; plate?: string }
+const { s, id, plate } = Astro.props;
+---
+<section class="hero"><div class="wrap">
+  <h1><Lines text={s.t('h1')} /></h1>
+  <div class="copy"><p class="lead">{s.t('lead')}</p><Store id={id} place="top" text={s.t('button')} />{s.all('note').map((n) => <p class="note">{n.text}</p>)}</div>
+  <div class:list={['plate', plate]} data-light="on"><slot /></div>
+</div></section>

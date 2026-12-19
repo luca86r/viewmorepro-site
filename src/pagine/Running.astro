@@ -1,0 +1,17 @@
+---
+import type { Pagina } from '../lib/formato';
+import Band from '../components/Band.astro';
+import Closing from '../components/Closing.astro';
+import Faq from '../components/Faq.astro';
+import Hero from '../components/Hero.astro';
+import Pair from '../components/Pair.astro';
+import Shot from '../components/Shot.astro';
+interface Props { p: Pagina }
+const { p } = Astro.props;
+const how = p.s('How it works');
+---
+<Hero s={p.s('Hero')} id="running"><Shot name="sport" first /></Hero>
+<section class="steps white"><div class="wrap"><h2>{how.t('h2')}</h2><Pair name="Cover to Turn Off" off={how.t('hidden')} on={how.t('seen')} /><ol>{how.all('step').map((s) => <li><p>{s.text}</p></li>)}</ol></div></section>
+<Band s={p.s('On the watch')}><div class="wrist"><Shot name="watch-sport" kind="watch" /></div></Band>
+<Faq s={p.s('Good to know')} />
+<Closing s={p.s('Closing')} id="running" to="automatic" />

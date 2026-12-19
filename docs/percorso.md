@@ -14,6 +14,8 @@ Prese da Luca il 18-12-2026.
 - **Prezzi e pubblicità.** Nessuna cifra, niente pubblicità nelle pagine promozionali, un'indicazione accanto alle modalità a pagamento, la cui forma si sceglie con la grafica (#10).
 - **Grafica.** «Il foglietto» (B): il grigio, il nero, l'arancio e il tratto spesso dell'icona, ogni gesto come coppia spento e acceso. Nella prima schermata, dietro il telefono, la luce della «Parete» (A). L'indicazione degli acquisti è una targhetta (#5).
 - **Indirizzo.** `viewmore.lucarubin.com`.
+- **Contatto.** In Assistenza si scrive a `viewmore@lucarubin.com`, lo stesso indirizzo dell'app (19-12-2026, #6).
+- **Grafica e testi di tutte le pagine** approvati il 19-12-2026 (PR #16). Il prototipo del design è nella storia di git, commit `84a7f3c`, cartella `design/sito`.
 - **Privacy.** Il sito ospita anche la pagina sulla privacy che serve all'app (#8).
 - **Repository pubblico.** Niente dati di vendita in documenti e issue.
 

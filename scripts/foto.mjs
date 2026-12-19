@@ -5,7 +5,7 @@ import { readdir, mkdir } from 'node:fs/promises';
 import { servi } from './servi.mjs';
 
 const DIST = 'dist', OUT = 'foto';
-const WINDOWS = [[1440, 900], [768, 1024], [390, 844]];
+const WINDOWS = [[1440, 900], [820, 1180], [390, 844]];
 const pages = (await readdir(DIST, { recursive: true }))
   .filter((f) => f === '404.html' || (f.endsWith('/index.html')))
   .map((f) => '/' + f.replace(/index\.html$/, '')).sort();

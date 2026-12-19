@@ -1,11 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
+import More from '../components/More.astro';
+import { fig } from '../lib/figure';
+import { testi } from '../lib/testi';
+const p = testi('en', '404'), s = p.s('Hero');
 ---
-<Base title="Page not found · ViewMore Pro" description="This page doesn't exist.">
-  <main>
-    <section id="not-found">
-      <h1>Page not found</h1>
-      <p><a href="/en/">Go to the home page</a></p>
-    </section>
-  </main>
+<Base testa={p.testa}>
+  <section class="service lost"><div class="wrap"><div><h1>{s.t('h1')}</h1><p class="lead">{s.t('lead')}</p><a class="btn" href="/en/">{s.t('button')}</a> <More to="support" text={s.t('link')} /></div><Fragment set:html={fig('Raise to Turn On', 'off', '10 132 220 52')} /></div></section>
 </Base>
