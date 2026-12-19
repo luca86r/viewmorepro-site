@@ -13,7 +13,7 @@
 
 ## Common
 [paid] 可选App内购买
-[qr] 用iPhone扫码
+[qr] 用iPhone扫描
 [off] 已关闭
 [on] 已打开
 [less] 调暗
