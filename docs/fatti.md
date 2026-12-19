@@ -49,7 +49,7 @@ I nomi inglesi sono quelli dell'app.
 
 - Si scrive un messaggio, fino a 40 caratteri, e la torcia lo ripete in codice internazionale.
 - Lettere latine, cifre e la punteggiatura `. , ? ! / @ = +`. I caratteri di altre scritture si saltano, e l'app lo dice.
-- Gli accenti si tolgono («café» diventa CAFE). Un messaggio cambiato durante la trasmissione entra alla ripetizione successiva. Il pulsante dice Send e Stop.
+- Gli accenti si tolgono («café» diventa CAFE). I caratteri a larghezza intera delle tastiere asiatiche («ＨＥＬＬＯ») si trasmettono come gli altri. Un messaggio cambiato durante la trasmissione entra alla ripetizione successiva. Il pulsante dice Send e Stop.
 - Toccare un segno del dizionario lo fa lampeggiare una volta.
 - Durante la trasmissione l'app evidenzia il carattere trasmesso.
 - Dizionario dei segni, e decodifica di punti e linee **inseriti a mano**. Vietato far credere che legga i lampi con la fotocamera.
