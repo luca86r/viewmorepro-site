@@ -27,7 +27,7 @@
 [torch-button-on] ViewMore Pro والضوء مضاء والقرص عند 70%
 [automations-power] قائمة الحركات في ViewMore Pro
 [automations-brightness] أنماط الإضاءة التلقائية في ViewMore Pro
-[morse-hello] ViewMore Pro يرسل HELLO بشيفرة مورس، والحرف الثالث مميّز
+[morse-hello] ViewMore Pro يرسل HELLO بشيفرة مورس، والحرف الرابع مميّز
 [morse-dictionary] قاموس مورس في ViewMore Pro
 [morse-decoder] نقاط وشرطات تحوّلت إلى كلمة HELLO
 [screen-light-warm] ضوء الشاشة بالأبيض الدافئ
